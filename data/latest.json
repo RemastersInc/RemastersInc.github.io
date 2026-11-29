@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T17:06:19Z",
+  "generated_at": "2026-11-29T20:29:57Z",
   "build": "fca0241a",
   "committed_at": "2026-11-29T10:21:37Z",
   "round_trip": {
@@ -1788,7 +1788,7 @@
     "issues_closed_7d": 5,
     "prs_merged_7d": 29,
     "prs_approved": 0,
-    "prs_in_review": 2,
+    "prs_in_review": 4,
     "prs_needs_fix": 2
   }
 }
