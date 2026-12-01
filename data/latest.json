@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T02:30:49Z",
+  "generated_at": "2026-12-01T02:50:35Z",
   "build": "9814b2eb",
   "committed_at": "2026-12-01T01:33:53Z",
   "round_trip": {
@@ -1059,6 +1059,13 @@
           "measured": 1248,
           "perfect": 308,
           "distance": 70723.0
+        },
+        "type_match": {
+          "measured": 675,
+          "perfect": 290,
+          "share": 341.7095238095235,
+          "absent": 4,
+          "unmeasured": 582
         }
       },
       {
@@ -1119,6 +1126,13 @@
           "measured": 1547,
           "perfect": 467,
           "distance": 29043.0
+        },
+        "type_match": {
+          "measured": 1533,
+          "perfect": 223,
+          "share": 645.0866518498539,
+          "absent": 4,
+          "unmeasured": 25
         }
       },
       {
@@ -1179,6 +1193,13 @@
           "measured": 1265,
           "perfect": 297,
           "distance": 47086.0
+        },
+        "type_match": {
+          "measured": 1202,
+          "perfect": 165,
+          "share": 502.9290302067907,
+          "absent": 4,
+          "unmeasured": 72
         }
       },
       {
@@ -1239,6 +1260,13 @@
           "measured": 1240,
           "perfect": 289,
           "distance": 123695.0
+        },
+        "type_match": {
+          "measured": 1172,
+          "perfect": 163,
+          "share": 502.4597904830308,
+          "absent": 4,
+          "unmeasured": 77
         }
       },
       {
@@ -1299,6 +1327,13 @@
           "measured": 1265,
           "perfect": 298,
           "distance": 50959.0
+        },
+        "type_match": {
+          "measured": 1203,
+          "perfect": 162,
+          "share": 498.5087722060531,
+          "absent": 4,
+          "unmeasured": 71
         }
       }
     ],
@@ -1308,7 +1343,7 @@
     {
       "name": "Kuna",
       "pin": "a42c0364",
-      "measured_on": "2026-11-20",
+      "measured_on": "2026-11-23",
       "zoo": "d9b0ce218777",
       "build": "43e86415b1c7",
       "rows": [
@@ -1370,6 +1405,13 @@
             "measured": 1252,
             "perfect": 317,
             "distance": 39059.0
+          },
+          "type_match": {
+            "measured": 676,
+            "perfect": 258,
+            "share": 295.1666666666666,
+            "absent": 0,
+            "unmeasured": 585
           }
         },
         {
@@ -1430,6 +1472,13 @@
             "measured": 1551,
             "perfect": 489,
             "distance": 17309.0
+          },
+          "type_match": {
+            "measured": 1537,
+            "perfect": 225,
+            "share": 607.6962126148027,
+            "absent": 0,
+            "unmeasured": 25
           }
         },
         {
@@ -1490,6 +1539,13 @@
             "measured": 1269,
             "perfect": 304,
             "distance": 25702.0
+          },
+          "type_match": {
+            "measured": 1206,
+            "perfect": 149,
+            "share": 443.73207238518194,
+            "absent": 0,
+            "unmeasured": 72
           }
         },
         {
@@ -1550,6 +1606,13 @@
             "measured": 1244,
             "perfect": 299,
             "distance": 50636.0
+          },
+          "type_match": {
+            "measured": 1176,
+            "perfect": 147,
+            "share": 429.14045946593745,
+            "absent": 0,
+            "unmeasured": 77
           }
         },
         {
@@ -1610,6 +1673,13 @@
             "measured": 1269,
             "perfect": 309,
             "distance": 26916.0
+          },
+          "type_match": {
+            "measured": 1207,
+            "perfect": 158,
+            "share": 459.1509425071479,
+            "absent": 0,
+            "unmeasured": 71
           }
         }
       ]
