@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T04:43:57Z",
+  "generated_at": "2026-12-01T04:48:22Z",
   "build": "9814b2eb",
   "committed_at": "2026-12-01T01:33:53Z",
   "round_trip": {
@@ -1412,7 +1412,7 @@
     {
       "name": "Kuna",
       "pin": "a42c0364",
-      "measured_on": "2026-11-20",
+      "measured_on": "2026-11-23",
       "zoo": "d9b0ce218777",
       "build": "43e86415b1c7",
       "rows": [
@@ -1474,6 +1474,13 @@
             "measured": 1252,
             "perfect": 317,
             "distance": 39059.0
+          },
+          "type_match": {
+            "measured": 676,
+            "perfect": 258,
+            "share": 295.1666666666666,
+            "absent": 0,
+            "unmeasured": 585
           }
         },
         {
@@ -1534,6 +1541,13 @@
             "measured": 1551,
             "perfect": 489,
             "distance": 17309.0
+          },
+          "type_match": {
+            "measured": 1537,
+            "perfect": 225,
+            "share": 607.6962126148027,
+            "absent": 0,
+            "unmeasured": 25
           }
         },
         {
@@ -1594,6 +1608,13 @@
             "measured": 1269,
             "perfect": 304,
             "distance": 25702.0
+          },
+          "type_match": {
+            "measured": 1206,
+            "perfect": 149,
+            "share": 443.73207238518194,
+            "absent": 0,
+            "unmeasured": 72
           }
         },
         {
@@ -1654,6 +1675,13 @@
             "measured": 1244,
             "perfect": 299,
             "distance": 50636.0
+          },
+          "type_match": {
+            "measured": 1176,
+            "perfect": 147,
+            "share": 429.14045946593745,
+            "absent": 0,
+            "unmeasured": 77
           }
         },
         {
@@ -1714,6 +1742,13 @@
             "measured": 1269,
             "perfect": 309,
             "distance": 26916.0
+          },
+          "type_match": {
+            "measured": 1207,
+            "perfect": 158,
+            "share": 459.1509425071479,
+            "absent": 0,
+            "unmeasured": 71
           }
         }
       ]
