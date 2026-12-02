@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T13:03:57Z",
+  "generated_at": "2026-12-02T13:17:11Z",
   "build": "48027170",
   "committed_at": "2026-12-02T11:36:35Z",
   "round_trip": {
@@ -1061,11 +1061,11 @@
           "distance": 70723.0
         },
         "type_match": {
-          "measured": 675,
-          "perfect": 290,
-          "share": 341.7095238095235,
+          "measured": 1184,
+          "perfect": 155,
+          "share": 489.08381448702534,
           "absent": 4,
-          "unmeasured": 582
+          "unmeasured": 71
         }
       },
       {
@@ -1132,7 +1132,7 @@
           "perfect": 223,
           "share": 645.0866518498539,
           "absent": 4,
-          "unmeasured": 25
+          "unmeasured": 20
         }
       },
       {
@@ -1199,7 +1199,7 @@
           "perfect": 165,
           "share": 502.9290302067907,
           "absent": 4,
-          "unmeasured": 72
+          "unmeasured": 70
         }
       },
       {
@@ -1266,7 +1266,7 @@
           "perfect": 163,
           "share": 502.4597904830308,
           "absent": 4,
-          "unmeasured": 77
+          "unmeasured": 75
         }
       },
       {
@@ -1333,21 +1333,21 @@
           "perfect": 162,
           "share": 498.5087722060531,
           "absent": 4,
-          "unmeasured": 71
+          "unmeasured": 69
         }
       }
     ],
     "zoo": "d9b0ce218777",
-    "engine": "fe36eadf05df"
+    "engine": "797fbdae6a1c"
   },
   "references": [
     {
       "name": "Kuna",
       "pin": "a42c0364",
-      "measured_on": "2026-12-01",
+      "measured_on": "2026-12-02",
       "zoo": "d9b0ce218777",
       "build": "43e86415b1c7",
-      "engine": "fe36eadf05df",
+      "engine": "797fbdae6a1c",
       "rows": [
         {
           "label": "amd64_linux_musl-clang22_O2",
@@ -1409,11 +1409,11 @@
             "distance": 39059.0
           },
           "type_match": {
-            "measured": 676,
-            "perfect": 258,
-            "share": 295.1666666666666,
+            "measured": 1188,
+            "perfect": 146,
+            "share": 429.335613771332,
             "absent": 0,
-            "unmeasured": 585
+            "unmeasured": 71
           }
         },
         {
@@ -1480,7 +1480,7 @@
             "perfect": 225,
             "share": 607.6962126148027,
             "absent": 0,
-            "unmeasured": 25
+            "unmeasured": 20
           }
         },
         {
@@ -1547,7 +1547,7 @@
             "perfect": 149,
             "share": 443.73207238518194,
             "absent": 0,
-            "unmeasured": 72
+            "unmeasured": 70
           }
         },
         {
@@ -1614,7 +1614,7 @@
             "perfect": 147,
             "share": 429.14045946593745,
             "absent": 0,
-            "unmeasured": 77
+            "unmeasured": 75
           }
         },
         {
@@ -1681,10 +1681,87 @@
             "perfect": 158,
             "share": 459.1509425071479,
             "absent": 0,
-            "unmeasured": 71
+            "unmeasured": 69
           }
         }
       ]
+    }
+  ],
+  "engine_moves": [
+    {
+      "reference": "Kuna",
+      "row": "amd64_linux_musl-clang22_O2",
+      "metric": "type_match",
+      "measured_from": 676,
+      "measured_to": 1188,
+      "reason": "the clang row's debug twin is now built in DWARF 4, which DecBench reads, so functions that had no value are measured"
+    },
+    {
+      "reference": "Kuna",
+      "row": "amd64_linux_musl-gcc14_O1",
+      "metric": "type_match",
+      "measured_from": 1537,
+      "measured_to": 1537,
+      "reason": "a function whose source has no typed variables is now counted as nothing to measure, not as unmeasured"
+    },
+    {
+      "reference": "Kuna",
+      "row": "amd64_linux_musl-gcc14_O2",
+      "metric": "type_match",
+      "measured_from": 1206,
+      "measured_to": 1206,
+      "reason": "a function whose source has no typed variables is now counted as nothing to measure, not as unmeasured"
+    },
+    {
+      "reference": "Kuna",
+      "row": "amd64_linux_musl-gcc14_O3",
+      "metric": "type_match",
+      "measured_from": 1176,
+      "measured_to": 1176,
+      "reason": "a function whose source has no typed variables is now counted as nothing to measure, not as unmeasured"
+    },
+    {
+      "reference": "Kuna",
+      "row": "arm64_linux_musl-gcc14_O2",
+      "metric": "type_match",
+      "measured_from": 1207,
+      "measured_to": 1207,
+      "reason": "a function whose source has no typed variables is now counted as nothing to measure, not as unmeasured"
+    },
+    {
+      "row": "amd64_linux_musl-clang22_O2",
+      "metric": "type_match",
+      "measured_from": 675,
+      "measured_to": 1184,
+      "reason": "the clang row's debug twin is now built in DWARF 4, which DecBench reads, so functions that had no value are measured"
+    },
+    {
+      "row": "amd64_linux_musl-gcc14_O1",
+      "metric": "type_match",
+      "measured_from": 1533,
+      "measured_to": 1533,
+      "reason": "a function whose source has no typed variables is now counted as nothing to measure, not as unmeasured"
+    },
+    {
+      "row": "amd64_linux_musl-gcc14_O2",
+      "metric": "type_match",
+      "measured_from": 1202,
+      "measured_to": 1202,
+      "reason": "a function whose source has no typed variables is now counted as nothing to measure, not as unmeasured"
+    },
+    {
+      "row": "amd64_linux_musl-gcc14_O3",
+      "metric": "type_match",
+      "measured_from": 1172,
+      "measured_to": 1172,
+      "reason": "a function whose source has no typed variables is now counted as nothing to measure, not as unmeasured"
+    },
+    {
+      "row": "arm64_linux_musl-gcc14_O2",
+      "metric": "type_match",
+      "measured_from": 1203,
+      "measured_to": 1203,
+      "reason": "a function whose source has no typed variables is now counted as nothing to measure, not as unmeasured"
     }
   ],
   "gates": [
@@ -1721,7 +1798,7 @@
     "issues_closed_7d": 3,
     "prs_merged_7d": 33,
     "prs_approved": 1,
-    "prs_in_review": 5,
+    "prs_in_review": 6,
     "prs_needs_fix": 1
   }
 }
