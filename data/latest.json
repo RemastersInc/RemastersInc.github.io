@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T05:42:46Z",
+  "generated_at": "2026-12-02T08:28:10Z",
   "build": "a67f67a1",
   "committed_at": "2026-12-02T05:19:01Z",
   "round_trip": {
@@ -998,6 +998,74 @@
       }
     ],
     "similarity": 0.2701
+  },
+  "robustness": {
+    "inputs": 406,
+    "finished": 401,
+    "stopped": 2,
+    "killed": 0,
+    "timed_out": 3,
+    "failed": 0,
+    "seconds": 8378,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 218,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 3,
+        "failed": 0,
+        "seconds": 6820
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 317
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 14,
+        "stopped": 2,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 1241
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 213,
+        "rss_mb": 544,
+        "seconds": 137.7
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "timed-out",
+        "rss_mb": 1723,
+        "seconds": 300.05
+      },
+      {
+        "label": "largest image",
+        "outcome": "timed-out",
+        "rss_mb": 2943,
+        "seconds": 1200.15
+      }
+    ]
   },
   "per_function": {
     "rows": [
