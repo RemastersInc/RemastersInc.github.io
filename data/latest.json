@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T13:42:20Z",
+  "generated_at": "2026-12-04T17:44:12Z",
   "build": "39bf4bb6",
   "committed_at": "2026-12-04T13:29:42Z",
   "round_trip": {
@@ -1002,6 +1002,74 @@
     "similarity": 0.2691,
     "unbuilt_programs": 15
   },
+  "robustness": {
+    "inputs": 406,
+    "finished": 393,
+    "stopped": 2,
+    "killed": 0,
+    "timed_out": 11,
+    "failed": 0,
+    "seconds": 12303,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 211,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 10,
+        "failed": 0,
+        "seconds": 10510
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 352
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 13,
+        "stopped": 2,
+        "killed": 0,
+        "timed_out": 1,
+        "failed": 0,
+        "seconds": 1441
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 214,
+        "rss_mb": 525,
+        "seconds": 150.28
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "timed-out",
+        "rss_mb": 1274,
+        "seconds": 300.11
+      },
+      {
+        "label": "largest image",
+        "outcome": "not-run",
+        "rss_mb": 0,
+        "seconds": 0.0
+      }
+    ]
+  },
   "per_function": {
     "rows": [
       {
@@ -1718,13 +1786,13 @@
   ],
   "work": {
     "open_issues": 51,
-    "open_prs": 4,
-    "branches": 36,
+    "open_prs": 5,
+    "branches": 37,
     "issues_opened_7d": 2,
     "issues_closed_7d": 4,
-    "prs_merged_7d": 44,
-    "prs_approved": 1,
+    "prs_merged_7d": 45,
+    "prs_approved": 3,
     "prs_in_review": 1,
-    "prs_needs_fix": 2
+    "prs_needs_fix": 1
   }
 }
