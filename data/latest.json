@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T18:01:30Z",
-  "build": "8a6b44a8",
-  "committed_at": "2026-12-04T16:19:59Z",
+  "generated_at": "2026-12-04T18:12:46Z",
+  "build": "10e7cdd7",
+  "committed_at": "2026-12-04T18:05:56Z",
   "round_trip": {
     "units": 657,
     "pass": 624,
@@ -946,16 +946,16 @@
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 18,
+      "seconds": 102,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 3
+          "seconds": 56
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 4
+          "seconds": 33
         },
         {
           "label": "crate tests",
@@ -963,20 +963,20 @@
         },
         {
           "label": "no Python",
-          "seconds": 11
+          "seconds": 13
         }
       ]
     }
   ],
   "work": {
     "open_issues": 51,
-    "open_prs": 6,
-    "branches": 37,
+    "open_prs": 4,
+    "branches": 35,
     "issues_opened_7d": 2,
     "issues_closed_7d": 4,
-    "prs_merged_7d": 45,
-    "prs_approved": 3,
-    "prs_in_review": 2,
-    "prs_needs_fix": 1
+    "prs_merged_7d": 47,
+    "prs_approved": 1,
+    "prs_in_review": 1,
+    "prs_needs_fix": 2
   }
 }
