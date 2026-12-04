@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T18:12:46Z",
+  "generated_at": "2026-12-04T18:24:10Z",
   "build": "10e7cdd7",
   "committed_at": "2026-12-04T18:05:56Z",
   "round_trip": {
@@ -946,16 +946,16 @@
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 102,
+      "seconds": 15,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 56
+          "seconds": 3
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 33
+          "seconds": 2
         },
         {
           "label": "crate tests",
@@ -963,7 +963,7 @@
         },
         {
           "label": "no Python",
-          "seconds": 13
+          "seconds": 10
         }
       ]
     }
