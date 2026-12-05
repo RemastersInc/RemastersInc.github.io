@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T21:33:06Z",
+  "generated_at": "2026-12-05T22:07:26Z",
   "build": "1c8c43a1",
   "committed_at": "2026-12-05T18:30:06Z",
   "round_trip": {
@@ -727,6 +727,55 @@
         "mean_similarity": 0.44388479262672814
       }
     ]
+  },
+  "structure": {
+    "exports": 657,
+    "ged_measured": 651,
+    "ged_exact": 289,
+    "ged_mean": 14.643625192012289,
+    "ged_median": 5.0,
+    "ged_p90": 33.0,
+    "ged_buckets": [
+      {
+        "label": "0",
+        "count": 289
+      },
+      {
+        "label": "1-2",
+        "count": 5
+      },
+      {
+        "label": "3-5",
+        "count": 104
+      },
+      {
+        "label": "6-10",
+        "count": 74
+      },
+      {
+        "label": "11-20",
+        "count": 78
+      },
+      {
+        "label": "21+",
+        "count": 101
+      }
+    ],
+    "ged_unmeasured": [
+      {
+        "label": "absent",
+        "count": 6
+      }
+    ],
+    "type_measured": 651,
+    "type_mean": 0.3407742506912438,
+    "type_unmeasured": [
+      {
+        "label": "noGT",
+        "count": 6
+      }
+    ],
+    "slice_run": "profile dev-decompile, lane D"
   },
   "fp_suite": {
     "artefacts": 169,
@@ -1754,6 +1803,39 @@
       ]
     }
   ],
+  "measured": [
+    {
+      "group": "decproof rows",
+      "build": "2c1af883",
+      "at": "2026-12-05T00:00:00Z",
+      "date_only": true
+    },
+    {
+      "group": "DecBench",
+      "build": "1c8c43a1",
+      "at": "2026-12-05T21:12:11Z"
+    },
+    {
+      "group": "T1",
+      "build": "1c8c43a1",
+      "at": "2026-12-05T18:32:04Z"
+    },
+    {
+      "group": "T3",
+      "build": "1c8c43a1",
+      "at": "2026-12-05T18:33:49Z"
+    },
+    {
+      "group": "robustness",
+      "build": "1c8c43a1",
+      "at": "2026-12-05T20:54:07Z"
+    },
+    {
+      "group": "fp-suite",
+      "build": "059e0acc",
+      "at": "2026-12-05T18:30:14Z"
+    }
+  ],
   "gates": [
     {
       "name": "T1",
@@ -1787,8 +1869,8 @@
     "issues_opened_7d": 2,
     "issues_closed_7d": 9,
     "prs_merged_7d": 68,
-    "prs_approved": 0,
-    "prs_in_review": 5,
-    "prs_needs_fix": 2
+    "prs_approved": 1,
+    "prs_in_review": 4,
+    "prs_needs_fix": 1
   }
 }
