@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T08:39:18Z",
+  "generated_at": "2026-12-06T10:48:17Z",
   "build": "ed033f42",
   "committed_at": "2026-12-06T07:47:26Z",
   "round_trip": {
@@ -1051,6 +1051,76 @@
     "similarity": 0.2697,
     "unbuilt_programs": 15
   },
+  "robustness": {
+    "inputs": 406,
+    "finished": 404,
+    "stopped": 2,
+    "killed": 0,
+    "timed_out": 0,
+    "failed": 0,
+    "seconds": 6754,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 221,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 5679
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 291
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 14,
+        "stopped": 2,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 784
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 209,
+        "rss_mb": 323,
+        "seconds": 45.26
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "finished",
+        "heap_mib": 580,
+        "rss_mb": 968,
+        "seconds": 193.3
+      },
+      {
+        "label": "largest image",
+        "outcome": "finished",
+        "heap_mib": 1633,
+        "rss_mb": 2099,
+        "seconds": 415.13
+      }
+    ]
+  },
   "per_function": {
     "rows": [
       {
@@ -1762,6 +1832,11 @@
       "at": "2026-12-06T07:50:51Z"
     },
     {
+      "group": "robustness",
+      "build": "ed033f42",
+      "at": "2026-12-06T10:43:40Z"
+    },
+    {
       "group": "fp-suite",
       "build": "ed033f42",
       "at": "2026-12-06T07:47:32Z"
@@ -1795,13 +1870,13 @@
   ],
   "work": {
     "open_issues": 46,
-    "open_prs": 5,
-    "branches": 10,
+    "open_prs": 7,
+    "branches": 12,
     "issues_opened_7d": 2,
     "issues_closed_7d": 9,
     "prs_merged_7d": 76,
-    "prs_approved": 0,
+    "prs_approved": 1,
     "prs_in_review": 4,
-    "prs_needs_fix": 2
+    "prs_needs_fix": 3
   }
 }
