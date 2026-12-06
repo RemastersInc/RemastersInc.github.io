@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T05:42:34Z",
+  "generated_at": "2026-12-06T06:34:14Z",
   "build": "d0f0a9d0",
   "committed_at": "2026-12-06T04:05:14Z",
   "round_trip": {
@@ -1395,10 +1395,10 @@
   "references": [
     {
       "name": "Kuna",
-      "pin": "eb91b37f",
-      "measured_on": "2026-12-05",
+      "pin": "e543d47c",
+      "measured_on": "2026-12-06",
       "zoo": "d9b0ce218777",
-      "build": "4c171cf5185b",
+      "build": "a334f1b9a451",
       "engine": "37be4aaa52e8",
       "rows": [
         {
@@ -1450,7 +1450,7 @@
             "narrow_kept": 92
           },
           "cost": {
-            "cpu_s": 19.37083,
+            "cpu_s": 20.444196999999992,
             "samples": 224,
             "functions": 3530
           },
@@ -1485,21 +1485,21 @@
               "loop": 1122
             },
             "recovered": {
-              "if": 3308,
+              "if": 3306,
               "switch": 83,
               "cast": 4888,
-              "token": 261226,
+              "token": 261214,
               "goto": 184,
               "loop": 1261
             }
           },
           "similarity": {
-            "total": 722.863257515564,
+            "total": 723.1061146584212,
             "count": 1562
           },
           "edits": {
-            "edits": 157209,
-            "tokens": 253157,
+            "edits": 157193,
+            "tokens": 253145,
             "measured": 1562,
             "absent": 0
           },
@@ -1517,7 +1517,7 @@
             "narrow_kept": 233
           },
           "cost": {
-            "cpu_s": 16.043327000000005,
+            "cpu_s": 16.835716000000005,
             "samples": 224,
             "functions": 3856
           },
@@ -1552,21 +1552,21 @@
               "loop": 971
             },
             "recovered": {
-              "if": 4109,
+              "if": 4107,
               "switch": 64,
               "cast": 7329,
-              "token": 325640,
+              "token": 325626,
               "goto": 599,
               "loop": 1499
             }
           },
           "similarity": {
-            "total": 497.6812569815004,
+            "total": 497.666701955776,
             "count": 1278
           },
           "edits": {
-            "edits": 222156,
-            "tokens": 310291,
+            "edits": 222151,
+            "tokens": 310278,
             "measured": 1278,
             "absent": 0
           },
@@ -1584,7 +1584,7 @@
             "narrow_kept": 123
           },
           "cost": {
-            "cpu_s": 17.866255000000017,
+            "cpu_s": 17.561504,
             "samples": 214,
             "functions": 3508
           },
@@ -1619,21 +1619,21 @@
               "loop": 959
             },
             "recovered": {
-              "if": 7479,
+              "if": 7476,
               "switch": 90,
               "cast": 16609,
-              "token": 587415,
+              "token": 587396,
               "goto": 1583,
               "loop": 1256
             }
           },
           "similarity": {
-            "total": 424.82656713102045,
+            "total": 424.8218793672998,
             "count": 1253
           },
           "edits": {
-            "edits": 459715,
-            "tokens": 552683,
+            "edits": 459705,
+            "tokens": 552665,
             "measured": 1253,
             "absent": 0
           },
@@ -1651,7 +1651,7 @@
             "narrow_kept": 78
           },
           "cost": {
-            "cpu_s": 20.249368,
+            "cpu_s": 20.790942,
             "samples": 224,
             "functions": 3588
           },
@@ -1686,21 +1686,21 @@
               "loop": 972
             },
             "recovered": {
-              "if": 4423,
+              "if": 4418,
               "switch": 31,
               "cast": 8649,
-              "token": 363029,
+              "token": 363000,
               "goto": 586,
               "loop": 1437
             }
           },
           "similarity": {
-            "total": 484.768743565945,
+            "total": 484.7683479844254,
             "count": 1278
           },
           "edits": {
-            "edits": 255543,
-            "tokens": 344231,
+            "edits": 255524,
+            "tokens": 344204,
             "measured": 1278,
             "absent": 0
           },
@@ -1718,7 +1718,7 @@
             "narrow_kept": 124
           },
           "cost": {
-            "cpu_s": 15.75949100000001,
+            "cpu_s": 15.839171,
             "samples": 214,
             "functions": 3555
           },
@@ -1800,8 +1800,8 @@
     "issues_opened_7d": 2,
     "issues_closed_7d": 9,
     "prs_merged_7d": 73,
-    "prs_approved": 0,
+    "prs_approved": 1,
     "prs_in_review": 3,
-    "prs_needs_fix": 4
+    "prs_needs_fix": 3
   }
 }
