@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T04:11:28Z",
+  "generated_at": "2026-12-06T05:07:36Z",
   "build": "d0f0a9d0",
   "committed_at": "2026-12-06T04:05:14Z",
   "round_trip": {
@@ -946,7 +946,7 @@
     {
       "group": "T1",
       "build": "d0f0a9d0",
-      "at": "2026-12-06T04:07:15Z"
+      "at": "2026-12-06T05:03:45Z"
     },
     {
       "group": "fp-suite",
@@ -958,16 +958,16 @@
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 120,
+      "seconds": 20,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 63
+          "seconds": 2
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 41
+          "seconds": 3
         },
         {
           "label": "crate tests",
@@ -975,7 +975,7 @@
         },
         {
           "label": "no Python",
-          "seconds": 16
+          "seconds": 15
         }
       ]
     }
