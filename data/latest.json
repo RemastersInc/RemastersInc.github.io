@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T15:20:42Z",
-  "build": "3b04d457",
-  "committed_at": "2026-12-07T14:20:05Z",
+  "generated_at": "2026-12-07T17:27:36Z",
+  "build": "af33f83e",
+  "committed_at": "2026-12-07T16:48:33Z",
   "round_trip": {
     "units": 657,
     "pass": 629,
@@ -691,17 +691,17 @@
         "count": 6
       }
     ],
-    "edits": 137321,
+    "edits": 135706,
     "exact": 5,
-    "mean_similarity": 0.4083265745007681,
-    "median_similarity": 0.3933,
+    "mean_similarity": 0.4095327188940093,
+    "median_similarity": 0.3947,
     "histogram": [
       9,
-      58,
-      147,
+      56,
+      148,
       120,
-      126,
-      94,
+      125,
+      96,
       53,
       25,
       13,
@@ -711,20 +711,20 @@
       {
         "label": "amd64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 43363,
-        "mean_similarity": 0.43550599078341035
+        "edits": 42677,
+        "mean_similarity": 0.4370511520737329
       },
       {
         "label": "amd64_linux_musl-gcc14_O2",
         "measured": 217,
-        "edits": 52258,
-        "mean_similarity": 0.34488617511520725
+        "edits": 51998,
+        "mean_similarity": 0.34525207373271893
       },
       {
         "label": "arm64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 41700,
-        "mean_similarity": 0.44458755760368673
+        "edits": 41031,
+        "mean_similarity": 0.44629493087557615
       }
     ]
   },
@@ -742,7 +742,7 @@
     "lines_recovered": 410060,
     "lines_source": 101462,
     "helpers": 57711,
-    "casts": 203347,
+    "casts": 200222,
     "gotos": 237,
     "targets": [
       {
@@ -940,42 +940,41 @@
         "wrong_value": 207
       }
     ],
-    "source": "merge-check",
-    "identical_to": "f26a0c3b"
+    "source": "merge-check"
   },
   "measured": [
     {
       "group": "T1",
-      "build": "3b04d457",
-      "at": "2026-12-07T15:13:53Z"
+      "build": "af33f83e",
+      "at": "2026-12-07T17:20:24Z"
     },
     {
       "group": "fp-suite",
-      "build": "f26a0c3b",
-      "at": "2026-12-07T14:20:15Z"
+      "build": "af33f83e",
+      "at": "2026-12-07T16:48:39Z"
     }
   ],
   "upstream": [
     {
       "name": "Kuna",
       "sha": "094cf90fa287",
-      "checked_at": "2026-12-07T15:15:37Z"
+      "checked_at": "2026-12-07T17:20:58Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 188,
+      "seconds": 69,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 82
+          "seconds": 34
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 84
+          "seconds": 16
         },
         {
           "label": "crate tests",
@@ -983,20 +982,20 @@
         },
         {
           "label": "no Python",
-          "seconds": 22
+          "seconds": 19
         }
       ]
     }
   ],
   "work": {
     "open_issues": 45,
-    "open_prs": 6,
-    "branches": 12,
+    "open_prs": 9,
+    "branches": 15,
     "issues_opened_7d": 2,
     "issues_closed_7d": 10,
-    "prs_merged_7d": 104,
-    "prs_approved": 0,
-    "prs_in_review": 4,
+    "prs_merged_7d": 106,
+    "prs_approved": 1,
+    "prs_in_review": 7,
     "prs_needs_fix": 2
   }
 }
