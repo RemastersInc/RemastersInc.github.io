@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T15:24:27Z",
+  "generated_at": "2026-12-08T15:53:39Z",
   "build": "09c023a3",
   "committed_at": "2026-12-08T14:50:11Z",
   "round_trip": {
@@ -942,76 +942,11 @@
     ],
     "source": "merge-check"
   },
-  "round_trip_t3": {
-    "units": 5056,
-    "pass": 4820,
-    "verdicts": [
-      {
-        "label": "pass",
-        "count": 4820
-      },
-      {
-        "label": "fail-diff",
-        "count": 122
-      },
-      {
-        "label": "fail-crash-dec",
-        "count": 74
-      },
-      {
-        "label": "fail-compile-export",
-        "count": 25
-      },
-      {
-        "label": "fail-build-dec",
-        "count": 15
-      }
-    ],
-    "targets": [
-      {
-        "label": "amd64_linux_musl-gcc14_O0",
-        "units": 983,
-        "pass": 939
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_O0_ssp",
-        "units": 983,
-        "pass": 939
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_O2",
-        "units": 983,
-        "pass": 940
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_Os",
-        "units": 141,
-        "pass": 136
-      },
-      {
-        "label": "arm64_linux_musl-gcc14_O0",
-        "units": 983,
-        "pass": 933
-      },
-      {
-        "label": "arm64_linux_musl-gcc14_O2",
-        "units": 983,
-        "pass": 933
-      }
-    ],
-    "similarity": 0.2701,
-    "unbuilt_programs": 15
-  },
   "measured": [
     {
       "group": "T1",
       "build": "09c023a3",
-      "at": "2026-12-08T14:59:30Z"
-    },
-    {
-      "group": "T3",
-      "build": "09c023a3",
-      "at": "2026-12-08T15:00:55Z"
+      "at": "2026-12-08T15:45:10Z"
     },
     {
       "group": "fp-suite",
@@ -1022,45 +957,45 @@
   "upstream": [
     {
       "name": "Kuna",
-      "sha": "9f97129fa945",
-      "checked_at": "2026-12-08T15:17:49Z"
+      "sha": "5bff994e39d0",
+      "checked_at": "2026-12-08T15:45:50Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 90,
+      "seconds": 43,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 5
+          "seconds": 3
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 6
+          "seconds": 7
         },
         {
           "label": "crate tests",
-          "seconds": 5
+          "seconds": 2
         },
         {
           "label": "no Python",
-          "seconds": 74
+          "seconds": 31
         }
       ]
     }
   ],
   "work": {
     "open_issues": 50,
-    "open_prs": 3,
-    "branches": 14,
+    "open_prs": 2,
+    "branches": 13,
     "issues_opened_7d": 7,
     "issues_closed_7d": 10,
-    "prs_merged_7d": 137,
-    "prs_approved": 3,
-    "prs_in_review": 0,
+    "prs_merged_7d": 139,
+    "prs_approved": 1,
+    "prs_in_review": 1,
     "prs_needs_fix": 0
   }
 }
