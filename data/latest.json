@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T15:10:32Z",
+  "generated_at": "2026-12-08T15:24:27Z",
   "build": "09c023a3",
   "committed_at": "2026-12-08T14:50:11Z",
   "round_trip": {
@@ -942,11 +942,76 @@
     ],
     "source": "merge-check"
   },
+  "round_trip_t3": {
+    "units": 5056,
+    "pass": 4820,
+    "verdicts": [
+      {
+        "label": "pass",
+        "count": 4820
+      },
+      {
+        "label": "fail-diff",
+        "count": 122
+      },
+      {
+        "label": "fail-crash-dec",
+        "count": 74
+      },
+      {
+        "label": "fail-compile-export",
+        "count": 25
+      },
+      {
+        "label": "fail-build-dec",
+        "count": 15
+      }
+    ],
+    "targets": [
+      {
+        "label": "amd64_linux_musl-gcc14_O0",
+        "units": 983,
+        "pass": 939
+      },
+      {
+        "label": "amd64_linux_musl-gcc14_O0_ssp",
+        "units": 983,
+        "pass": 939
+      },
+      {
+        "label": "amd64_linux_musl-gcc14_O2",
+        "units": 983,
+        "pass": 940
+      },
+      {
+        "label": "amd64_linux_musl-gcc14_Os",
+        "units": 141,
+        "pass": 136
+      },
+      {
+        "label": "arm64_linux_musl-gcc14_O0",
+        "units": 983,
+        "pass": 933
+      },
+      {
+        "label": "arm64_linux_musl-gcc14_O2",
+        "units": 983,
+        "pass": 933
+      }
+    ],
+    "similarity": 0.2701,
+    "unbuilt_programs": 15
+  },
   "measured": [
     {
       "group": "T1",
       "build": "09c023a3",
       "at": "2026-12-08T14:59:30Z"
+    },
+    {
+      "group": "T3",
+      "build": "09c023a3",
+      "at": "2026-12-08T15:00:55Z"
     },
     {
       "group": "fp-suite",
@@ -958,7 +1023,7 @@
     {
       "name": "Kuna",
       "sha": "9f97129fa945",
-      "checked_at": "2026-12-08T15:00:53Z"
+      "checked_at": "2026-12-08T15:17:49Z"
     }
   ],
   "gates": [
