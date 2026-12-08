@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T19:11:16Z",
+  "generated_at": "2026-12-08T20:44:16Z",
   "build": "9f9842aa",
   "committed_at": "2026-12-08T17:55:05Z",
   "round_trip": {
@@ -1052,6 +1052,86 @@
     "similarity": 0.2701,
     "unbuilt_programs": 15
   },
+  "robustness": {
+    "inputs": 406,
+    "finished": 403,
+    "stopped": 3,
+    "killed": 0,
+    "timed_out": 0,
+    "failed": 0,
+    "seconds": 4849,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "wall_limit_seconds": 1200,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "image_wall_limit_seconds": 4800,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 220,
+        "stopped": 1,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 3732
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 244
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 14,
+        "stopped": 2,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 873
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 154,
+        "rss_mb": 359,
+        "seconds": 38.72
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "finished",
+        "heap_mib": 757,
+        "rss_mb": 1283,
+        "seconds": 141.29
+      },
+      {
+        "label": "largest image",
+        "outcome": "finished",
+        "heap_mib": 779,
+        "rss_mb": 1267,
+        "seconds": 224.05
+      }
+    ],
+    "borderline": [],
+    "stops": {
+      "band_percent": 5,
+      "cpu_seconds": 315.0,
+      "wall_seconds": 1260,
+      "heap_mib": 2151,
+      "rss_mb": 5376
+    }
+  },
   "per_function": {
     "rows": [
       {
@@ -1762,6 +1842,11 @@
       "at": "2026-12-08T18:40:10Z"
     },
     {
+      "group": "robustness",
+      "build": "9f9842aa",
+      "at": "2026-12-08T20:40:11Z"
+    },
+    {
       "group": "fp-suite",
       "build": "6a6c97ac",
       "at": "2026-12-08T17:55:15Z"
@@ -1771,7 +1856,7 @@
     {
       "name": "Kuna",
       "sha": "7b341790e20a",
-      "checked_at": "2026-12-08T19:07:07Z"
+      "checked_at": "2026-12-08T20:40:13Z"
     }
   ],
   "gates": [
