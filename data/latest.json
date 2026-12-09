@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T21:23:11Z",
+  "generated_at": "2026-12-09T21:38:49Z",
   "build": "6717dc57",
   "committed_at": "2026-12-09T16:38:42Z",
   "round_trip": {
@@ -1130,9 +1130,6 @@
       "wall_seconds": 1260,
       "heap_mib": 2151,
       "rss_mb": 5376
-    },
-    "changes": {
-      "inputs": []
     }
   },
   "per_function": {
@@ -1859,7 +1856,7 @@
     {
       "name": "Kuna",
       "sha": "7b341790e20a",
-      "checked_at": "2026-12-09T21:13:31Z"
+      "checked_at": "2026-12-09T21:32:33Z"
     }
   ],
   "gates": [
