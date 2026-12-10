@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T14:55:32Z",
-  "build": "6df7b133",
-  "committed_at": "2026-12-10T11:42:11Z",
+  "generated_at": "2026-12-10T21:27:56Z",
+  "build": "631463ee",
+  "committed_at": "2026-12-10T21:18:57Z",
   "round_trip": {
     "units": 657,
     "pass": 629,
@@ -728,55 +728,6 @@
       }
     ]
   },
-  "structure": {
-    "exports": 657,
-    "ged_measured": 651,
-    "ged_exact": 289,
-    "ged_mean": 14.706605222734256,
-    "ged_median": 5.0,
-    "ged_p90": 33.0,
-    "ged_buckets": [
-      {
-        "label": "0",
-        "count": 289
-      },
-      {
-        "label": "1-2",
-        "count": 5
-      },
-      {
-        "label": "3-5",
-        "count": 104
-      },
-      {
-        "label": "6-10",
-        "count": 74
-      },
-      {
-        "label": "11-20",
-        "count": 79
-      },
-      {
-        "label": "21+",
-        "count": 100
-      }
-    ],
-    "ged_unmeasured": [
-      {
-        "label": "absent",
-        "count": 6
-      }
-    ],
-    "type_measured": 651,
-    "type_mean": 0.3415354354838704,
-    "type_unmeasured": [
-      {
-        "label": "noGT",
-        "count": 6
-      }
-    ],
-    "slice_run": "profile dev-decompile, lane D"
-  },
   "fp_suite": {
     "artefacts": 169,
     "functions": 53618,
@@ -989,111 +940,42 @@
         "wrong_value": 207
       }
     ],
-    "source": "merge-check"
-  },
-  "round_trip_t3": {
-    "units": 5056,
-    "pass": 4820,
-    "verdicts": [
-      {
-        "label": "pass",
-        "count": 4820
-      },
-      {
-        "label": "fail-diff",
-        "count": 122
-      },
-      {
-        "label": "fail-crash-dec",
-        "count": 74
-      },
-      {
-        "label": "fail-compile-export",
-        "count": 25
-      },
-      {
-        "label": "fail-build-dec",
-        "count": 15
-      }
-    ],
-    "targets": [
-      {
-        "label": "amd64_linux_musl-gcc14_O0",
-        "units": 983,
-        "pass": 939
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_O0_ssp",
-        "units": 983,
-        "pass": 939
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_O2",
-        "units": 983,
-        "pass": 940
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_Os",
-        "units": 141,
-        "pass": 136
-      },
-      {
-        "label": "arm64_linux_musl-gcc14_O0",
-        "units": 983,
-        "pass": 933
-      },
-      {
-        "label": "arm64_linux_musl-gcc14_O2",
-        "units": 983,
-        "pass": 933
-      }
-    ],
-    "similarity": 0.2701,
-    "unbuilt_programs": 15
+    "source": "merge-check",
+    "identical_to": "6df7b133"
   },
   "measured": [
     {
-      "group": "DecBench",
-      "build": "6df7b133",
-      "at": "2026-12-10T12:45:35Z"
-    },
-    {
       "group": "T1",
-      "build": "6df7b133",
-      "at": "2026-12-10T12:42:20Z"
-    },
-    {
-      "group": "T3",
-      "build": "6df7b133",
-      "at": "2026-12-10T12:45:36Z"
+      "build": "631463ee",
+      "at": "2026-12-10T21:20:44Z"
     },
     {
       "group": "fp-suite",
       "build": "6df7b133",
-      "at": "2026-12-10T11:42:16Z"
+      "at": "2026-12-10T21:19:03Z"
     }
   ],
   "upstream": [
     {
       "name": "Kuna",
       "sha": "7b341790e20a",
-      "checked_at": "2026-12-10T14:51:18Z"
+      "checked_at": "2026-12-10T21:23:33Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 37,
+      "seconds": 230,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 2
+          "seconds": 59
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 3
+          "seconds": 139
         },
         {
           "label": "crate tests",
@@ -1108,13 +990,13 @@
   ],
   "work": {
     "open_issues": 70,
-    "open_prs": 3,
-    "branches": 15,
+    "open_prs": 4,
+    "branches": 16,
     "issues_opened_7d": 26,
     "issues_closed_7d": 7,
-    "prs_merged_7d": 125,
-    "prs_approved": 2,
-    "prs_in_review": 0,
+    "prs_merged_7d": 126,
+    "prs_approved": 1,
+    "prs_in_review": 2,
     "prs_needs_fix": 1
   }
 }
