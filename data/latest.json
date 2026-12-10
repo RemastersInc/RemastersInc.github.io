@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T23:55:05Z",
+  "generated_at": "2026-12-10T01:51:44Z",
   "build": "62356b88",
   "committed_at": "2026-12-09T22:49:15Z",
   "round_trip": {
@@ -1051,6 +1051,133 @@
     "similarity": 0.2701,
     "unbuilt_programs": 15
   },
+  "robustness": {
+    "inputs": 406,
+    "finished": 404,
+    "stopped": 1,
+    "killed": 0,
+    "timed_out": 1,
+    "failed": 0,
+    "seconds": 5501,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "wall_limit_seconds": 1200,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "image_wall_limit_seconds": 4800,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 221,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 4117
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 262
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 14,
+        "stopped": 1,
+        "killed": 0,
+        "timed_out": 1,
+        "failed": 0,
+        "seconds": 1122
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 154,
+        "rss_mb": 316,
+        "seconds": 40.62
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "finished",
+        "heap_mib": 475,
+        "rss_mb": 811,
+        "seconds": 154.65
+      },
+      {
+        "label": "largest image",
+        "outcome": "finished",
+        "heap_mib": 709,
+        "rss_mb": 1087,
+        "seconds": 215.38
+      }
+    ],
+    "borderline": [],
+    "stops": {
+      "band_percent": 5,
+      "cpu_seconds": 315.0,
+      "wall_seconds": 1260,
+      "heap_mib": 2151,
+      "rss_mb": 5376
+    },
+    "changes": {
+      "inputs": [
+        {
+          "collection": "decbench",
+          "label": "DecBench program 3e858b, -O2",
+          "before": "stopped",
+          "after": "finished",
+          "figures": [
+            {
+              "limit": "cpu",
+              "before": 116.15,
+              "after": 269.1,
+              "cap": 300,
+              "stop": 315.0
+            },
+            {
+              "limit": "heap",
+              "before": 2151.0,
+              "after": 1771.0,
+              "cap": 2048,
+              "stop": 2151.0
+            }
+          ]
+        },
+        {
+          "collection": "real",
+          "label": "real program 1acc9a",
+          "before": "stopped",
+          "after": "timed-out",
+          "figures": [
+            {
+              "limit": "cpu",
+              "before": 124.17,
+              "after": 315.05,
+              "cap": 300,
+              "stop": 315.0
+            },
+            {
+              "limit": "heap",
+              "before": 2151.0,
+              "cap": 2048,
+              "stop": 2151.0
+            }
+          ]
+        }
+      ]
+    }
+  },
   "per_function": {
     "rows": [
       {
@@ -1761,6 +1888,11 @@
       "at": "2026-12-09T23:08:29Z"
     },
     {
+      "group": "robustness",
+      "build": "62356b88",
+      "at": "2026-12-10T01:42:59Z"
+    },
+    {
       "group": "fp-suite",
       "build": "62356b88",
       "at": "2026-12-09T22:49:23Z"
@@ -1770,7 +1902,7 @@
     {
       "name": "Kuna",
       "sha": "7b341790e20a",
-      "checked_at": "2026-12-09T23:50:26Z"
+      "checked_at": "2026-12-10T01:43:02Z"
     }
   ],
   "gates": [
@@ -1800,14 +1932,14 @@
     }
   ],
   "work": {
-    "open_issues": 53,
+    "open_issues": 65,
     "open_prs": 5,
     "branches": 17,
-    "issues_opened_7d": 10,
-    "issues_closed_7d": 8,
-    "prs_merged_7d": 135,
-    "prs_approved": 1,
+    "issues_opened_7d": 21,
+    "issues_closed_7d": 7,
+    "prs_merged_7d": 121,
+    "prs_approved": 2,
     "prs_in_review": 1,
-    "prs_needs_fix": 4
+    "prs_needs_fix": 3
   }
 }
