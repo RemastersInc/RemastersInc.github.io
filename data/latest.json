@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T12:36:41Z",
-  "build": "3ab92bf9",
-  "committed_at": "2026-12-10T11:30:18Z",
+  "generated_at": "2026-12-10T12:47:26Z",
+  "build": "6df7b133",
+  "committed_at": "2026-12-10T11:42:11Z",
   "round_trip": {
     "units": 657,
     "pass": 629,
@@ -728,55 +728,6 @@
       }
     ]
   },
-  "structure": {
-    "exports": 657,
-    "ged_measured": 651,
-    "ged_exact": 289,
-    "ged_mean": 14.706605222734256,
-    "ged_median": 5.0,
-    "ged_p90": 33.0,
-    "ged_buckets": [
-      {
-        "label": "0",
-        "count": 289
-      },
-      {
-        "label": "1-2",
-        "count": 5
-      },
-      {
-        "label": "3-5",
-        "count": 104
-      },
-      {
-        "label": "6-10",
-        "count": 74
-      },
-      {
-        "label": "11-20",
-        "count": 79
-      },
-      {
-        "label": "21+",
-        "count": 100
-      }
-    ],
-    "ged_unmeasured": [
-      {
-        "label": "absent",
-        "count": 6
-      }
-    ],
-    "type_measured": 651,
-    "type_mean": 0.3415354354838704,
-    "type_unmeasured": [
-      {
-        "label": "noGT",
-        "count": 6
-      }
-    ],
-    "slice_run": "profile dev-decompile, lane D"
-  },
   "fp_suite": {
     "artefacts": 169,
     "functions": 53618,
@@ -989,112 +940,41 @@
         "wrong_value": 207
       }
     ],
-    "source": "merge-check",
-    "identical_to": "53088fd2"
-  },
-  "round_trip_t3": {
-    "units": 5056,
-    "pass": 4820,
-    "verdicts": [
-      {
-        "label": "pass",
-        "count": 4820
-      },
-      {
-        "label": "fail-diff",
-        "count": 122
-      },
-      {
-        "label": "fail-crash-dec",
-        "count": 74
-      },
-      {
-        "label": "fail-compile-export",
-        "count": 25
-      },
-      {
-        "label": "fail-build-dec",
-        "count": 15
-      }
-    ],
-    "targets": [
-      {
-        "label": "amd64_linux_musl-gcc14_O0",
-        "units": 983,
-        "pass": 939
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_O0_ssp",
-        "units": 983,
-        "pass": 939
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_O2",
-        "units": 983,
-        "pass": 940
-      },
-      {
-        "label": "amd64_linux_musl-gcc14_Os",
-        "units": 141,
-        "pass": 136
-      },
-      {
-        "label": "arm64_linux_musl-gcc14_O0",
-        "units": 983,
-        "pass": 933
-      },
-      {
-        "label": "arm64_linux_musl-gcc14_O2",
-        "units": 983,
-        "pass": 933
-      }
-    ],
-    "similarity": 0.2701,
-    "unbuilt_programs": 15
+    "source": "merge-check"
   },
   "measured": [
     {
-      "group": "DecBench",
-      "build": "3ab92bf9",
-      "at": "2026-12-10T11:44:35Z"
-    },
-    {
       "group": "T1",
-      "build": "3ab92bf9",
-      "at": "2026-12-10T11:44:03Z"
-    },
-    {
-      "group": "T3",
-      "build": "3ab92bf9",
-      "at": "2026-12-10T11:44:36Z"
+      "build": "6df7b133",
+      "at": "2026-12-10T12:42:20Z"
     },
     {
       "group": "fp-suite",
-      "build": "53088fd2",
-      "at": "2026-12-10T11:30:24Z"
+      "build": "6df7b133",
+      "at": "2026-12-10T11:42:16Z"
     }
   ],
   "upstream": [
     {
       "name": "Kuna",
       "sha": "7b341790e20a",
-      "checked_at": "2026-12-10T12:31:17Z"
+      "checked_at": "2026-12-10T12:42:54Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 35,
+      "seconds": 37,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 3
+          "seconds": 2
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 2
+          "seconds": 3
         },
         {
           "label": "crate tests",
@@ -1102,7 +982,7 @@
         },
         {
           "label": "no Python",
-          "seconds": 29
+          "seconds": 31
         }
       ]
     }
