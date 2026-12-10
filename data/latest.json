@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T11:23:27Z",
+  "generated_at": "2026-12-10T11:33:08Z",
   "build": "53088fd2",
   "committed_at": "2026-12-10T09:43:55Z",
   "round_trip": {
@@ -1770,7 +1770,7 @@
     {
       "name": "Kuna",
       "sha": "7b341790e20a",
-      "checked_at": "2026-12-10T11:18:19Z"
+      "checked_at": "2026-12-10T11:28:08Z"
     }
   ],
   "gates": [
@@ -1805,9 +1805,9 @@
     "branches": 16,
     "issues_opened_7d": 26,
     "issues_closed_7d": 7,
-    "prs_merged_7d": 123,
-    "prs_approved": 4,
-    "prs_in_review": 0,
+    "prs_merged_7d": 124,
+    "prs_approved": 3,
+    "prs_in_review": 1,
     "prs_needs_fix": 0
   }
 }
