@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T07:37:38Z",
+  "generated_at": "2026-12-11T07:53:20Z",
   "build": "631463ee",
   "committed_at": "2026-12-10T21:18:57Z",
   "round_trip": {
@@ -1476,10 +1476,10 @@
   "references": [
     {
       "name": "Kuna",
-      "pin": "758de7c1",
+      "pin": "034c181a",
       "measured_on": "2026-12-11",
       "zoo": "d9b0ce218777",
-      "build": "7e60d5269922",
+      "build": "fc6899ecf494",
       "engine": "37be4aaa52e8",
       "rows": [
         {
@@ -1531,7 +1531,7 @@
             "narrow_kept": 92
           },
           "cost": {
-            "cpu_s": 18.685184000000024,
+            "cpu_s": 18.22189700000001,
             "samples": 224,
             "functions": 3530
           },
@@ -1598,7 +1598,7 @@
             "narrow_kept": 233
           },
           "cost": {
-            "cpu_s": 15.638064,
+            "cpu_s": 15.290555999999992,
             "samples": 224,
             "functions": 3856
           },
@@ -1665,7 +1665,7 @@
             "narrow_kept": 123
           },
           "cost": {
-            "cpu_s": 15.368221999999996,
+            "cpu_s": 15.211493999999991,
             "samples": 214,
             "functions": 3508
           },
@@ -1732,7 +1732,7 @@
             "narrow_kept": 78
           },
           "cost": {
-            "cpu_s": 19.231208999999996,
+            "cpu_s": 18.797764000000008,
             "samples": 224,
             "functions": 3588
           },
@@ -1799,7 +1799,7 @@
             "narrow_kept": 124
           },
           "cost": {
-            "cpu_s": 14.596755,
+            "cpu_s": 14.334088000000008,
             "samples": 214,
             "functions": 3555
           },
@@ -1856,7 +1856,7 @@
     {
       "name": "Kuna",
       "sha": "034c181a0b2e",
-      "checked_at": "2026-12-11T07:33:19Z"
+      "checked_at": "2026-12-11T07:48:58Z"
     }
   ],
   "gates": [
