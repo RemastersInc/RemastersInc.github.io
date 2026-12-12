@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T00:38:56Z",
+  "generated_at": "2026-12-12T01:25:28Z",
   "build": "631463ee",
   "committed_at": "2026-12-10T21:18:57Z",
   "round_trip": {
@@ -727,6 +727,55 @@
         "mean_similarity": 0.44629493087557615
       }
     ]
+  },
+  "structure": {
+    "exports": 657,
+    "ged_measured": 651,
+    "ged_exact": 289,
+    "ged_mean": 14.706605222734256,
+    "ged_median": 5.0,
+    "ged_p90": 33.0,
+    "ged_buckets": [
+      {
+        "label": "0",
+        "count": 289
+      },
+      {
+        "label": "1-2",
+        "count": 5
+      },
+      {
+        "label": "3-5",
+        "count": 104
+      },
+      {
+        "label": "6-10",
+        "count": 74
+      },
+      {
+        "label": "11-20",
+        "count": 79
+      },
+      {
+        "label": "21+",
+        "count": 100
+      }
+    ],
+    "ged_unmeasured": [
+      {
+        "label": "absent",
+        "count": 6
+      }
+    ],
+    "type_measured": 651,
+    "type_mean": 0.3415354354838704,
+    "type_unmeasured": [
+      {
+        "label": "noGT",
+        "count": 6
+      }
+    ],
+    "slice_run": "profile dev-decompile, lane D"
   },
   "fp_suite": {
     "artefacts": 169,
@@ -1778,6 +1827,11 @@
       "at": "2026-12-11T22:29:55Z"
     },
     {
+      "group": "DecBench",
+      "build": "631463ee",
+      "at": "2026-12-11T22:11:01Z"
+    },
+    {
       "group": "T1",
       "build": "631463ee",
       "at": "2026-12-11T22:10:18Z"
@@ -1802,7 +1856,7 @@
     {
       "name": "Kuna",
       "sha": "ef9273bbd1da",
-      "checked_at": "2026-12-12T00:33:49Z"
+      "checked_at": "2026-12-12T01:20:54Z"
     }
   ],
   "gates": [
@@ -1833,13 +1887,13 @@
   ],
   "work": {
     "open_issues": 72,
-    "open_prs": 9,
-    "branches": 21,
+    "open_prs": 8,
+    "branches": 20,
     "issues_opened_7d": 27,
     "issues_closed_7d": 6,
-    "prs_merged_7d": 108,
-    "prs_approved": 8,
-    "prs_in_review": 1,
+    "prs_merged_7d": 110,
+    "prs_approved": 7,
+    "prs_in_review": 0,
     "prs_needs_fix": 1
   }
 }
