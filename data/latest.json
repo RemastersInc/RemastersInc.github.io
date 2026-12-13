@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T12:02:28Z",
+  "generated_at": "2026-12-13T12:12:50Z",
   "build": "2863af70",
   "committed_at": "2026-12-13T10:17:33Z",
   "round_trip": {
@@ -1771,7 +1771,7 @@
     {
       "name": "Kuna",
       "sha": "95d1cd0fdf18",
-      "checked_at": "2026-12-13T11:55:29Z"
+      "checked_at": "2026-12-13T12:07:26Z"
     }
   ],
   "gates": [
