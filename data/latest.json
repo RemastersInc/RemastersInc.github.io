@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T09:32:36Z",
+  "generated_at": "2026-12-13T10:29:26Z",
   "build": "c3467bd2",
   "committed_at": "2026-12-13T05:30:11Z",
   "round_trip": {
@@ -1130,9 +1130,6 @@
       "wall_seconds": 1260,
       "heap_mib": 2151,
       "rss_mb": 5376
-    },
-    "changes": {
-      "inputs": []
     }
   },
   "per_function": {
@@ -1858,8 +1855,8 @@
   "upstream": [
     {
       "name": "Kuna",
-      "sha": "eef107bfe706",
-      "checked_at": "2026-12-13T09:27:51Z"
+      "sha": "0fe7776f8b6f",
+      "checked_at": "2026-12-13T10:17:23Z"
     }
   ],
   "gates": [
@@ -1894,9 +1891,9 @@
     "branches": 20,
     "issues_opened_7d": 27,
     "issues_closed_7d": 1,
-    "prs_merged_7d": 104,
+    "prs_merged_7d": 105,
     "prs_approved": 5,
-    "prs_in_review": 0,
-    "prs_needs_fix": 3
+    "prs_in_review": 1,
+    "prs_needs_fix": 2
   }
 }
