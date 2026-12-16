@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T23:06:33Z",
-  "build": "2532e758",
-  "committed_at": "2026-12-15T18:20:00Z",
+  "generated_at": "2026-12-16T05:08:08Z",
+  "build": "2c9377c3",
+  "committed_at": "2026-12-16T01:41:22Z",
   "round_trip": {
     "units": 657,
     "pass": 629,
@@ -1053,12 +1053,12 @@
   },
   "robustness": {
     "inputs": 406,
-    "finished": 402,
+    "finished": 404,
     "stopped": 1,
     "killed": 0,
-    "timed_out": 3,
+    "timed_out": 1,
     "failed": 0,
-    "seconds": 7165,
+    "seconds": 5710,
     "limit_mib": 2048,
     "watch_mb": 5120,
     "timeout_seconds": 300,
@@ -1071,12 +1071,12 @@
       {
         "label": "decbench",
         "inputs": 221,
-        "finished": 219,
+        "finished": 221,
         "stopped": 0,
         "killed": 0,
-        "timed_out": 2,
+        "timed_out": 0,
         "failed": 0,
-        "seconds": 6033
+        "seconds": 4547
       },
       {
         "label": "fp",
@@ -1086,7 +1086,7 @@
         "killed": 0,
         "timed_out": 0,
         "failed": 0,
-        "seconds": 268
+        "seconds": 277
       },
       {
         "label": "real",
@@ -1096,30 +1096,30 @@
         "killed": 0,
         "timed_out": 1,
         "failed": 0,
-        "seconds": 864
+        "seconds": 886
       }
     ],
     "references": [
       {
         "label": "program A, -O0",
         "outcome": "finished",
-        "heap_mib": 154,
-        "rss_mb": 340,
-        "seconds": 38.31
+        "heap_mib": 133,
+        "rss_mb": 285,
+        "seconds": 38.84
       },
       {
         "label": "program B, -O0",
         "outcome": "finished",
         "heap_mib": 415,
-        "rss_mb": 882,
-        "seconds": 142.85
+        "rss_mb": 794,
+        "seconds": 193.43
       },
       {
         "label": "largest image",
         "outcome": "finished",
         "heap_mib": 643,
-        "rss_mb": 808,
-        "seconds": 316.99
+        "rss_mb": 1257,
+        "seconds": 232.24
       }
     ],
     "borderline": [],
@@ -1131,60 +1131,722 @@
       "rss_mb": 5376
     },
     "changes": {
-      "inputs": [
+      "inputs": []
+    }
+  },
+  "per_function": {
+    "rows": [
+      {
+        "label": "amd64_linux_musl-clang22_O2",
+        "pass": {
+          "pass": 1226,
+          "judged": 1251
+        },
+        "structure": {
+          "measured": 1257,
+          "source": {
+            "if": 1978,
+            "switch": 105,
+            "cast": 4114,
+            "token": 166048,
+            "goto": 65,
+            "loop": 953
+          },
+          "recovered": {
+            "if": 6987,
+            "switch": 153,
+            "cast": 41493,
+            "token": 1020426,
+            "goto": 503,
+            "loop": 1209
+          }
+        },
+        "similarity": {
+          "total": 376.87090206410227,
+          "count": 1261
+        },
+        "edits": {
+          "edits": 883501,
+          "tokens": 991394,
+          "measured": 1257,
+          "absent": 4
+        },
+        "signature": {
+          "measured": 1257,
+          "same_parameters": 1189,
+          "more_parameters": 66,
+          "fewer_parameters": 2,
+          "same_return": 1197,
+          "pointers": 722,
+          "pointers_kept": 606,
+          "floats": 69,
+          "floats_kept": 58,
+          "narrow": 104,
+          "narrow_kept": 29
+        },
+        "cost": {
+          "cpu_s": 53.717093000000006,
+          "samples": 224,
+          "functions": 1258
+        },
+        "ged": {
+          "scored": 1252,
+          "measured": 1248,
+          "perfect": 310,
+          "distance": 68808.0
+        },
+        "type_match": {
+          "measured": 1184,
+          "perfect": 157,
+          "share": 494.7072984591937,
+          "absent": 4,
+          "unmeasured": 71
+        }
+      },
+      {
+        "label": "amd64_linux_musl-gcc14_O1",
+        "pass": {
+          "pass": 1525,
+          "judged": 1550
+        },
+        "structure": {
+          "measured": 1558,
+          "source": {
+            "if": 2253,
+            "switch": 125,
+            "cast": 4450,
+            "token": 190359,
+            "goto": 65,
+            "loop": 1118
+          },
+          "recovered": {
+            "if": 4134,
+            "switch": 75,
+            "cast": 14689,
+            "token": 366308,
+            "goto": 40,
+            "loop": 1236
+          }
+        },
+        "similarity": {
+          "total": 657.1557895124045,
+          "count": 1562
+        },
+        "edits": {
+          "edits": 240776,
+          "tokens": 356121,
+          "measured": 1558,
+          "absent": 4
+        },
+        "signature": {
+          "measured": 1558,
+          "same_parameters": 1500,
+          "more_parameters": 46,
+          "fewer_parameters": 12,
+          "same_return": 1423,
+          "pointers": 923,
+          "pointers_kept": 785,
+          "floats": 73,
+          "floats_kept": 61,
+          "narrow": 247,
+          "narrow_kept": 160
+        },
+        "cost": {
+          "cpu_s": 25.743172000000005,
+          "samples": 224,
+          "functions": 1560
+        },
+        "ged": {
+          "scored": 1551,
+          "measured": 1547,
+          "perfect": 473,
+          "distance": 26474.0
+        },
+        "type_match": {
+          "measured": 1533,
+          "perfect": 226,
+          "share": 659.3135716547839,
+          "absent": 4,
+          "unmeasured": 20
+        }
+      },
+      {
+        "label": "amd64_linux_musl-gcc14_O2",
+        "pass": {
+          "pass": 1272,
+          "judged": 1287
+        },
+        "structure": {
+          "measured": 1274,
+          "source": {
+            "if": 1968,
+            "switch": 104,
+            "cast": 4166,
+            "token": 167573,
+            "goto": 65,
+            "loop": 967
+          },
+          "recovered": {
+            "if": 5548,
+            "switch": 49,
+            "cast": 17114,
+            "token": 466622,
+            "goto": 256,
+            "loop": 1459
+          }
+        },
+        "similarity": {
+          "total": 454.560639146676,
+          "count": 1278
+        },
+        "edits": {
+          "edits": 348458,
+          "tokens": 451942,
+          "measured": 1274,
+          "absent": 4
+        },
+        "signature": {
+          "measured": 1274,
+          "same_parameters": 1223,
+          "more_parameters": 49,
+          "fewer_parameters": 2,
+          "same_return": 1192,
+          "pointers": 730,
+          "pointers_kept": 600,
+          "floats": 69,
+          "floats_kept": 57,
+          "narrow": 133,
+          "narrow_kept": 46
+        },
+        "cost": {
+          "cpu_s": 30.775649000000005,
+          "samples": 214,
+          "functions": 1300
+        },
+        "ged": {
+          "scored": 1269,
+          "measured": 1265,
+          "perfect": 297,
+          "distance": 45136.0
+        },
+        "type_match": {
+          "measured": 1202,
+          "perfect": 160,
+          "share": 509.8820056809733,
+          "absent": 4,
+          "unmeasured": 70
+        }
+      },
+      {
+        "label": "amd64_linux_musl-gcc14_O3",
+        "pass": {
+          "pass": 1261,
+          "judged": 1272
+        },
+        "structure": {
+          "measured": 1249,
+          "source": {
+            "if": 1965,
+            "switch": 104,
+            "cast": 4044,
+            "token": 165053,
+            "goto": 65,
+            "loop": 955
+          },
+          "recovered": {
+            "if": 10394,
+            "switch": 69,
+            "cast": 32171,
+            "token": 951207,
+            "goto": 896,
+            "loop": 1217
+          }
+        },
+        "similarity": {
+          "total": 385.6980433040534,
+          "count": 1253
+        },
+        "edits": {
+          "edits": 804787,
+          "tokens": 912223,
+          "measured": 1249,
+          "absent": 4
+        },
+        "signature": {
+          "measured": 1249,
+          "same_parameters": 1194,
+          "more_parameters": 53,
+          "fewer_parameters": 2,
+          "same_return": 1188,
+          "pointers": 722,
+          "pointers_kept": 630,
+          "floats": 69,
+          "floats_kept": 57,
+          "narrow": 83,
+          "narrow_kept": 32
+        },
+        "cost": {
+          "cpu_s": 83.43838399999997,
+          "samples": 224,
+          "functions": 1285
+        },
+        "ged": {
+          "scored": 1244,
+          "measured": 1240,
+          "perfect": 289,
+          "distance": 109085.0
+        },
+        "type_match": {
+          "measured": 1172,
+          "perfect": 158,
+          "share": 504.998082263714,
+          "absent": 4,
+          "unmeasured": 75
+        }
+      },
+      {
+        "label": "arm64_linux_musl-gcc14_O2",
+        "pass": {
+          "pass": 1275,
+          "judged": 1287
+        },
+        "structure": {
+          "measured": 1274,
+          "source": {
+            "if": 1972,
+            "switch": 104,
+            "cast": 4160,
+            "token": 167623,
+            "goto": 65,
+            "loop": 968
+          },
+          "recovered": {
+            "if": 6108,
+            "switch": 29,
+            "cast": 16391,
+            "token": 567904,
+            "goto": 233,
+            "loop": 1621
+          }
+        },
+        "similarity": {
+          "total": 426.40199085483226,
+          "count": 1278
+        },
+        "edits": {
+          "edits": 444359,
+          "tokens": 549286,
+          "measured": 1274,
+          "absent": 4
+        },
+        "signature": {
+          "measured": 1274,
+          "same_parameters": 1236,
+          "more_parameters": 37,
+          "fewer_parameters": 1,
+          "same_return": 1192,
+          "pointers": 730,
+          "pointers_kept": 618,
+          "floats": 69,
+          "floats_kept": 59,
+          "narrow": 133,
+          "narrow_kept": 45
+        },
+        "cost": {
+          "cpu_s": 30.416192,
+          "samples": 214,
+          "functions": 1297
+        },
+        "ged": {
+          "scored": 1269,
+          "measured": 1265,
+          "perfect": 299,
+          "distance": 48881.0
+        },
+        "type_match": {
+          "measured": 1203,
+          "perfect": 163,
+          "share": 510.3050309911279,
+          "absent": 4,
+          "unmeasured": 69
+        }
+      }
+    ],
+    "zoo": "d9b0ce218777",
+    "engine": "37be4aaa52e8"
+  },
+  "references": [
+    {
+      "name": "Kuna",
+      "pin": "b7fedaa2",
+      "measured_on": "2026-12-15",
+      "zoo": "d9b0ce218777",
+      "build": "9178886f7ff6",
+      "engine": "37be4aaa52e8",
+      "rows": [
         {
-          "collection": "decbench",
-          "label": "DecBench program f8a5fe, -O0",
-          "before": "finished",
-          "after": "timed-out",
-          "figures": [
-            {
-              "limit": "cpu",
-              "before": 65.92,
-              "after": 315.03,
-              "cap": 300,
-              "stop": 315.0
+          "label": "amd64_linux_musl-clang22_O2",
+          "pass": {
+            "pass": 840,
+            "judged": 1249
+          },
+          "structure": {
+            "measured": 1261,
+            "source": {
+              "if": 1980,
+              "switch": 107,
+              "cast": 4118,
+              "token": 166663,
+              "goto": 65,
+              "loop": 958
+            },
+            "recovered": {
+              "if": 5310,
+              "switch": 214,
+              "cast": 21402,
+              "token": 662975,
+              "goto": 1280,
+              "loop": 1206
             }
-          ]
+          },
+          "similarity": {
+            "total": 428.8807685216833,
+            "count": 1261
+          },
+          "edits": {
+            "edits": 532898,
+            "tokens": 625962,
+            "measured": 1261,
+            "absent": 0
+          },
+          "signature": {
+            "measured": 1261,
+            "same_parameters": 1238,
+            "more_parameters": 12,
+            "fewer_parameters": 11,
+            "same_return": 1206,
+            "pointers": 723,
+            "pointers_kept": 654,
+            "floats": 67,
+            "floats_kept": 60,
+            "narrow": 103,
+            "narrow_kept": 92
+          },
+          "cost": {
+            "cpu_s": 19.16628500000001,
+            "samples": 224,
+            "functions": 3530
+          },
+          "ged": {
+            "scored": 1252,
+            "measured": 1252,
+            "perfect": 359,
+            "distance": 39429.0
+          },
+          "type_match": {
+            "measured": 1188,
+            "perfect": 146,
+            "share": 430.0836906944089,
+            "absent": 0,
+            "unmeasured": 71
+          }
         },
         {
-          "collection": "decbench",
-          "label": "DecBench program 4fa46d, -O2",
-          "before": "finished",
-          "after": "timed-out",
-          "figures": [
-            {
-              "limit": "cpu",
-              "before": 192.57,
-              "after": 315.05,
-              "cap": 300,
-              "stop": 315.0
+          "label": "amd64_linux_musl-gcc14_O1",
+          "pass": {
+            "pass": 1113,
+            "judged": 1549
+          },
+          "structure": {
+            "measured": 1562,
+            "source": {
+              "if": 2253,
+              "switch": 125,
+              "cast": 4451,
+              "token": 190592,
+              "goto": 65,
+              "loop": 1122
+            },
+            "recovered": {
+              "if": 3280,
+              "switch": 83,
+              "cast": 4926,
+              "token": 260770,
+              "goto": 182,
+              "loop": 1263
             }
-          ]
+          },
+          "similarity": {
+            "total": 723.7760133697407,
+            "count": 1562
+          },
+          "edits": {
+            "edits": 156800,
+            "tokens": 252694,
+            "measured": 1562,
+            "absent": 0
+          },
+          "signature": {
+            "measured": 1562,
+            "same_parameters": 1526,
+            "more_parameters": 21,
+            "fewer_parameters": 15,
+            "same_return": 1505,
+            "pointers": 924,
+            "pointers_kept": 844,
+            "floats": 72,
+            "floats_kept": 63,
+            "narrow": 247,
+            "narrow_kept": 233
+          },
+          "cost": {
+            "cpu_s": 16.92504999999999,
+            "samples": 224,
+            "functions": 3856
+          },
+          "ged": {
+            "scored": 1551,
+            "measured": 1551,
+            "perfect": 756,
+            "distance": 15387.0
+          },
+          "type_match": {
+            "measured": 1537,
+            "perfect": 225,
+            "share": 608.1712126148027,
+            "absent": 0,
+            "unmeasured": 20
+          }
+        },
+        {
+          "label": "amd64_linux_musl-gcc14_O2",
+          "pass": {
+            "pass": 875,
+            "judged": 1287
+          },
+          "structure": {
+            "measured": 1278,
+            "source": {
+              "if": 1968,
+              "switch": 104,
+              "cast": 4167,
+              "token": 167806,
+              "goto": 65,
+              "loop": 971
+            },
+            "recovered": {
+              "if": 4060,
+              "switch": 65,
+              "cast": 7340,
+              "token": 324591,
+              "goto": 555,
+              "loop": 1494
+            }
+          },
+          "similarity": {
+            "total": 498.2684791317567,
+            "count": 1278
+          },
+          "edits": {
+            "edits": 221198,
+            "tokens": 309263,
+            "measured": 1278,
+            "absent": 0
+          },
+          "signature": {
+            "measured": 1278,
+            "same_parameters": 1261,
+            "more_parameters": 8,
+            "fewer_parameters": 9,
+            "same_return": 1234,
+            "pointers": 729,
+            "pointers_kept": 664,
+            "floats": 68,
+            "floats_kept": 59,
+            "narrow": 133,
+            "narrow_kept": 123
+          },
+          "cost": {
+            "cpu_s": 16.396198,
+            "samples": 214,
+            "functions": 3508
+          },
+          "ged": {
+            "scored": 1269,
+            "measured": 1269,
+            "perfect": 419,
+            "distance": 25671.0
+          },
+          "type_match": {
+            "measured": 1206,
+            "perfect": 149,
+            "share": 443.35707238518194,
+            "absent": 0,
+            "unmeasured": 70
+          }
+        },
+        {
+          "label": "amd64_linux_musl-gcc14_O3",
+          "pass": {
+            "pass": 895,
+            "judged": 1272
+          },
+          "structure": {
+            "measured": 1253,
+            "source": {
+              "if": 1965,
+              "switch": 104,
+              "cast": 4045,
+              "token": 165286,
+              "goto": 65,
+              "loop": 959
+            },
+            "recovered": {
+              "if": 7421,
+              "switch": 91,
+              "cast": 16603,
+              "token": 585827,
+              "goto": 1548,
+              "loop": 1245
+            }
+          },
+          "similarity": {
+            "total": 425.3891080747181,
+            "count": 1253
+          },
+          "edits": {
+            "edits": 458178,
+            "tokens": 551098,
+            "measured": 1253,
+            "absent": 0
+          },
+          "signature": {
+            "measured": 1253,
+            "same_parameters": 1240,
+            "more_parameters": 6,
+            "fewer_parameters": 7,
+            "same_return": 1215,
+            "pointers": 720,
+            "pointers_kept": 676,
+            "floats": 68,
+            "floats_kept": 58,
+            "narrow": 83,
+            "narrow_kept": 78
+          },
+          "cost": {
+            "cpu_s": 19.62105300000001,
+            "samples": 224,
+            "functions": 3588
+          },
+          "ged": {
+            "scored": 1244,
+            "measured": 1244,
+            "perfect": 342,
+            "distance": 51024.0
+          },
+          "type_match": {
+            "measured": 1176,
+            "perfect": 147,
+            "share": 429.01545946593745,
+            "absent": 0,
+            "unmeasured": 75
+          }
+        },
+        {
+          "label": "arm64_linux_musl-gcc14_O2",
+          "pass": {
+            "pass": 803,
+            "judged": 1284
+          },
+          "structure": {
+            "measured": 1278,
+            "source": {
+              "if": 1972,
+              "switch": 104,
+              "cast": 4161,
+              "token": 167856,
+              "goto": 65,
+              "loop": 972
+            },
+            "recovered": {
+              "if": 4365,
+              "switch": 30,
+              "cast": 8637,
+              "token": 362253,
+              "goto": 528,
+              "loop": 1446
+            }
+          },
+          "similarity": {
+            "total": 485.0347831268038,
+            "count": 1278
+          },
+          "edits": {
+            "edits": 254823,
+            "tokens": 343441,
+            "measured": 1278,
+            "absent": 0
+          },
+          "signature": {
+            "measured": 1278,
+            "same_parameters": 1260,
+            "more_parameters": 5,
+            "fewer_parameters": 13,
+            "same_return": 1207,
+            "pointers": 727,
+            "pointers_kept": 668,
+            "floats": 68,
+            "floats_kept": 52,
+            "narrow": 132,
+            "narrow_kept": 124
+          },
+          "cost": {
+            "cpu_s": 15.572565,
+            "samples": 214,
+            "functions": 3555
+          },
+          "ged": {
+            "scored": 1269,
+            "measured": 1269,
+            "perfect": 403,
+            "distance": 26969.0
+          },
+          "type_match": {
+            "measured": 1207,
+            "perfect": 159,
+            "share": 458.50094250714784,
+            "absent": 0,
+            "unmeasured": 69
+          }
         }
       ]
     }
-  },
+  ],
   "measured": [
     {
+      "group": "decproof rows",
+      "build": "2c9377c3",
+      "at": "2026-12-16T03:09:52Z"
+    },
+    {
       "group": "DecBench",
-      "build": "2532e758",
-      "at": "2026-12-15T19:01:59Z"
+      "build": "2c9377c3",
+      "at": "2026-12-16T02:40:29Z"
     },
     {
       "group": "T1",
-      "build": "2532e758",
-      "at": "2026-12-15T18:39:31Z"
+      "build": "2c9377c3",
+      "at": "2026-12-16T01:53:30Z"
     },
     {
       "group": "T3",
-      "build": "2532e758",
-      "at": "2026-12-15T18:51:02Z"
+      "build": "2c9377c3",
+      "at": "2026-12-16T02:39:14Z"
     },
     {
       "group": "robustness",
-      "build": "2532e758",
-      "at": "2026-12-15T22:58:48Z"
+      "build": "2c9377c3",
+      "at": "2026-12-16T05:01:55Z"
     },
     {
       "group": "fp-suite",
@@ -1196,44 +1858,44 @@
     {
       "name": "Kuna",
       "sha": "20b3cfde6ce4",
-      "checked_at": "2026-12-15T22:58:55Z"
+      "checked_at": "2026-12-16T05:02:41Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 80,
+      "seconds": 167,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 2
+          "seconds": 80
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 4
+          "seconds": 85
         },
         {
           "label": "crate tests",
-          "seconds": 1
+          "seconds": 2
         },
         {
           "label": "no Python",
-          "seconds": 73
+          "seconds": 0
         }
       ]
     }
   ],
   "work": {
-    "open_issues": 71,
-    "open_prs": 0,
-    "branches": 9,
+    "open_issues": 70,
+    "open_prs": 3,
+    "branches": 12,
     "issues_opened_7d": 22,
-    "issues_closed_7d": 1,
-    "prs_merged_7d": 94,
+    "issues_closed_7d": 2,
+    "prs_merged_7d": 72,
     "prs_approved": 0,
-    "prs_in_review": 0,
+    "prs_in_review": 3,
     "prs_needs_fix": 0
   }
 }
