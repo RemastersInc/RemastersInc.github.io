@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T05:05:45Z",
-  "build": "8b07d738",
-  "committed_at": "2026-12-17T01:26:19Z",
+  "generated_at": "2026-12-18T05:05:36Z",
+  "build": "937fc9f7",
+  "committed_at": "2026-12-18T00:41:30Z",
   "round_trip": {
     "units": 657,
     "pass": 629,
@@ -780,17 +780,17 @@
   "fp_suite": {
     "artefacts": 169,
     "functions": 53618,
-    "pass": 38542,
-    "wrong_value": 533,
-    "signature_values_ok": 6677,
-    "signature_values_wrong": 7530,
+    "pass": 38716,
+    "wrong_value": 537,
+    "signature_values_ok": 6510,
+    "signature_values_wrong": 7519,
     "compile_fail": 0,
     "refused": 336,
     "unsupported": 0,
-    "prototypes_exact": 20900,
-    "lines_recovered": 409906,
+    "prototypes_exact": 20944,
+    "lines_recovered": 409905,
     "lines_source": 101462,
-    "helpers": 57711,
+    "helpers": 57475,
     "casts": 200233,
     "gotos": 237,
     "targets": [
@@ -821,7 +821,7 @@
       {
         "label": "armhf-vfp",
         "functions": 2027,
-        "pass": 1489,
+        "pass": 1491,
         "wrong_value": 27
       },
       {
@@ -887,19 +887,19 @@
       {
         "label": "ppc64le",
         "functions": 1318,
-        "pass": 807,
+        "pass": 809,
         "wrong_value": 4
       },
       {
         "label": "rv32gc",
         "functions": 1160,
-        "pass": 785,
+        "pass": 786,
         "wrong_value": 5
       },
       {
         "label": "rv64gc",
         "functions": 1354,
-        "pass": 1132,
+        "pass": 1133,
         "wrong_value": 3
       },
       {
@@ -917,7 +917,7 @@
       {
         "label": "sparc64",
         "functions": 1318,
-        "pass": 978,
+        "pass": 980,
         "wrong_value": 58
       },
       {
@@ -935,14 +935,14 @@
       {
         "label": "x64-avx2-elf",
         "functions": 3072,
-        "pass": 2400,
+        "pass": 2491,
         "wrong_value": 7
       },
       {
         "label": "x64-avx512-elf",
         "functions": 3072,
-        "pass": 2396,
-        "wrong_value": 6
+        "pass": 2471,
+        "wrong_value": 10
       },
       {
         "label": "x64-macho",
@@ -973,24 +973,24 @@
       {
         "label": "clang",
         "functions": 17398,
-        "pass": 12250,
+        "pass": 12310,
         "wrong_value": 193
       },
       {
         "label": "gcc",
         "functions": 12491,
-        "pass": 9210,
-        "wrong_value": 112
+        "pass": 9264,
+        "wrong_value": 116
       },
       {
         "label": "zig",
         "functions": 20953,
-        "pass": 14734,
+        "pass": 14794,
         "wrong_value": 207
       }
     ],
     "source": "upkeep",
-    "older_tree": "a6e85609"
+    "older_tree": "bbe1eb7d"
   },
   "round_trip_t3": {
     "units": 5081,
@@ -1049,7 +1049,7 @@
         "pass": 938
       }
     ],
-    "similarity": 0.2698,
+    "similarity": 0.2699,
     "unbuilt_programs": 15
   },
   "robustness": {
@@ -1059,7 +1059,7 @@
     "killed": 0,
     "timed_out": 1,
     "failed": 0,
-    "seconds": 5064,
+    "seconds": 6700,
     "limit_mib": 2048,
     "watch_mb": 5120,
     "timeout_seconds": 300,
@@ -1077,7 +1077,7 @@
         "killed": 0,
         "timed_out": 0,
         "failed": 0,
-        "seconds": 3865
+        "seconds": 5300
       },
       {
         "label": "fp",
@@ -1087,7 +1087,7 @@
         "killed": 0,
         "timed_out": 0,
         "failed": 0,
-        "seconds": 294
+        "seconds": 345
       },
       {
         "label": "real",
@@ -1097,7 +1097,7 @@
         "killed": 0,
         "timed_out": 1,
         "failed": 0,
-        "seconds": 905
+        "seconds": 1055
       }
     ],
     "references": [
@@ -1105,22 +1105,22 @@
         "label": "program A, -O0",
         "outcome": "finished",
         "heap_mib": 133,
-        "rss_mb": 293,
-        "seconds": 37.6
+        "rss_mb": 288,
+        "seconds": 41.68
       },
       {
         "label": "program B, -O0",
         "outcome": "finished",
         "heap_mib": 415,
-        "rss_mb": 844,
-        "seconds": 139.64
+        "rss_mb": 610,
+        "seconds": 427.64
       },
       {
         "label": "largest image",
         "outcome": "finished",
         "heap_mib": 643,
-        "rss_mb": 1359,
-        "seconds": 206.47
+        "rss_mb": 1318,
+        "seconds": 219.73
       }
     ],
     "borderline": [],
@@ -1156,26 +1156,26 @@
           "recovered": {
             "if": 6987,
             "switch": 153,
-            "cast": 41514,
-            "token": 1020584,
+            "cast": 41506,
+            "token": 1020550,
             "goto": 503,
             "loop": 1209
           }
         },
         "similarity": {
-          "total": 376.84312009203813,
+          "total": 376.8452902741524,
           "count": 1261
         },
         "edits": {
-          "edits": 883660,
-          "tokens": 991552,
+          "edits": 883627,
+          "tokens": 991518,
           "measured": 1257,
           "absent": 4
         },
         "signature": {
           "measured": 1257,
-          "same_parameters": 1190,
-          "more_parameters": 65,
+          "same_parameters": 1199,
+          "more_parameters": 56,
           "fewer_parameters": 2,
           "same_return": 1197,
           "pointers": 722,
@@ -1186,7 +1186,7 @@
           "narrow_kept": 29
         },
         "cost": {
-          "cpu_s": 51.02804499999996,
+          "cpu_s": 58.87366899999999,
           "samples": 224,
           "functions": 1258
         },
@@ -1253,7 +1253,7 @@
           "narrow_kept": 160
         },
         "cost": {
-          "cpu_s": 24.813281000000007,
+          "cpu_s": 27.447975999999997,
           "samples": 224,
           "functions": 1560
         },
@@ -1291,25 +1291,25 @@
             "if": 5548,
             "switch": 49,
             "cast": 17114,
-            "token": 466624,
+            "token": 466621,
             "goto": 256,
             "loop": 1459
           }
         },
         "similarity": {
-          "total": 454.5625854190337,
+          "total": 454.5618449542447,
           "count": 1278
         },
         "edits": {
           "edits": 348458,
-          "tokens": 451944,
+          "tokens": 451941,
           "measured": 1274,
           "absent": 4
         },
         "signature": {
           "measured": 1274,
-          "same_parameters": 1222,
-          "more_parameters": 50,
+          "same_parameters": 1224,
+          "more_parameters": 48,
           "fewer_parameters": 2,
           "same_return": 1192,
           "pointers": 730,
@@ -1320,7 +1320,7 @@
           "narrow_kept": 46
         },
         "cost": {
-          "cpu_s": 29.658410000000003,
+          "cpu_s": 34.772258999999984,
           "samples": 214,
           "functions": 1300
         },
@@ -1358,25 +1358,25 @@
             "if": 10394,
             "switch": 69,
             "cast": 32176,
-            "token": 951246,
+            "token": 951235,
             "goto": 896,
             "loop": 1217
           }
         },
         "similarity": {
-          "total": 385.6968176062049,
+          "total": 385.69901468064705,
           "count": 1253
         },
         "edits": {
-          "edits": 804821,
-          "tokens": 912262,
+          "edits": 804810,
+          "tokens": 912251,
           "measured": 1249,
           "absent": 4
         },
         "signature": {
           "measured": 1249,
-          "same_parameters": 1194,
-          "more_parameters": 53,
+          "same_parameters": 1196,
+          "more_parameters": 51,
           "fewer_parameters": 2,
           "same_return": 1188,
           "pointers": 722,
@@ -1387,7 +1387,7 @@
           "narrow_kept": 32
         },
         "cost": {
-          "cpu_s": 79.12726300000001,
+          "cpu_s": 88.79533200000002,
           "samples": 224,
           "functions": 1285
         },
@@ -1425,25 +1425,25 @@
             "if": 6108,
             "switch": 29,
             "cast": 16391,
-            "token": 567910,
+            "token": 567904,
             "goto": 233,
             "loop": 1621
           }
         },
         "similarity": {
-          "total": 426.40227946362006,
+          "total": 426.40199085483226,
           "count": 1278
         },
         "edits": {
-          "edits": 444364,
-          "tokens": 549292,
+          "edits": 444359,
+          "tokens": 549286,
           "measured": 1274,
           "absent": 4
         },
         "signature": {
           "measured": 1274,
-          "same_parameters": 1235,
-          "more_parameters": 38,
+          "same_parameters": 1236,
+          "more_parameters": 37,
           "fewer_parameters": 1,
           "same_return": 1192,
           "pointers": 730,
@@ -1454,7 +1454,7 @@
           "narrow_kept": 45
         },
         "cost": {
-          "cpu_s": 29.232197000000006,
+          "cpu_s": 33.25668500000001,
           "samples": 214,
           "functions": 1297
         },
@@ -1479,10 +1479,10 @@
   "references": [
     {
       "name": "Kuna",
-      "pin": "20b3cfde",
-      "measured_on": "2026-12-16",
+      "pin": "63b55f2a",
+      "measured_on": "2026-12-17",
       "zoo": "d9b0ce218777",
-      "build": "890934f8f0aa",
+      "build": "e371095440c3",
       "engine": "37be4aaa52e8",
       "rows": [
         {
@@ -1504,19 +1504,19 @@
             "recovered": {
               "if": 5307,
               "switch": 214,
-              "cast": 21422,
-              "token": 664856,
+              "cast": 21390,
+              "token": 664182,
               "goto": 1278,
               "loop": 1206
             }
           },
           "similarity": {
-            "total": 429.1975323910433,
+            "total": 429.4196539175087,
             "count": 1261
           },
           "edits": {
-            "edits": 534666,
-            "tokens": 627832,
+            "edits": 534041,
+            "tokens": 627190,
             "measured": 1261,
             "absent": 0
           },
@@ -1534,7 +1534,7 @@
             "narrow_kept": 92
           },
           "cost": {
-            "cpu_s": 16.314647999999995,
+            "cpu_s": 17.338203000000004,
             "samples": 224,
             "functions": 3530
           },
@@ -1542,7 +1542,7 @@
             "scored": 1252,
             "measured": 1252,
             "perfect": 359,
-            "distance": 39408.0
+            "distance": 39411.0
           },
           "type_match": {
             "measured": 1188,
@@ -1569,21 +1569,21 @@
               "loop": 1122
             },
             "recovered": {
-              "if": 3273,
+              "if": 3274,
               "switch": 83,
-              "cast": 4944,
-              "token": 260267,
+              "cast": 4903,
+              "token": 259816,
               "goto": 182,
               "loop": 1245
             }
           },
           "similarity": {
-            "total": 725.3122593609131,
+            "total": 725.7541708717944,
             "count": 1562
           },
           "edits": {
-            "edits": 156452,
-            "tokens": 252508,
+            "edits": 156056,
+            "tokens": 252092,
             "measured": 1562,
             "absent": 0
           },
@@ -1601,7 +1601,7 @@
             "narrow_kept": 233
           },
           "cost": {
-            "cpu_s": 13.700189000000009,
+            "cpu_s": 15.355204999999998,
             "samples": 224,
             "functions": 3856
           },
@@ -1638,19 +1638,19 @@
             "recovered": {
               "if": 4061,
               "switch": 64,
-              "cast": 7312,
-              "token": 323011,
+              "cast": 7289,
+              "token": 322584,
               "goto": 554,
               "loop": 1468
             }
           },
           "similarity": {
-            "total": 501.48389049113337,
+            "total": 501.636819420711,
             "count": 1278
           },
           "edits": {
-            "edits": 219885,
-            "tokens": 308136,
+            "edits": 219536,
+            "tokens": 307741,
             "measured": 1278,
             "absent": 0
           },
@@ -1668,7 +1668,7 @@
             "narrow_kept": 123
           },
           "cost": {
-            "cpu_s": 13.687486999999988,
+            "cpu_s": 14.856218999999994,
             "samples": 214,
             "functions": 3508
           },
@@ -1703,21 +1703,21 @@
               "loop": 959
             },
             "recovered": {
-              "if": 7419,
+              "if": 7420,
               "switch": 90,
-              "cast": 16648,
-              "token": 585640,
-              "goto": 1545,
-              "loop": 1225
+              "cast": 16574,
+              "token": 584621,
+              "goto": 1547,
+              "loop": 1224
             }
           },
           "similarity": {
-            "total": 426.9518244980225,
+            "total": 427.17593292726497,
             "count": 1253
           },
           "edits": {
-            "edits": 458178,
-            "tokens": 551113,
+            "edits": 457282,
+            "tokens": 550174,
             "measured": 1253,
             "absent": 0
           },
@@ -1735,7 +1735,7 @@
             "narrow_kept": 78
           },
           "cost": {
-            "cpu_s": 16.466898000000004,
+            "cpu_s": 16.833471999999993,
             "samples": 224,
             "functions": 3588
           },
@@ -1743,7 +1743,7 @@
             "scored": 1244,
             "measured": 1244,
             "perfect": 352,
-            "distance": 50853.0
+            "distance": 50848.0
           },
           "type_match": {
             "measured": 1176,
@@ -1772,19 +1772,19 @@
             "recovered": {
               "if": 4364,
               "switch": 30,
-              "cast": 8635,
-              "token": 361082,
+              "cast": 8633,
+              "token": 361064,
               "goto": 528,
               "loop": 1447
             }
           },
           "similarity": {
-            "total": 487.53258399459673,
+            "total": 487.53949283153815,
             "count": 1278
           },
           "edits": {
-            "edits": 253687,
-            "tokens": 342676,
+            "edits": 253673,
+            "tokens": 342662,
             "measured": 1278,
             "absent": 0
           },
@@ -1802,7 +1802,7 @@
             "narrow_kept": 124
           },
           "cost": {
-            "cpu_s": 12.795333000000008,
+            "cpu_s": 13.495901000000009,
             "samples": 214,
             "functions": 3555
           },
@@ -1826,56 +1826,56 @@
   "measured": [
     {
       "group": "decproof rows",
-      "build": "8b07d738",
-      "at": "2026-12-17T02:12:35Z"
+      "build": "937fc9f7",
+      "at": "2026-12-18T02:16:04Z"
     },
     {
       "group": "DecBench",
-      "build": "8b07d738",
-      "at": "2026-12-17T01:30:15Z"
+      "build": "937fc9f7",
+      "at": "2026-12-18T01:45:51Z"
     },
     {
       "group": "T1",
-      "build": "8b07d738",
-      "at": "2026-12-17T01:27:50Z"
+      "build": "937fc9f7",
+      "at": "2026-12-18T01:43:52Z"
     },
     {
       "group": "T3",
-      "build": "8b07d738",
-      "at": "2026-12-17T01:28:05Z"
+      "build": "937fc9f7",
+      "at": "2026-12-18T01:44:17Z"
     },
     {
       "group": "robustness",
-      "build": "8b07d738",
-      "at": "2026-12-17T03:47:50Z"
+      "build": "937fc9f7",
+      "at": "2026-12-18T04:34:16Z"
     },
     {
       "group": "fp-suite",
-      "build": "a6e85609",
-      "at": "2026-12-16T16:59:03Z"
+      "build": "bbe1eb7d",
+      "at": "2026-12-17T13:40:23Z"
     }
   ],
   "upstream": [
     {
       "name": "Kuna",
-      "sha": "508d97d60648",
-      "checked_at": "2026-12-17T05:00:36Z"
+      "sha": "a605d7fa016d",
+      "checked_at": "2026-12-18T05:00:19Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 6,
+      "seconds": 80,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 2
+          "seconds": 66
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 3
+          "seconds": 13
         },
         {
           "label": "crate tests",
@@ -1889,18 +1889,23 @@
           "label": "no Python",
           "seconds": 0
         }
-      ]
+      ],
+      "outputs": {
+        "samples": 359,
+        "cached": 0,
+        "ran": 359
+      }
     }
   ],
   "work": {
     "open_issues": 70,
     "open_prs": 7,
     "branches": 16,
-    "issues_opened_7d": 19,
+    "issues_opened_7d": 2,
     "issues_closed_7d": 2,
-    "prs_merged_7d": 67,
+    "prs_merged_7d": 69,
     "prs_approved": 0,
-    "prs_in_review": 7,
-    "prs_needs_fix": 1
+    "prs_in_review": 5,
+    "prs_needs_fix": 3
   }
 }
