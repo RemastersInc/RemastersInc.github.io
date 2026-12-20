@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T05:06:10Z",
-  "build": "276de1b9",
-  "committed_at": "2026-12-18T23:14:49Z",
+  "generated_at": "2026-12-20T05:55:53Z",
+  "build": "02ab5fc9",
+  "committed_at": "2026-12-19T13:21:07Z",
   "round_trip": {
     "units": 657,
     "pass": 629,
@@ -989,8 +989,7 @@
         "wrong_value": 207
       }
     ],
-    "source": "upkeep",
-    "older_tree": "edf85eaf"
+    "source": "upkeep"
   },
   "round_trip_t3": {
     "units": 5081,
@@ -1059,7 +1058,7 @@
     "killed": 0,
     "timed_out": 1,
     "failed": 0,
-    "seconds": 6376,
+    "seconds": 10628,
     "limit_mib": 2048,
     "watch_mb": 5120,
     "timeout_seconds": 300,
@@ -1077,7 +1076,7 @@
         "killed": 0,
         "timed_out": 0,
         "failed": 0,
-        "seconds": 5170
+        "seconds": 9194
       },
       {
         "label": "fp",
@@ -1087,7 +1086,7 @@
         "killed": 0,
         "timed_out": 0,
         "failed": 0,
-        "seconds": 288
+        "seconds": 363
       },
       {
         "label": "real",
@@ -1097,30 +1096,30 @@
         "killed": 0,
         "timed_out": 1,
         "failed": 0,
-        "seconds": 918
+        "seconds": 1071
       }
     ],
     "references": [
       {
         "label": "program A, -O0",
         "outcome": "finished",
-        "heap_mib": 135,
-        "rss_mb": 296,
-        "seconds": 39.03
+        "heap_mib": 137,
+        "rss_mb": 299,
+        "seconds": 56.85
       },
       {
         "label": "program B, -O0",
         "outcome": "finished",
-        "heap_mib": 420,
-        "rss_mb": 839,
-        "seconds": 145.97
+        "heap_mib": 424,
+        "rss_mb": 852,
+        "seconds": 174.15
       },
       {
         "label": "largest image",
         "outcome": "finished",
         "heap_mib": 645,
-        "rss_mb": 1136,
-        "seconds": 315.47
+        "rss_mb": 1193,
+        "seconds": 499.31
       }
     ],
     "borderline": [],
@@ -1186,7 +1185,7 @@
           "narrow_kept": 29
         },
         "cost": {
-          "cpu_s": 62.51631999999998,
+          "cpu_s": 83.95358200000004,
           "samples": 224,
           "functions": 1258
         },
@@ -1253,7 +1252,7 @@
           "narrow_kept": 160
         },
         "cost": {
-          "cpu_s": 27.588467,
+          "cpu_s": 44.68896399999998,
           "samples": 224,
           "functions": 1560
         },
@@ -1320,7 +1319,7 @@
           "narrow_kept": 46
         },
         "cost": {
-          "cpu_s": 35.535160999999995,
+          "cpu_s": 50.648991000000024,
           "samples": 214,
           "functions": 1300
         },
@@ -1387,7 +1386,7 @@
           "narrow_kept": 32
         },
         "cost": {
-          "cpu_s": 91.625447,
+          "cpu_s": 133.46580900000004,
           "samples": 224,
           "functions": 1285
         },
@@ -1454,7 +1453,7 @@
           "narrow_kept": 45
         },
         "cost": {
-          "cpu_s": 32.693112,
+          "cpu_s": 52.15614599999998,
           "samples": 214,
           "functions": 1297
         },
@@ -1826,60 +1825,60 @@
   "measured": [
     {
       "group": "decproof rows",
-      "build": "276de1b9",
-      "at": "2026-12-19T01:41:32Z"
+      "build": "02ab5fc9",
+      "at": "2026-12-20T01:56:21Z"
     },
     {
       "group": "DecBench",
-      "build": "276de1b9",
-      "at": "2026-12-19T01:11:37Z"
+      "build": "02ab5fc9",
+      "at": "2026-12-20T01:10:47Z"
     },
     {
       "group": "T1",
-      "build": "276de1b9",
-      "at": "2026-12-19T01:03:05Z"
+      "build": "02ab5fc9",
+      "at": "2026-12-20T01:01:47Z"
     },
     {
       "group": "T3",
-      "build": "276de1b9",
-      "at": "2026-12-19T01:10:03Z"
+      "build": "02ab5fc9",
+      "at": "2026-12-20T01:08:28Z"
     },
     {
       "group": "robustness",
-      "build": "276de1b9",
-      "at": "2026-12-19T04:00:02Z"
+      "build": "02ab5fc9",
+      "at": "2026-12-20T05:48:54Z"
     },
     {
       "group": "fp-suite",
-      "build": "edf85eaf",
-      "at": "2026-12-18T22:59:45Z"
+      "build": "02ab5fc9",
+      "at": "2026-12-19T15:11:43Z"
     }
   ],
   "upstream": [
     {
       "name": "Kuna",
       "sha": "0c40f261a2bd",
-      "checked_at": "2026-12-19T05:00:36Z"
+      "checked_at": "2026-12-20T05:50:23Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 693,
+      "seconds": 601,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 87
+          "seconds": 65
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 43
+          "seconds": 12
         },
         {
           "label": "crate tests",
-          "seconds": 2
+          "seconds": 1
         },
         {
           "label": "pass-code lint",
@@ -1891,11 +1890,11 @@
         },
         {
           "label": "real-program gate",
-          "seconds": 390
+          "seconds": 378
         },
         {
           "label": "fp",
-          "seconds": 171
+          "seconds": 145
         }
       ],
       "outputs": {
@@ -1907,13 +1906,13 @@
   ],
   "work": {
     "open_issues": 69,
-    "open_prs": 5,
-    "branches": 14,
+    "open_prs": 6,
+    "branches": 15,
     "issues_opened_7d": 0,
     "issues_closed_7d": 3,
-    "prs_merged_7d": 78,
-    "prs_approved": 1,
-    "prs_in_review": 3,
+    "prs_merged_7d": 70,
+    "prs_approved": 0,
+    "prs_in_review": 5,
     "prs_needs_fix": 2
   }
 }
