@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T08:02:50Z",
-  "build": "63ff58b3",
-  "committed_at": "2026-12-22T17:32:44Z",
+  "generated_at": "2026-12-24T09:54:59Z",
+  "build": "4034ce1e",
+  "committed_at": "2026-12-23T16:22:11Z",
   "round_trip": {
     "units": 657,
     "pass": 631,
@@ -780,30 +780,30 @@
   "fp_suite": {
     "artefacts": 169,
     "functions": 53618,
-    "pass": 38730,
-    "wrong_value": 520,
-    "signature_values_ok": 6513,
-    "signature_values_wrong": 7519,
+    "pass": 38855,
+    "wrong_value": 467,
+    "signature_values_ok": 6483,
+    "signature_values_wrong": 7477,
     "compile_fail": 0,
     "refused": 336,
     "unsupported": 0,
-    "prototypes_exact": 20944,
-    "lines_recovered": 408961,
+    "prototypes_exact": 20980,
+    "lines_recovered": 408249,
     "lines_source": 101462,
-    "helpers": 57427,
-    "casts": 200117,
+    "helpers": 57343,
+    "casts": 198561,
     "gotos": 237,
     "targets": [
       {
         "label": "a64-elf",
         "functions": 4438,
-        "pass": 3914,
+        "pass": 3927,
         "wrong_value": 29
       },
       {
         "label": "a64-macho",
         "functions": 3470,
-        "pass": 3073,
+        "pass": 3082,
         "wrong_value": 7
       },
       {
@@ -881,8 +881,8 @@
       {
         "label": "ppc32-hard",
         "functions": 1124,
-        "pass": 467,
-        "wrong_value": 82
+        "pass": 520,
+        "wrong_value": 29
       },
       {
         "label": "ppc64le",
@@ -935,31 +935,31 @@
       {
         "label": "x64-avx2-elf",
         "functions": 3072,
-        "pass": 2491,
+        "pass": 2493,
         "wrong_value": 7
       },
       {
         "label": "x64-avx512-elf",
         "functions": 3072,
-        "pass": 2471,
+        "pass": 2473,
         "wrong_value": 10
       },
       {
         "label": "x64-macho",
         "functions": 2429,
-        "pass": 1962,
+        "pass": 1972,
         "wrong_value": 26
       },
       {
         "label": "x64-pe",
         "functions": 3419,
-        "pass": 2574,
+        "pass": 2582,
         "wrong_value": 44
       },
       {
         "label": "x64-sse2-elf",
         "functions": 4438,
-        "pass": 3591,
+        "pass": 3619,
         "wrong_value": 12
       }
     ],
@@ -967,30 +967,29 @@
       {
         "label": "appleclang",
         "functions": 2776,
-        "pass": 2348,
+        "pass": 2357,
         "wrong_value": 21
       },
       {
         "label": "clang",
         "functions": 17398,
-        "pass": 12314,
-        "wrong_value": 189
+        "pass": 12379,
+        "wrong_value": 136
       },
       {
         "label": "gcc",
         "functions": 12491,
-        "pass": 9272,
+        "pass": 9301,
         "wrong_value": 108
       },
       {
         "label": "zig",
         "functions": 20953,
-        "pass": 14796,
+        "pass": 14818,
         "wrong_value": 202
       }
     ],
-    "source": "upkeep",
-    "older_tree": "10edb7f4"
+    "source": "upkeep"
   },
   "round_trip_t3": {
     "units": 5136,
@@ -1103,7 +1102,7 @@
           "narrow_kept": 29
         },
         "cost": {
-          "cpu_s": 80.93199700000002,
+          "cpu_s": 70.08557500000002,
           "samples": 224,
           "functions": 1258
         },
@@ -1170,7 +1169,7 @@
           "narrow_kept": 160
         },
         "cost": {
-          "cpu_s": 46.355397,
+          "cpu_s": 34.105205000000005,
           "samples": 224,
           "functions": 1560
         },
@@ -1237,7 +1236,7 @@
           "narrow_kept": 46
         },
         "cost": {
-          "cpu_s": 53.50001899999997,
+          "cpu_s": 41.000705,
           "samples": 214,
           "functions": 1300
         },
@@ -1304,7 +1303,7 @@
           "narrow_kept": 32
         },
         "cost": {
-          "cpu_s": 145.92657700000012,
+          "cpu_s": 105.918172,
           "samples": 224,
           "functions": 1285
         },
@@ -1371,7 +1370,7 @@
           "narrow_kept": 45
         },
         "cost": {
-          "cpu_s": 54.04906399999996,
+          "cpu_s": 39.587792,
           "samples": 214,
           "functions": 1297
         },
@@ -1393,9 +1392,9 @@
     "zoo": "d9b0ce218777",
     "engine": "37be4aaa52e8",
     "load": {
-      "most": 43.68,
-      "median": 37.6,
-      "samples": 34
+      "most": 166.78,
+      "median": 146.98,
+      "samples": 41
     }
   },
   "references": [
@@ -1748,59 +1747,59 @@
   "measured": [
     {
       "group": "decproof rows",
-      "build": "63ff58b3",
-      "at": "2026-12-23T06:19:33Z"
+      "build": "4034ce1e",
+      "at": "2026-12-24T08:56:18Z"
     },
     {
       "group": "DecBench",
-      "build": "63ff58b3",
-      "at": "2026-12-23T02:20:29Z"
+      "build": "4034ce1e",
+      "at": "2026-12-24T04:53:29Z"
     },
     {
       "group": "T1",
-      "build": "63ff58b3",
-      "at": "2026-12-23T01:20:03Z"
+      "build": "4034ce1e",
+      "at": "2026-12-24T04:20:06Z"
     },
     {
       "group": "T3",
-      "build": "63ff58b3",
-      "at": "2026-12-23T02:10:15Z"
+      "build": "4034ce1e",
+      "at": "2026-12-24T04:43:03Z"
     },
     {
       "group": "fp-suite",
-      "build": "10edb7f4",
-      "at": "2026-12-22T13:58:00Z"
+      "build": "4034ce1e",
+      "at": "2026-12-23T23:28:53Z"
     }
   ],
   "upstream": [
     {
       "name": "Kuna",
-      "sha": "0c40f261a2bd",
-      "checked_at": "2026-12-23T07:08:33Z"
+      "sha": "72f1254ffac0",
+      "checked_at": "2026-12-24T09:21:04Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "PASSED",
-      "seconds": 5316,
+      "seconds": 1997,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 709
+          "seconds": 5
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 87
+          "seconds": 32
         },
         {
           "label": "crate tests",
-          "seconds": 21
+          "seconds": 8
         },
         {
           "label": "pass-code lint",
-          "seconds": 4
+          "seconds": 2
         },
         {
           "label": "no Python",
@@ -1808,11 +1807,11 @@
         },
         {
           "label": "real-program gate",
-          "seconds": 2878
+          "seconds": 1314
         },
         {
           "label": "fp",
-          "seconds": 1617
+          "seconds": 636
         }
       ],
       "outputs": {
@@ -1824,13 +1823,13 @@
   ],
   "work": {
     "open_issues": 54,
-    "open_prs": 10,
-    "branches": 38,
+    "open_prs": 8,
+    "branches": 55,
     "issues_opened_7d": 1,
-    "issues_closed_7d": 18,
-    "prs_merged_7d": 70,
-    "prs_approved": 6,
-    "prs_in_review": 4,
+    "issues_closed_7d": 17,
+    "prs_merged_7d": 68,
+    "prs_approved": 3,
+    "prs_in_review": 5,
     "prs_needs_fix": 0
   }
 }
