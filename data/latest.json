@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T08:53:55Z",
-  "build": "407b7507",
-  "committed_at": "2026-12-24T23:56:03Z",
+  "generated_at": "2026-12-26T05:54:53Z",
+  "build": "ec063ac4",
+  "committed_at": "2026-12-25T19:26:41Z",
   "round_trip": {
     "units": 657,
     "pass": 635,
@@ -691,14 +691,14 @@
         "count": 6
       }
     ],
-    "edits": 58493,
+    "edits": 58374,
     "exact": 15,
-    "mean_similarity": 0.589059139784947,
+    "mean_similarity": 0.5890658986175124,
     "median_similarity": 0.604,
     "histogram": [
       3,
-      18,
-      41,
+      17,
+      42,
       82,
       85,
       91,
@@ -711,8 +711,8 @@
       {
         "label": "amd64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 16318,
-        "mean_similarity": 0.6457391705069121
+        "edits": 16319,
+        "mean_similarity": 0.6456778801843314
       },
       {
         "label": "amd64_linux_musl-gcc14_O2",
@@ -723,8 +723,8 @@
       {
         "label": "arm64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 14710,
-        "mean_similarity": 0.6682474654377883
+        "edits": 14590,
+        "mean_similarity": 0.6683290322580647
       }
     ]
   },
@@ -989,7 +989,8 @@
         "wrong_value": 285
       }
     ],
-    "source": "upkeep"
+    "source": "upkeep",
+    "older_tree": "407b7507"
   },
   "round_trip_t3": {
     "units": 5136,
@@ -1102,7 +1103,7 @@
           "narrow_kept": 29
         },
         "cost": {
-          "cpu_s": 40.645408999999994,
+          "cpu_s": 38.71093499999999,
           "samples": 224,
           "functions": 1260
         },
@@ -1169,7 +1170,7 @@
           "narrow_kept": 166
         },
         "cost": {
-          "cpu_s": 23.38768700000001,
+          "cpu_s": 28.360024999999982,
           "samples": 224,
           "functions": 1560
         },
@@ -1236,7 +1237,7 @@
           "narrow_kept": 47
         },
         "cost": {
-          "cpu_s": 30.391020000000022,
+          "cpu_s": 27.22674400000001,
           "samples": 214,
           "functions": 1300
         },
@@ -1303,7 +1304,7 @@
           "narrow_kept": 32
         },
         "cost": {
-          "cpu_s": 45.06230499999998,
+          "cpu_s": 43.125254999999974,
           "samples": 224,
           "functions": 1285
         },
@@ -1341,18 +1342,18 @@
             "if": 4400,
             "switch": 75,
             "cast": 7528,
-            "token": 321963,
+            "token": 321808,
             "goto": 397,
             "loop": 1427
           }
         },
         "similarity": {
-          "total": 550.3974886035409,
+          "total": 550.4204596355042,
           "count": 1278
         },
         "edits": {
-          "edits": 216256,
-          "tokens": 315757,
+          "edits": 216103,
+          "tokens": 315602,
           "measured": 1274,
           "absent": 4
         },
@@ -1370,7 +1371,7 @@
           "narrow_kept": 49
         },
         "cost": {
-          "cpu_s": 30.28606500000002,
+          "cpu_s": 45.966801,
           "samples": 214,
           "functions": 1297
         },
@@ -1392,9 +1393,9 @@
     "zoo": "d9b0ce218777",
     "engine": "37be4aaa52e8",
     "load": {
-      "most": 175.77,
-      "median": 85.13,
-      "samples": 450
+      "most": 59.63,
+      "median": 49.65,
+      "samples": 11
     }
   },
   "references": [
@@ -1747,23 +1748,23 @@
   "measured": [
     {
       "group": "decproof rows",
-      "build": "407b7507",
-      "at": "2026-12-25T07:14:21Z"
+      "build": "ec063ac4",
+      "at": "2026-12-26T04:27:09Z"
     },
     {
       "group": "DecBench",
-      "build": "407b7507",
-      "at": "2026-12-25T01:23:32Z"
+      "build": "ec063ac4",
+      "at": "2026-12-26T02:15:56Z"
     },
     {
       "group": "T1",
-      "build": "407b7507",
-      "at": "2026-12-25T01:11:43Z"
+      "build": "ec063ac4",
+      "at": "2026-12-26T05:08:34Z"
     },
     {
       "group": "T3",
-      "build": "407b7507",
-      "at": "2026-12-25T01:20:16Z"
+      "build": "ec063ac4",
+      "at": "2026-12-26T02:04:40Z"
     },
     {
       "group": "fp-suite",
@@ -1774,28 +1775,28 @@
   "upstream": [
     {
       "name": "Kuna",
-      "sha": "0d74219a3a88",
-      "checked_at": "2026-12-25T07:55:01Z"
+      "sha": "5e8f99d69ea1",
+      "checked_at": "2026-12-26T05:28:05Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "FAILED",
-      "seconds": 1369,
+      "seconds": 1452,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 467
+          "seconds": 13
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 127
+          "seconds": 18
         },
         {
           "label": "crate tests",
-          "seconds": 11
+          "seconds": 14
         },
         {
           "label": "pass-code lint",
@@ -1807,29 +1808,29 @@
         },
         {
           "label": "real-program gate",
-          "seconds": 462
+          "seconds": 985
         },
         {
           "label": "fp",
-          "seconds": 300
+          "seconds": 420
         }
       ],
       "outputs": {
         "samples": 359,
-        "cached": 0,
-        "ran": 359
+        "cached": 331,
+        "ran": 28
       }
     }
   ],
   "work": {
-    "open_issues": 53,
-    "open_prs": 2,
-    "branches": 26,
-    "issues_opened_7d": 3,
-    "issues_closed_7d": 20,
-    "prs_merged_7d": 74,
-    "prs_approved": 2,
-    "prs_in_review": 0,
+    "open_issues": 56,
+    "open_prs": 10,
+    "branches": 41,
+    "issues_opened_7d": 8,
+    "issues_closed_7d": 21,
+    "prs_merged_7d": 69,
+    "prs_approved": 0,
+    "prs_in_review": 10,
     "prs_needs_fix": 0
   }
 }
