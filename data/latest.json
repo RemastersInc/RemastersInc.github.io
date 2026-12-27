@@ -1,28 +1,20 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T05:54:53Z",
-  "build": "ec063ac4",
-  "committed_at": "2026-12-25T19:26:41Z",
+  "generated_at": "2026-12-27T12:25:43Z",
+  "build": "5fa8abe9",
+  "committed_at": "2026-12-26T08:09:23Z",
   "round_trip": {
     "units": 657,
-    "pass": 635,
+    "pass": 654,
     "worse": 0,
-    "better": 4,
+    "better": 23,
     "verdicts": [
       {
         "label": "pass",
-        "count": 635
-      },
-      {
-        "label": "fail-compile-export",
-        "count": 15
+        "count": 654
       },
       {
         "label": "fail-crash-dec",
-        "count": 4
-      },
-      {
-        "label": "fail-diff",
         "count": 3
       }
     ],
@@ -30,17 +22,17 @@
       {
         "label": "amd64_linux_musl-gcc14_O0",
         "units": 219,
-        "pass": 213
+        "pass": 219
       },
       {
         "label": "amd64_linux_musl-gcc14_O2",
         "units": 219,
-        "pass": 210
+        "pass": 216
       },
       {
         "label": "arm64_linux_musl-gcc14_O0",
         "units": 219,
-        "pass": 212
+        "pass": 219
       }
     ],
     "tags": [
@@ -52,7 +44,7 @@
       {
         "label": "address-taken",
         "units": 15,
-        "pass": 14
+        "pass": 15
       },
       {
         "label": "algo",
@@ -62,12 +54,12 @@
       {
         "label": "alias",
         "units": 15,
-        "pass": 0
+        "pass": 15
       },
       {
         "label": "alignas",
         "units": 15,
-        "pass": 14
+        "pass": 15
       },
       {
         "label": "allocator",
@@ -167,7 +159,7 @@
       {
         "label": "clock",
         "units": 15,
-        "pass": 12
+        "pass": 15
       },
       {
         "label": "conditional-compilation",
@@ -232,12 +224,12 @@
       {
         "label": "dynamic",
         "units": 33,
-        "pass": 18
+        "pass": 33
       },
       {
         "label": "elf-macho",
         "units": 15,
-        "pass": 0
+        "pass": 15
       },
       {
         "label": "endian",
@@ -357,7 +349,7 @@
       {
         "label": "linkage",
         "units": 15,
-        "pass": 0
+        "pass": 15
       },
       {
         "label": "longjmp",
@@ -477,12 +469,12 @@
       {
         "label": "poll",
         "units": 15,
-        "pass": 12
+        "pass": 15
       },
       {
         "label": "posix-only",
         "units": 48,
-        "pass": 45
+        "pass": 48
       },
       {
         "label": "prog",
@@ -507,7 +499,7 @@
       {
         "label": "register",
         "units": 15,
-        "pass": 14
+        "pass": 15
       },
       {
         "label": "resource",
@@ -532,7 +524,7 @@
       {
         "label": "select",
         "units": 15,
-        "pass": 12
+        "pass": 15
       },
       {
         "label": "setjmp",
@@ -582,12 +574,12 @@
       {
         "label": "static-local",
         "units": 15,
-        "pass": 14
+        "pass": 15
       },
       {
         "label": "storage",
         "units": 27,
-        "pass": 26
+        "pass": 27
       },
       {
         "label": "str",
@@ -617,17 +609,17 @@
       {
         "label": "symbols",
         "units": 15,
-        "pass": 0
+        "pass": 15
       },
       {
         "label": "sys",
         "units": 60,
-        "pass": 57
+        "pass": 60
       },
       {
         "label": "syscall",
         "units": 30,
-        "pass": 27
+        "pass": 30
       },
       {
         "label": "table-driven",
@@ -642,7 +634,7 @@
       {
         "label": "tls",
         "units": 15,
-        "pass": 14
+        "pass": 15
       },
       {
         "label": "types",
@@ -667,7 +659,7 @@
       {
         "label": "visibility",
         "units": 15,
-        "pass": 0
+        "pass": 15
       },
       {
         "label": "vtable",
@@ -691,19 +683,19 @@
         "count": 6
       }
     ],
-    "edits": 58374,
+    "edits": 57905,
     "exact": 15,
-    "mean_similarity": 0.5890658986175124,
+    "mean_similarity": 0.5898451612903235,
     "median_similarity": 0.604,
     "histogram": [
       3,
-      17,
+      16,
       42,
       82,
       85,
-      91,
-      105,
-      109,
+      92,
+      104,
+      110,
       77,
       40
     ],
@@ -711,20 +703,20 @@
       {
         "label": "amd64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 16319,
-        "mean_similarity": 0.6456778801843314
+        "edits": 16285,
+        "mean_similarity": 0.6463391705069121
       },
       {
         "label": "amd64_linux_musl-gcc14_O2",
         "measured": 217,
-        "edits": 27465,
-        "mean_similarity": 0.4531907834101382
+        "edits": 27459,
+        "mean_similarity": 0.45320322580645145
       },
       {
         "label": "arm64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 14590,
-        "mean_similarity": 0.6683290322580647
+        "edits": 14161,
+        "mean_similarity": 0.6699930875576039
       }
     ]
   },
@@ -768,48 +760,49 @@
       }
     ],
     "type_measured": 651,
-    "type_mean": 0.3985371156682024,
+    "type_mean": 0.5583706585253461,
     "type_unmeasured": [
       {
         "label": "noGT",
         "count": 6
       }
     ],
+    "type_calibrated": true,
     "slice_run": "profile dev-decompile, lane D"
   },
   "fp_suite": {
     "artefacts": 169,
     "functions": 53618,
-    "pass": 47837,
-    "wrong_value": 622,
-    "signature_values_ok": 2995,
-    "signature_values_wrong": 1918,
+    "pass": 49112,
+    "wrong_value": 552,
+    "signature_values_ok": 2777,
+    "signature_values_wrong": 977,
     "compile_fail": 0,
-    "refused": 246,
+    "refused": 200,
     "unsupported": 0,
-    "prototypes_exact": 26356,
-    "lines_recovered": 246153,
+    "prototypes_exact": 27319,
+    "lines_recovered": 243804,
     "lines_source": 101462,
-    "helpers": 17250,
-    "casts": 81135,
-    "gotos": 309,
+    "helpers": 15144,
+    "casts": 80278,
+    "gotos": 317,
     "targets": [
       {
         "label": "a64-elf",
         "functions": 4438,
-        "pass": 4201,
-        "wrong_value": 18
+        "pass": 4227,
+        "wrong_value": 19
       },
       {
         "label": "a64-macho",
         "functions": 3470,
-        "pass": 3294,
-        "wrong_value": 9
+        "pass": 3325,
+        "wrong_value": 5
       },
       {
         "label": "arm-soft",
         "functions": 1706,
-        "pass": 1487,
+        "pass": 1488,
         "wrong_value": 4
       },
       {
@@ -821,44 +814,44 @@
       {
         "label": "armhf-vfp",
         "functions": 2027,
-        "pass": 1806,
-        "wrong_value": 33
+        "pass": 1839,
+        "wrong_value": 20
       },
       {
         "label": "i386-sse2-elf",
         "functions": 1160,
-        "pass": 1018,
-        "wrong_value": 8
+        "pass": 1022,
+        "wrong_value": 4
       },
       {
         "label": "i386-sse2-pe",
         "functions": 1192,
-        "pass": 1027,
-        "wrong_value": 33
+        "pass": 1031,
+        "wrong_value": 29
       },
       {
         "label": "i386-x87-elf",
         "functions": 1124,
-        "pass": 1036,
-        "wrong_value": 12
+        "pass": 1040,
+        "wrong_value": 8
       },
       {
         "label": "i386-x87-pe",
         "functions": 1991,
-        "pass": 1797,
-        "wrong_value": 67
+        "pass": 1804,
+        "wrong_value": 60
       },
       {
         "label": "loongarch64",
         "functions": 1354,
-        "pass": 1222,
+        "pass": 1240,
         "wrong_value": 18
       },
       {
         "label": "mips32-hard",
         "functions": 1124,
-        "pass": 1017,
-        "wrong_value": 38
+        "pass": 1019,
+        "wrong_value": 36
       },
       {
         "label": "mips32-soft",
@@ -869,20 +862,20 @@
       {
         "label": "mips64-n64",
         "functions": 1318,
-        "pass": 1271,
-        "wrong_value": 9
+        "pass": 1272,
+        "wrong_value": 8
       },
       {
         "label": "mipsel-hard",
         "functions": 1124,
-        "pass": 1042,
-        "wrong_value": 11
+        "pass": 1044,
+        "wrong_value": 9
       },
       {
         "label": "ppc32-hard",
         "functions": 1124,
-        "pass": 878,
-        "wrong_value": 67
+        "pass": 919,
+        "wrong_value": 71
       },
       {
         "label": "ppc64le",
@@ -893,13 +886,13 @@
       {
         "label": "rv32gc",
         "functions": 1160,
-        "pass": 981,
+        "pass": 994,
         "wrong_value": 6
       },
       {
         "label": "rv64gc",
         "functions": 1354,
-        "pass": 1257,
+        "pass": 1275,
         "wrong_value": 2
       },
       {
@@ -923,43 +916,43 @@
       {
         "label": "thumb-m4f",
         "functions": 1674,
-        "pass": 1499,
-        "wrong_value": 16
+        "pass": 1516,
+        "wrong_value": 18
       },
       {
         "label": "thumb-m7",
         "functions": 1674,
-        "pass": 1501,
-        "wrong_value": 12
+        "pass": 1519,
+        "wrong_value": 13
       },
       {
         "label": "x64-avx2-elf",
         "functions": 3072,
-        "pass": 2653,
-        "wrong_value": 9
+        "pass": 2934,
+        "wrong_value": 5
       },
       {
         "label": "x64-avx512-elf",
         "functions": 3072,
-        "pass": 2615,
-        "wrong_value": 17
+        "pass": 2920,
+        "wrong_value": 5
       },
       {
         "label": "x64-macho",
         "functions": 2429,
-        "pass": 2136,
-        "wrong_value": 30
+        "pass": 2304,
+        "wrong_value": 9
       },
       {
         "label": "x64-pe",
         "functions": 3419,
-        "pass": 3100,
+        "pass": 3106,
         "wrong_value": 22
       },
       {
         "label": "x64-sse2-elf",
         "functions": 4438,
-        "pass": 3930,
+        "pass": 4205,
         "wrong_value": 19
       }
     ],
@@ -967,50 +960,45 @@
       {
         "label": "appleclang",
         "functions": 2776,
-        "pass": 2534,
-        "wrong_value": 25
+        "pass": 2645,
+        "wrong_value": 6
       },
       {
         "label": "clang",
         "functions": 17398,
-        "pass": 15471,
-        "wrong_value": 176
+        "pass": 15847,
+        "wrong_value": 167
       },
       {
         "label": "gcc",
         "functions": 12491,
-        "pass": 11262,
-        "wrong_value": 136
+        "pass": 11624,
+        "wrong_value": 108
       },
       {
         "label": "zig",
         "functions": 20953,
-        "pass": 18570,
-        "wrong_value": 285
+        "pass": 18996,
+        "wrong_value": 271
       }
     ],
-    "source": "upkeep",
-    "older_tree": "407b7507"
+    "source": "upkeep"
   },
   "round_trip_t3": {
     "units": 5136,
-    "pass": 4962,
+    "pass": 5045,
     "verdicts": [
       {
         "label": "pass",
-        "count": 4962
-      },
-      {
-        "label": "fail-diff",
-        "count": 89
+        "count": 5045
       },
       {
         "label": "fail-crash-dec",
-        "count": 45
+        "count": 42
       },
       {
-        "label": "fail-compile-export",
-        "count": 25
+        "label": "fail-diff",
+        "count": 34
       },
       {
         "label": "fail-build-dec",
@@ -1021,17 +1009,17 @@
       {
         "label": "amd64_linux_musl-gcc14_O0",
         "units": 998,
-        "pass": 960
+        "pass": 976
       },
       {
         "label": "amd64_linux_musl-gcc14_O0_ssp",
         "units": 998,
-        "pass": 960
+        "pass": 976
       },
       {
         "label": "amd64_linux_musl-gcc14_O2",
         "units": 998,
-        "pass": 968
+        "pass": 984
       },
       {
         "label": "amd64_linux_musl-gcc14_Os",
@@ -1041,16 +1029,110 @@
       {
         "label": "arm64_linux_musl-gcc14_O0",
         "units": 998,
-        "pass": 964
+        "pass": 981
       },
       {
         "label": "arm64_linux_musl-gcc14_O2",
         "units": 998,
-        "pass": 967
+        "pass": 985
       }
     ],
-    "similarity": 0.4326,
+    "similarity": 0.4337,
     "unbuilt_programs": 15
+  },
+  "robustness": {
+    "inputs": 406,
+    "finished": 404,
+    "stopped": 1,
+    "killed": 0,
+    "timed_out": 1,
+    "failed": 0,
+    "seconds": 3089,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "wall_limit_seconds": 1200,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "image_wall_limit_seconds": 4800,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 221,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 1813
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 577
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 14,
+        "stopped": 1,
+        "killed": 0,
+        "timed_out": 1,
+        "failed": 0,
+        "seconds": 699
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 125,
+        "rss_mb": 284,
+        "seconds": 8.43
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "finished",
+        "heap_mib": 421,
+        "rss_mb": 874,
+        "seconds": 50.66
+      },
+      {
+        "label": "largest image",
+        "outcome": "finished",
+        "heap_mib": 738,
+        "rss_mb": 1304,
+        "seconds": 610.07
+      }
+    ],
+    "borderline": [],
+    "stops": {
+      "band_percent": 5,
+      "cpu_seconds": 315.0,
+      "wall_seconds": 1260,
+      "heap_mib": 2151,
+      "rss_mb": 5376
+    },
+    "changes": {
+      "inputs": []
+    },
+    "count": {
+      "instructions": 26810409294855,
+      "programs": 405,
+      "cpu_seconds": 2070.45,
+      "over": "6af0583edb87"
+    },
+    "load": {
+      "most": 104.57,
+      "median": 21.14,
+      "samples": 432
+    }
   },
   "per_function": {
     "rows": [
@@ -1071,28 +1153,28 @@
             "loop": 956
           },
           "recovered": {
-            "if": 5564,
+            "if": 5563,
             "switch": 150,
-            "cast": 18101,
-            "token": 515888,
+            "cast": 18090,
+            "token": 515546,
             "goto": 432,
             "loop": 1215
           }
         },
         "similarity": {
-          "total": 464.02789629357744,
+          "total": 464.42448305121445,
           "count": 1261
         },
         "edits": {
-          "edits": 399405,
-          "tokens": 502602,
+          "edits": 399061,
+          "tokens": 502250,
           "measured": 1259,
           "absent": 2
         },
         "signature": {
           "measured": 1259,
-          "same_parameters": 1201,
-          "more_parameters": 56,
+          "same_parameters": 1203,
+          "more_parameters": 54,
           "fewer_parameters": 2,
           "same_return": 1235,
           "pointers": 725,
@@ -1103,7 +1185,7 @@
           "narrow_kept": 29
         },
         "cost": {
-          "cpu_s": 38.71093499999999,
+          "cpu_s": 44.95560300000001,
           "samples": 224,
           "functions": 1260
         },
@@ -1111,7 +1193,7 @@
           "scored": 1252,
           "measured": 1250,
           "perfect": 365,
-          "distance": 40919.0
+          "distance": 40922.0
         },
         "type_match": {
           "measured": 1186,
@@ -1140,26 +1222,26 @@
           "recovered": {
             "if": 3325,
             "switch": 107,
-            "cast": 6824,
-            "token": 255568,
+            "cast": 6818,
+            "token": 255425,
             "goto": 143,
             "loop": 1232
           }
         },
         "similarity": {
-          "total": 849.8691567136863,
+          "total": 850.1174121583429,
           "count": 1562
         },
         "edits": {
-          "edits": 140412,
-          "tokens": 254789,
+          "edits": 140295,
+          "tokens": 254646,
           "measured": 1558,
           "absent": 4
         },
         "signature": {
           "measured": 1558,
-          "same_parameters": 1517,
-          "more_parameters": 36,
+          "same_parameters": 1518,
+          "more_parameters": 35,
           "fewer_parameters": 5,
           "same_return": 1527,
           "pointers": 926,
@@ -1170,7 +1252,7 @@
           "narrow_kept": 166
         },
         "cost": {
-          "cpu_s": 28.360024999999982,
+          "cpu_s": 28.909125000000003,
           "samples": 224,
           "functions": 1560
         },
@@ -1207,26 +1289,26 @@
           "recovered": {
             "if": 4155,
             "switch": 92,
-            "cast": 7859,
-            "token": 294295,
+            "cast": 7853,
+            "token": 294041,
             "goto": 372,
             "loop": 1458
           }
         },
         "similarity": {
-          "total": 575.5426971270422,
+          "total": 575.8588548016131,
           "count": 1278
         },
         "edits": {
-          "edits": 191169,
-          "tokens": 289769,
+          "edits": 190933,
+          "tokens": 289515,
           "measured": 1274,
           "absent": 4
         },
         "signature": {
           "measured": 1274,
-          "same_parameters": 1236,
-          "more_parameters": 36,
+          "same_parameters": 1239,
+          "more_parameters": 33,
           "fewer_parameters": 2,
           "same_return": 1247,
           "pointers": 730,
@@ -1237,7 +1319,7 @@
           "narrow_kept": 47
         },
         "cost": {
-          "cpu_s": 27.22674400000001,
+          "cpu_s": 31.944952,
           "samples": 214,
           "functions": 1300
         },
@@ -1245,7 +1327,7 @@
           "scored": 1269,
           "measured": 1265,
           "perfect": 469,
-          "distance": 26938.0
+          "distance": 26935.0
         },
         "type_match": {
           "measured": 1202,
@@ -1272,28 +1354,28 @@
             "loop": 955
           },
           "recovered": {
-            "if": 7767,
+            "if": 7763,
             "switch": 136,
-            "cast": 14923,
-            "token": 505973,
+            "cast": 14793,
+            "token": 504835,
             "goto": 1204,
             "loop": 1219
           }
         },
         "similarity": {
-          "total": 476.96441201641727,
+          "total": 477.4053609983622,
           "count": 1253
         },
         "edits": {
-          "edits": 390625,
-          "tokens": 492015,
+          "edits": 389504,
+          "tokens": 490865,
           "measured": 1249,
           "absent": 4
         },
         "signature": {
           "measured": 1249,
-          "same_parameters": 1211,
-          "more_parameters": 36,
+          "same_parameters": 1220,
+          "more_parameters": 27,
           "fewer_parameters": 2,
           "same_return": 1224,
           "pointers": 722,
@@ -1304,7 +1386,7 @@
           "narrow_kept": 32
         },
         "cost": {
-          "cpu_s": 43.125254999999974,
+          "cpu_s": 50.31345199999998,
           "samples": 224,
           "functions": 1285
         },
@@ -1312,7 +1394,7 @@
           "scored": 1244,
           "measured": 1237,
           "perfect": 379,
-          "distance": 52396.0
+          "distance": 52408.0
         },
         "type_match": {
           "measured": 1172,
@@ -1325,7 +1407,7 @@
       {
         "label": "arm64_linux_musl-gcc14_O2",
         "pass": {
-          "pass": 1267,
+          "pass": 1269,
           "judged": 1288
         },
         "structure": {
@@ -1339,28 +1421,28 @@
             "loop": 968
           },
           "recovered": {
-            "if": 4400,
+            "if": 4408,
             "switch": 75,
-            "cast": 7528,
-            "token": 321808,
+            "cast": 7505,
+            "token": 321241,
             "goto": 397,
             "loop": 1427
           }
         },
         "similarity": {
-          "total": 550.4204596355042,
+          "total": 551.0520496927815,
           "count": 1278
         },
         "edits": {
-          "edits": 216103,
-          "tokens": 315602,
+          "edits": 215560,
+          "tokens": 315046,
           "measured": 1274,
           "absent": 4
         },
         "signature": {
           "measured": 1274,
-          "same_parameters": 1236,
-          "more_parameters": 37,
+          "same_parameters": 1240,
+          "more_parameters": 33,
           "fewer_parameters": 1,
           "same_return": 1248,
           "pointers": 730,
@@ -1371,7 +1453,7 @@
           "narrow_kept": 49
         },
         "cost": {
-          "cpu_s": 45.966801,
+          "cpu_s": 30.323731999999985,
           "samples": 214,
           "functions": 1297
         },
@@ -1379,7 +1461,7 @@
           "scored": 1269,
           "measured": 1265,
           "perfect": 455,
-          "distance": 26049.0
+          "distance": 26069.0
         },
         "type_match": {
           "measured": 1203,
@@ -1393,9 +1475,9 @@
     "zoo": "d9b0ce218777",
     "engine": "37be4aaa52e8",
     "load": {
-      "most": 59.63,
-      "median": 49.65,
-      "samples": 11
+      "most": 73.52,
+      "median": 67.61,
+      "samples": 27
     }
   },
   "references": [
@@ -1748,59 +1830,64 @@
   "measured": [
     {
       "group": "decproof rows",
-      "build": "ec063ac4",
-      "at": "2026-12-26T04:27:09Z"
+      "build": "5fa8abe9",
+      "at": "2026-12-27T08:42:52Z"
     },
     {
       "group": "DecBench",
-      "build": "ec063ac4",
-      "at": "2026-12-26T02:15:56Z"
+      "build": "5fa8abe9",
+      "at": "2026-12-27T03:04:03Z"
     },
     {
       "group": "T1",
-      "build": "ec063ac4",
-      "at": "2026-12-26T05:08:34Z"
+      "build": "5fa8abe9",
+      "at": "2026-12-27T01:28:01Z"
     },
     {
       "group": "T3",
-      "build": "ec063ac4",
-      "at": "2026-12-26T02:04:40Z"
+      "build": "5fa8abe9",
+      "at": "2026-12-27T02:04:45Z"
+    },
+    {
+      "group": "robustness",
+      "build": "5fa8abe9",
+      "at": "2026-12-27T10:06:05Z"
     },
     {
       "group": "fp-suite",
-      "build": "407b7507",
-      "at": "2026-12-25T00:13:03Z"
+      "build": "5fa8abe9",
+      "at": "2026-12-26T19:50:12Z"
     }
   ],
   "upstream": [
     {
       "name": "Kuna",
       "sha": "5e8f99d69ea1",
-      "checked_at": "2026-12-26T05:28:05Z"
+      "checked_at": "2026-12-27T11:13:31Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "FAILED",
-      "seconds": 1452,
+      "seconds": 5163,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 13
+          "seconds": 1371
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 18
+          "seconds": 75
         },
         {
           "label": "crate tests",
-          "seconds": 14
+          "seconds": 22
         },
         {
           "label": "pass-code lint",
-          "seconds": 2
+          "seconds": 12
         },
         {
           "label": "no Python",
@@ -1808,29 +1895,29 @@
         },
         {
           "label": "real-program gate",
-          "seconds": 985
+          "seconds": 2117
         },
         {
           "label": "fp",
-          "seconds": 420
+          "seconds": 1566
         }
       ],
       "outputs": {
         "samples": 359,
-        "cached": 331,
-        "ran": 28
+        "cached": 0,
+        "ran": 359
       }
     }
   ],
   "work": {
-    "open_issues": 56,
-    "open_prs": 10,
-    "branches": 41,
-    "issues_opened_7d": 8,
-    "issues_closed_7d": 21,
-    "prs_merged_7d": 69,
+    "open_issues": 55,
+    "open_prs": 8,
+    "branches": 43,
+    "issues_opened_7d": 11,
+    "issues_closed_7d": 25,
+    "prs_merged_7d": 90,
     "prs_approved": 0,
-    "prs_in_review": 10,
-    "prs_needs_fix": 0
+    "prs_in_review": 8,
+    "prs_needs_fix": 1
   }
 }
