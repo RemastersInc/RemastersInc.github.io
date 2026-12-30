@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T06:29:49Z",
-  "build": "89f469ad",
-  "committed_at": "2026-12-28T00:57:33Z",
+  "generated_at": "2026-12-30T06:24:06Z",
+  "build": "5bc7d9a9",
+  "committed_at": "2026-12-30T00:40:13Z",
   "round_trip": {
     "units": 657,
     "pass": 657,
@@ -679,74 +679,74 @@
         "count": 6
       }
     ],
-    "edits": 57480,
+    "edits": 54098,
     "exact": 15,
-    "mean_similarity": 0.591888172043011,
-    "median_similarity": 0.6047,
+    "mean_similarity": 0.606031029185868,
+    "median_similarity": 0.6263,
     "histogram": [
       3,
-      15,
-      43,
-      81,
-      86,
-      92,
-      102,
-      107,
-      82,
-      40
+      13,
+      36,
+      76,
+      84,
+      80,
+      116,
+      114,
+      88,
+      41
     ],
     "targets": [
       {
         "label": "amd64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 16099,
-        "mean_similarity": 0.6492267281105989
+        "edits": 15152,
+        "mean_similarity": 0.6633557603686632
       },
       {
         "label": "amd64_linux_musl-gcc14_O2",
         "measured": 217,
-        "edits": 27423,
-        "mean_similarity": 0.4534686635944699
+        "edits": 26333,
+        "mean_similarity": 0.468878801843318
       },
       {
         "label": "arm64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 13958,
-        "mean_similarity": 0.6729691244239633
+        "edits": 12613,
+        "mean_similarity": 0.6858585253456219
       }
     ]
   },
   "structure": {
     "exports": 657,
     "ged_measured": 651,
-    "ged_exact": 418,
-    "ged_mean": 8.47004608294931,
+    "ged_exact": 435,
+    "ged_mean": 7.772657450076805,
     "ged_median": 0.0,
-    "ged_p90": 25.0,
+    "ged_p90": 23.0,
     "ged_buckets": [
       {
         "label": "0",
-        "count": 418
+        "count": 435
       },
       {
         "label": "1-2",
-        "count": 2
+        "count": 3
       },
       {
         "label": "3-5",
-        "count": 28
+        "count": 27
       },
       {
         "label": "6-10",
-        "count": 53
+        "count": 50
       },
       {
         "label": "11-20",
-        "count": 71
+        "count": 64
       },
       {
         "label": "21+",
-        "count": 79
+        "count": 72
       }
     ],
     "ged_unmeasured": [
@@ -756,7 +756,7 @@
       }
     ],
     "type_measured": 651,
-    "type_mean": 0.5601007076804919,
+    "type_mean": 0.5644149672811063,
     "type_unmeasured": [
       {
         "label": "noGT",
@@ -983,15 +983,11 @@
   },
   "round_trip_t3": {
     "units": 5136,
-    "pass": 5129,
+    "pass": 5133,
     "verdicts": [
       {
         "label": "pass",
-        "count": 5129
-      },
-      {
-        "label": "fail-diff",
-        "count": 4
+        "count": 5133
       },
       {
         "label": "fail-crash-dec",
@@ -1012,12 +1008,12 @@
       {
         "label": "amd64_linux_musl-gcc14_O2",
         "units": 998,
-        "pass": 997
+        "pass": 998
       },
       {
         "label": "amd64_linux_musl-gcc14_Os",
         "units": 146,
-        "pass": 144
+        "pass": 146
       },
       {
         "label": "arm64_linux_musl-gcc14_O0",
@@ -1027,18 +1023,2392 @@
       {
         "label": "arm64_linux_musl-gcc14_O2",
         "units": 998,
-        "pass": 997
+        "pass": 998
       }
     ],
-    "similarity": 0.4379,
+    "similarity": 0.4569,
     "unbuilt_programs": 15
   },
+  "robustness": {
+    "inputs": 406,
+    "finished": 404,
+    "stopped": 2,
+    "killed": 0,
+    "timed_out": 0,
+    "failed": 0,
+    "seconds": 2533,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "wall_limit_seconds": 1200,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "image_wall_limit_seconds": 4800,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 221,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 1546
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 402
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 14,
+        "stopped": 2,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 585
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 121,
+        "rss_mb": 299,
+        "seconds": 10.24
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "finished",
+        "heap_mib": 670,
+        "rss_mb": 1125,
+        "seconds": 55.36
+      },
+      {
+        "label": "largest image",
+        "outcome": "finished",
+        "heap_mib": 1114,
+        "rss_mb": 1916,
+        "seconds": 202.16
+      }
+    ],
+    "borderline": [],
+    "stops": {
+      "band_percent": 5,
+      "cpu_seconds": 315.0,
+      "wall_seconds": 1260,
+      "heap_mib": 2151,
+      "rss_mb": 5376
+    },
+    "changes": {
+      "inputs": [
+        {
+          "collection": "real",
+          "label": "real program 1acc9a",
+          "before": "timed-out",
+          "after": "stopped",
+          "figures": [
+            {
+              "limit": "cpu",
+              "before": 315.02,
+              "after": 146.25,
+              "cap": 300,
+              "stop": 315.0
+            },
+            {
+              "limit": "heap",
+              "after": 2162.0,
+              "cap": 2048,
+              "stop": 2151.0
+            }
+          ]
+        }
+      ]
+    },
+    "count": {
+      "instructions": 30007812143242,
+      "programs": 406,
+      "cpu_seconds": 2221.14,
+      "over": "c07d7c09c3ca"
+    },
+    "load": {
+      "most": 163.74,
+      "median": 8.83,
+      "samples": 301
+    }
+  },
+  "facts": [
+    {
+      "label": "amd64-O0",
+      "cases": 213,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 1946,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 1938,
+          "wrong": 8,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 3534,
+          "wrong": 32,
+          "missing": 3,
+          "unjudged": 0
+        },
+        {
+          "measure": "parameter.width",
+          "right": 3539,
+          "wrong": 9,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 2095,
+          "wrong": 263,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 971,
+          "wrong": 53,
+          "missing": 10,
+          "unjudged": 32
+        },
+        {
+          "measure": "result.void",
+          "right": 1946,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.kind",
+          "right": 1716,
+          "wrong": 15,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.width",
+          "right": 1651,
+          "wrong": 61,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.sign",
+          "right": 1306,
+          "wrong": 313,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 22,
+          "wrong": 0,
+          "missing": 11,
+          "unjudged": 2
+        },
+        {
+          "measure": "object.found",
+          "right": 179,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 7
+        },
+        {
+          "measure": "object.extent",
+          "right": 179,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 8
+        },
+        {
+          "measure": "object.element",
+          "right": 143,
+          "wrong": 36,
+          "missing": 0,
+          "unjudged": 8
+        },
+        {
+          "measure": "reference.object",
+          "right": 544,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "structure.found",
+          "right": 72,
+          "wrong": 0,
+          "missing": 6,
+          "unjudged": 10
+        },
+        {
+          "measure": "structure.whole",
+          "right": 49,
+          "wrong": 19,
+          "missing": 0,
+          "unjudged": 20
+        },
+        {
+          "measure": "structure.one",
+          "right": 146,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 407,
+          "wrong": 8,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "member.kind",
+          "right": 376,
+          "wrong": 31,
+          "missing": 0,
+          "unjudged": 53
+        },
+        {
+          "measure": "name.function",
+          "right": 1945,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "name.object",
+          "right": 179,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 8
+        },
+        {
+          "measure": "name.import",
+          "right": 463,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.string",
+          "right": 70,
+          "wrong": 0,
+          "missing": 16,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.parameter",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3559
+        },
+        {
+          "measure": "name.structure",
+          "right": 1,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 112
+        }
+      ]
+    },
+    {
+      "label": "amd64-O0.stripped",
+      "cases": 213,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 1942,
+          "wrong": 0,
+          "missing": 4,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 1934,
+          "wrong": 8,
+          "missing": 0,
+          "unjudged": 4
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 3534,
+          "wrong": 32,
+          "missing": 3,
+          "unjudged": 0
+        },
+        {
+          "measure": "parameter.width",
+          "right": 3539,
+          "wrong": 9,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 2095,
+          "wrong": 263,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 971,
+          "wrong": 53,
+          "missing": 10,
+          "unjudged": 32
+        },
+        {
+          "measure": "result.void",
+          "right": 1942,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 4
+        },
+        {
+          "measure": "result.kind",
+          "right": 1716,
+          "wrong": 15,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.width",
+          "right": 1651,
+          "wrong": 61,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.sign",
+          "right": 1306,
+          "wrong": 313,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 21,
+          "wrong": 0,
+          "missing": 12,
+          "unjudged": 2
+        },
+        {
+          "measure": "object.found",
+          "right": 176,
+          "wrong": 4,
+          "missing": 1,
+          "unjudged": 6
+        },
+        {
+          "measure": "object.extent",
+          "right": 155,
+          "wrong": 21,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "object.element",
+          "right": 140,
+          "wrong": 36,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "reference.object",
+          "right": 534,
+          "wrong": 2,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "structure.found",
+          "right": 72,
+          "wrong": 0,
+          "missing": 6,
+          "unjudged": 10
+        },
+        {
+          "measure": "structure.whole",
+          "right": 49,
+          "wrong": 19,
+          "missing": 0,
+          "unjudged": 20
+        },
+        {
+          "measure": "structure.one",
+          "right": 146,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 407,
+          "wrong": 8,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "member.kind",
+          "right": 376,
+          "wrong": 31,
+          "missing": 0,
+          "unjudged": 53
+        },
+        {
+          "measure": "name.function",
+          "right": 974,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 972
+        },
+        {
+          "measure": "name.object",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 181
+        },
+        {
+          "measure": "name.import",
+          "right": 463,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.string",
+          "right": 70,
+          "wrong": 0,
+          "missing": 16,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.parameter",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3559
+        },
+        {
+          "measure": "name.structure",
+          "right": 1,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 112
+        }
+      ]
+    },
+    {
+      "label": "amd64-O2",
+      "cases": 214,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 1298,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 1272,
+          "wrong": 20,
+          "missing": 0,
+          "unjudged": 6
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 2431,
+          "wrong": 20,
+          "missing": 1,
+          "unjudged": 17
+        },
+        {
+          "measure": "parameter.width",
+          "right": 2364,
+          "wrong": 87,
+          "missing": 0,
+          "unjudged": 18
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 1469,
+          "wrong": 166,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 665,
+          "wrong": 57,
+          "missing": 1,
+          "unjudged": 31
+        },
+        {
+          "measure": "result.void",
+          "right": 1271,
+          "wrong": 27,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.kind",
+          "right": 1206,
+          "wrong": 3,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.width",
+          "right": 1174,
+          "wrong": 32,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.sign",
+          "right": 957,
+          "wrong": 204,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 6,
+          "wrong": 0,
+          "missing": 5,
+          "unjudged": 1
+        },
+        {
+          "measure": "object.found",
+          "right": 178,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 2
+        },
+        {
+          "measure": "object.extent",
+          "right": 178,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "object.element",
+          "right": 140,
+          "wrong": 36,
+          "missing": 0,
+          "unjudged": 5
+        },
+        {
+          "measure": "reference.object",
+          "right": 548,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 3
+        },
+        {
+          "measure": "structure.found",
+          "right": 54,
+          "wrong": 0,
+          "missing": 7,
+          "unjudged": 28
+        },
+        {
+          "measure": "structure.whole",
+          "right": 38,
+          "wrong": 16,
+          "missing": 0,
+          "unjudged": 35
+        },
+        {
+          "measure": "structure.one",
+          "right": 121,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 341,
+          "wrong": 5,
+          "missing": 0,
+          "unjudged": 42
+        },
+        {
+          "measure": "member.kind",
+          "right": 326,
+          "wrong": 15,
+          "missing": 0,
+          "unjudged": 47
+        },
+        {
+          "measure": "name.function",
+          "right": 1297,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "name.object",
+          "right": 178,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "name.import",
+          "right": 453,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.string",
+          "right": 70,
+          "wrong": 0,
+          "missing": 15,
+          "unjudged": 1
+        },
+        {
+          "measure": "name.parameter",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 2445
+        },
+        {
+          "measure": "name.structure",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 99
+        }
+      ]
+    },
+    {
+      "label": "amd64-O2.stripped",
+      "cases": 214,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 1298,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 1272,
+          "wrong": 20,
+          "missing": 0,
+          "unjudged": 6
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 2431,
+          "wrong": 20,
+          "missing": 1,
+          "unjudged": 17
+        },
+        {
+          "measure": "parameter.width",
+          "right": 2364,
+          "wrong": 87,
+          "missing": 0,
+          "unjudged": 18
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 1469,
+          "wrong": 166,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 665,
+          "wrong": 57,
+          "missing": 1,
+          "unjudged": 31
+        },
+        {
+          "measure": "result.void",
+          "right": 1271,
+          "wrong": 27,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.kind",
+          "right": 1206,
+          "wrong": 3,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.width",
+          "right": 1174,
+          "wrong": 32,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.sign",
+          "right": 957,
+          "wrong": 204,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 6,
+          "wrong": 0,
+          "missing": 5,
+          "unjudged": 1
+        },
+        {
+          "measure": "object.found",
+          "right": 177,
+          "wrong": 2,
+          "missing": 1,
+          "unjudged": 1
+        },
+        {
+          "measure": "object.extent",
+          "right": 162,
+          "wrong": 15,
+          "missing": 0,
+          "unjudged": 4
+        },
+        {
+          "measure": "object.element",
+          "right": 139,
+          "wrong": 36,
+          "missing": 0,
+          "unjudged": 6
+        },
+        {
+          "measure": "reference.object",
+          "right": 544,
+          "wrong": 3,
+          "missing": 1,
+          "unjudged": 4
+        },
+        {
+          "measure": "structure.found",
+          "right": 55,
+          "wrong": 0,
+          "missing": 6,
+          "unjudged": 28
+        },
+        {
+          "measure": "structure.whole",
+          "right": 39,
+          "wrong": 16,
+          "missing": 0,
+          "unjudged": 34
+        },
+        {
+          "measure": "structure.one",
+          "right": 122,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 345,
+          "wrong": 5,
+          "missing": 0,
+          "unjudged": 42
+        },
+        {
+          "measure": "member.kind",
+          "right": 330,
+          "wrong": 15,
+          "missing": 0,
+          "unjudged": 47
+        },
+        {
+          "measure": "name.function",
+          "right": 977,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 321
+        },
+        {
+          "measure": "name.object",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 175
+        },
+        {
+          "measure": "name.import",
+          "right": 453,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.string",
+          "right": 70,
+          "wrong": 0,
+          "missing": 15,
+          "unjudged": 1
+        },
+        {
+          "measure": "name.parameter",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 2445
+        },
+        {
+          "measure": "name.structure",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 99
+        }
+      ]
+    },
+    {
+      "label": "arm64-O0",
+      "cases": 213,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 1945,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 1937,
+          "wrong": 8,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 3519,
+          "wrong": 44,
+          "missing": 1,
+          "unjudged": 0
+        },
+        {
+          "measure": "parameter.width",
+          "right": 3537,
+          "wrong": 5,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 2106,
+          "wrong": 253,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 961,
+          "wrong": 46,
+          "missing": 10,
+          "unjudged": 44
+        },
+        {
+          "measure": "result.void",
+          "right": 1945,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.kind",
+          "right": 1719,
+          "wrong": 11,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.width",
+          "right": 1652,
+          "wrong": 59,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.sign",
+          "right": 1312,
+          "wrong": 306,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 22,
+          "wrong": 0,
+          "missing": 11,
+          "unjudged": 2
+        },
+        {
+          "measure": "object.found",
+          "right": 179,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 7
+        },
+        {
+          "measure": "object.extent",
+          "right": 179,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 8
+        },
+        {
+          "measure": "object.element",
+          "right": 142,
+          "wrong": 37,
+          "missing": 0,
+          "unjudged": 8
+        },
+        {
+          "measure": "reference.object",
+          "right": 543,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "structure.found",
+          "right": 73,
+          "wrong": 0,
+          "missing": 5,
+          "unjudged": 9
+        },
+        {
+          "measure": "structure.whole",
+          "right": 51,
+          "wrong": 18,
+          "missing": 0,
+          "unjudged": 18
+        },
+        {
+          "measure": "structure.one",
+          "right": 146,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 409,
+          "wrong": 1,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "member.kind",
+          "right": 379,
+          "wrong": 30,
+          "missing": 0,
+          "unjudged": 46
+        },
+        {
+          "measure": "name.function",
+          "right": 1944,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "name.object",
+          "right": 179,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 8
+        },
+        {
+          "measure": "name.import",
+          "right": 463,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.string",
+          "right": 69,
+          "wrong": 0,
+          "missing": 12,
+          "unjudged": 2
+        },
+        {
+          "measure": "name.parameter",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3558
+        },
+        {
+          "measure": "name.structure",
+          "right": 1,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 113
+        }
+      ]
+    },
+    {
+      "label": "arm64-O0.stripped",
+      "cases": 213,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 1941,
+          "wrong": 0,
+          "missing": 4,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 1933,
+          "wrong": 8,
+          "missing": 0,
+          "unjudged": 4
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 3519,
+          "wrong": 44,
+          "missing": 1,
+          "unjudged": 0
+        },
+        {
+          "measure": "parameter.width",
+          "right": 3537,
+          "wrong": 5,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 2106,
+          "wrong": 253,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 961,
+          "wrong": 46,
+          "missing": 10,
+          "unjudged": 44
+        },
+        {
+          "measure": "result.void",
+          "right": 1941,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 4
+        },
+        {
+          "measure": "result.kind",
+          "right": 1719,
+          "wrong": 11,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.width",
+          "right": 1652,
+          "wrong": 59,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.sign",
+          "right": 1312,
+          "wrong": 306,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 21,
+          "wrong": 0,
+          "missing": 12,
+          "unjudged": 2
+        },
+        {
+          "measure": "object.found",
+          "right": 176,
+          "wrong": 4,
+          "missing": 1,
+          "unjudged": 6
+        },
+        {
+          "measure": "object.extent",
+          "right": 163,
+          "wrong": 13,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "object.element",
+          "right": 140,
+          "wrong": 36,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "reference.object",
+          "right": 533,
+          "wrong": 2,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "structure.found",
+          "right": 73,
+          "wrong": 0,
+          "missing": 5,
+          "unjudged": 9
+        },
+        {
+          "measure": "structure.whole",
+          "right": 51,
+          "wrong": 18,
+          "missing": 0,
+          "unjudged": 18
+        },
+        {
+          "measure": "structure.one",
+          "right": 146,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 409,
+          "wrong": 1,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "member.kind",
+          "right": 379,
+          "wrong": 30,
+          "missing": 0,
+          "unjudged": 46
+        },
+        {
+          "measure": "name.function",
+          "right": 974,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 971
+        },
+        {
+          "measure": "name.object",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 181
+        },
+        {
+          "measure": "name.import",
+          "right": 463,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.string",
+          "right": 69,
+          "wrong": 0,
+          "missing": 12,
+          "unjudged": 2
+        },
+        {
+          "measure": "name.parameter",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3558
+        },
+        {
+          "measure": "name.structure",
+          "right": 1,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 113
+        }
+      ]
+    },
+    {
+      "label": "arm64-O2",
+      "cases": 214,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 1297,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 1276,
+          "wrong": 16,
+          "missing": 0,
+          "unjudged": 5
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 2430,
+          "wrong": 20,
+          "missing": 1,
+          "unjudged": 16
+        },
+        {
+          "measure": "parameter.width",
+          "right": 2366,
+          "wrong": 84,
+          "missing": 0,
+          "unjudged": 17
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 1472,
+          "wrong": 163,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 672,
+          "wrong": 49,
+          "missing": 1,
+          "unjudged": 30
+        },
+        {
+          "measure": "result.void",
+          "right": 1272,
+          "wrong": 25,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.kind",
+          "right": 1206,
+          "wrong": 2,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.width",
+          "right": 1183,
+          "wrong": 22,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.sign",
+          "right": 952,
+          "wrong": 208,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 6,
+          "wrong": 0,
+          "missing": 5,
+          "unjudged": 1
+        },
+        {
+          "measure": "object.found",
+          "right": 175,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 2
+        },
+        {
+          "measure": "object.extent",
+          "right": 175,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "object.element",
+          "right": 137,
+          "wrong": 36,
+          "missing": 0,
+          "unjudged": 5
+        },
+        {
+          "measure": "reference.object",
+          "right": 447,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 6
+        },
+        {
+          "measure": "structure.found",
+          "right": 54,
+          "wrong": 0,
+          "missing": 7,
+          "unjudged": 27
+        },
+        {
+          "measure": "structure.whole",
+          "right": 38,
+          "wrong": 16,
+          "missing": 0,
+          "unjudged": 34
+        },
+        {
+          "measure": "structure.one",
+          "right": 124,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 346,
+          "wrong": 3,
+          "missing": 0,
+          "unjudged": 44
+        },
+        {
+          "measure": "member.kind",
+          "right": 330,
+          "wrong": 16,
+          "missing": 0,
+          "unjudged": 47
+        },
+        {
+          "measure": "name.function",
+          "right": 1296,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "name.object",
+          "right": 175,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "name.import",
+          "right": 468,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.string",
+          "right": 66,
+          "wrong": 0,
+          "missing": 7,
+          "unjudged": 7
+        },
+        {
+          "measure": "name.parameter",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 2445
+        },
+        {
+          "measure": "name.structure",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 102
+        }
+      ]
+    },
+    {
+      "label": "arm64-O2.stripped",
+      "cases": 214,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 1297,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 1275,
+          "wrong": 17,
+          "missing": 0,
+          "unjudged": 5
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 2430,
+          "wrong": 20,
+          "missing": 1,
+          "unjudged": 16
+        },
+        {
+          "measure": "parameter.width",
+          "right": 2366,
+          "wrong": 84,
+          "missing": 0,
+          "unjudged": 17
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 1472,
+          "wrong": 163,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 672,
+          "wrong": 49,
+          "missing": 1,
+          "unjudged": 30
+        },
+        {
+          "measure": "result.void",
+          "right": 1272,
+          "wrong": 25,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.kind",
+          "right": 1206,
+          "wrong": 2,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.width",
+          "right": 1183,
+          "wrong": 22,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.sign",
+          "right": 952,
+          "wrong": 208,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 6,
+          "wrong": 0,
+          "missing": 5,
+          "unjudged": 1
+        },
+        {
+          "measure": "object.found",
+          "right": 169,
+          "wrong": 7,
+          "missing": 1,
+          "unjudged": 1
+        },
+        {
+          "measure": "object.extent",
+          "right": 158,
+          "wrong": 11,
+          "missing": 0,
+          "unjudged": 9
+        },
+        {
+          "measure": "object.element",
+          "right": 131,
+          "wrong": 36,
+          "missing": 0,
+          "unjudged": 11
+        },
+        {
+          "measure": "reference.object",
+          "right": 433,
+          "wrong": 3,
+          "missing": 1,
+          "unjudged": 17
+        },
+        {
+          "measure": "structure.found",
+          "right": 55,
+          "wrong": 0,
+          "missing": 6,
+          "unjudged": 27
+        },
+        {
+          "measure": "structure.whole",
+          "right": 39,
+          "wrong": 16,
+          "missing": 0,
+          "unjudged": 33
+        },
+        {
+          "measure": "structure.one",
+          "right": 125,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 350,
+          "wrong": 3,
+          "missing": 0,
+          "unjudged": 44
+        },
+        {
+          "measure": "member.kind",
+          "right": 334,
+          "wrong": 16,
+          "missing": 0,
+          "unjudged": 47
+        },
+        {
+          "measure": "name.function",
+          "right": 978,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 319
+        },
+        {
+          "measure": "name.object",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 172
+        },
+        {
+          "measure": "name.import",
+          "right": 468,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.string",
+          "right": 66,
+          "wrong": 0,
+          "missing": 7,
+          "unjudged": 7
+        },
+        {
+          "measure": "name.parameter",
+          "right": 6,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 2445
+        },
+        {
+          "measure": "name.structure",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 102
+        }
+      ]
+    },
+    {
+      "label": "big",
+      "cases": 4,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 3943,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 3422,
+          "wrong": 506,
+          "missing": 0,
+          "unjudged": 15
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 6421,
+          "wrong": 475,
+          "missing": 133,
+          "unjudged": 112
+        },
+        {
+          "measure": "parameter.width",
+          "right": 5273,
+          "wrong": 1606,
+          "missing": 0,
+          "unjudged": 237
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 566,
+          "wrong": 1801,
+          "missing": 0,
+          "unjudged": 184
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 3609,
+          "wrong": 228,
+          "missing": 61,
+          "unjudged": 608
+        },
+        {
+          "measure": "result.void",
+          "right": 3654,
+          "wrong": 267,
+          "missing": 0,
+          "unjudged": 22
+        },
+        {
+          "measure": "result.kind",
+          "right": 2244,
+          "wrong": 374,
+          "missing": 0,
+          "unjudged": 29
+        },
+        {
+          "measure": "result.width",
+          "right": 2053,
+          "wrong": 562,
+          "missing": 0,
+          "unjudged": 29
+        },
+        {
+          "measure": "result.sign",
+          "right": 414,
+          "wrong": 1027,
+          "missing": 0,
+          "unjudged": 15
+        },
+        {
+          "measure": "result.pointee",
+          "right": 621,
+          "wrong": 60,
+          "missing": 72,
+          "unjudged": 152
+        },
+        {
+          "measure": "object.found",
+          "right": 1829,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 77
+        },
+        {
+          "measure": "object.extent",
+          "right": 1738,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 168
+        },
+        {
+          "measure": "object.element",
+          "right": 1124,
+          "wrong": 663,
+          "missing": 0,
+          "unjudged": 119
+        },
+        {
+          "measure": "reference.object",
+          "right": 8671,
+          "wrong": 0,
+          "missing": 9,
+          "unjudged": 57
+        },
+        {
+          "measure": "structure.found",
+          "right": 175,
+          "wrong": 10,
+          "missing": 26,
+          "unjudged": 92
+        },
+        {
+          "measure": "structure.whole",
+          "right": 89,
+          "wrong": 85,
+          "missing": 0,
+          "unjudged": 129
+        },
+        {
+          "measure": "structure.one",
+          "right": 646,
+          "wrong": 35,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 2204,
+          "wrong": 102,
+          "missing": 0,
+          "unjudged": 24
+        },
+        {
+          "measure": "member.kind",
+          "right": 1888,
+          "wrong": 316,
+          "missing": 0,
+          "unjudged": 126
+        },
+        {
+          "measure": "name.function",
+          "right": 3943,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "name.object",
+          "right": 1829,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 77
+        },
+        {
+          "measure": "name.import",
+          "right": 5565,
+          "wrong": 0,
+          "missing": 12,
+          "unjudged": 1
+        },
+        {
+          "measure": "name.string",
+          "right": 2175,
+          "wrong": 0,
+          "missing": 1641,
+          "unjudged": 7
+        },
+        {
+          "measure": "name.parameter",
+          "right": 8,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 7021
+        },
+        {
+          "measure": "name.structure",
+          "right": 8,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 612
+        }
+      ]
+    },
+    {
+      "label": "big.stripped",
+      "cases": 4,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 3943,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "function.count",
+          "right": 3411,
+          "wrong": 517,
+          "missing": 0,
+          "unjudged": 15
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 6421,
+          "wrong": 472,
+          "missing": 136,
+          "unjudged": 112
+        },
+        {
+          "measure": "parameter.width",
+          "right": 5270,
+          "wrong": 1606,
+          "missing": 0,
+          "unjudged": 240
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 566,
+          "wrong": 1801,
+          "missing": 0,
+          "unjudged": 184
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 3609,
+          "wrong": 228,
+          "missing": 61,
+          "unjudged": 608
+        },
+        {
+          "measure": "result.void",
+          "right": 3654,
+          "wrong": 267,
+          "missing": 0,
+          "unjudged": 22
+        },
+        {
+          "measure": "result.kind",
+          "right": 2244,
+          "wrong": 374,
+          "missing": 0,
+          "unjudged": 29
+        },
+        {
+          "measure": "result.width",
+          "right": 2053,
+          "wrong": 562,
+          "missing": 0,
+          "unjudged": 29
+        },
+        {
+          "measure": "result.sign",
+          "right": 414,
+          "wrong": 1027,
+          "missing": 0,
+          "unjudged": 15
+        },
+        {
+          "measure": "result.pointee",
+          "right": 621,
+          "wrong": 60,
+          "missing": 72,
+          "unjudged": 152
+        },
+        {
+          "measure": "object.found",
+          "right": 1786,
+          "wrong": 92,
+          "missing": 0,
+          "unjudged": 28
+        },
+        {
+          "measure": "object.extent",
+          "right": 1536,
+          "wrong": 162,
+          "missing": 0,
+          "unjudged": 208
+        },
+        {
+          "measure": "object.element",
+          "right": 1095,
+          "wrong": 649,
+          "missing": 0,
+          "unjudged": 162
+        },
+        {
+          "measure": "reference.object",
+          "right": 8537,
+          "wrong": 47,
+          "missing": 9,
+          "unjudged": 144
+        },
+        {
+          "measure": "structure.found",
+          "right": 179,
+          "wrong": 12,
+          "missing": 22,
+          "unjudged": 94
+        },
+        {
+          "measure": "structure.whole",
+          "right": 92,
+          "wrong": 86,
+          "missing": 0,
+          "unjudged": 129
+        },
+        {
+          "measure": "structure.one",
+          "right": 652,
+          "wrong": 38,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 2193,
+          "wrong": 99,
+          "missing": 0,
+          "unjudged": 24
+        },
+        {
+          "measure": "member.kind",
+          "right": 1873,
+          "wrong": 320,
+          "missing": 0,
+          "unjudged": 123
+        },
+        {
+          "measure": "name.function",
+          "right": 1700,
+          "wrong": 0,
+          "missing": 1,
+          "unjudged": 2242
+        },
+        {
+          "measure": "name.object",
+          "right": 641,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 1265
+        },
+        {
+          "measure": "name.import",
+          "right": 5565,
+          "wrong": 0,
+          "missing": 12,
+          "unjudged": 1
+        },
+        {
+          "measure": "name.string",
+          "right": 2147,
+          "wrong": 0,
+          "missing": 1669,
+          "unjudged": 7
+        },
+        {
+          "measure": "name.parameter",
+          "right": 8,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 7021
+        },
+        {
+          "measure": "name.structure",
+          "right": 8,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 618
+        }
+      ]
+    },
+    {
+      "label": "real",
+      "cases": 45,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 531,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 90
+        },
+        {
+          "measure": "function.count",
+          "right": 526,
+          "wrong": 5,
+          "missing": 0,
+          "unjudged": 90
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 1069,
+          "wrong": 18,
+          "missing": 4,
+          "unjudged": 151
+        },
+        {
+          "measure": "parameter.width",
+          "right": 1014,
+          "wrong": 72,
+          "missing": 0,
+          "unjudged": 155
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 245,
+          "wrong": 69,
+          "missing": 0,
+          "unjudged": 58
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 667,
+          "wrong": 69,
+          "missing": 7,
+          "unjudged": 122
+        },
+        {
+          "measure": "result.void",
+          "right": 524,
+          "wrong": 7,
+          "missing": 0,
+          "unjudged": 90
+        },
+        {
+          "measure": "result.kind",
+          "right": 452,
+          "wrong": 2,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "result.width",
+          "right": 435,
+          "wrong": 19,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "result.sign",
+          "right": 210,
+          "wrong": 111,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 118,
+          "wrong": 4,
+          "missing": 5,
+          "unjudged": 4
+        },
+        {
+          "measure": "object.found",
+          "right": 21,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "object.extent",
+          "right": 21,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "object.element",
+          "right": 6,
+          "wrong": 7,
+          "missing": 0,
+          "unjudged": 53
+        },
+        {
+          "measure": "reference.object",
+          "right": 66,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "structure.found",
+          "right": 110,
+          "wrong": 0,
+          "missing": 5,
+          "unjudged": 40
+        },
+        {
+          "measure": "structure.whole",
+          "right": 73,
+          "wrong": 33,
+          "missing": 0,
+          "unjudged": 49
+        },
+        {
+          "measure": "structure.one",
+          "right": 236,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 1098,
+          "wrong": 117,
+          "missing": 0,
+          "unjudged": 17
+        },
+        {
+          "measure": "member.kind",
+          "right": 1048,
+          "wrong": 50,
+          "missing": 0,
+          "unjudged": 134
+        },
+        {
+          "measure": "name.function",
+          "right": 531,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 90
+        },
+        {
+          "measure": "name.object",
+          "right": 21,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "name.import",
+          "right": 945,
+          "wrong": 0,
+          "missing": 2,
+          "unjudged": 5
+        },
+        {
+          "measure": "name.string",
+          "right": 359,
+          "wrong": 0,
+          "missing": 46,
+          "unjudged": 2
+        },
+        {
+          "measure": "name.parameter",
+          "right": 8,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 1218
+        },
+        {
+          "measure": "name.structure",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 112
+        }
+      ]
+    },
+    {
+      "label": "real.stripped",
+      "cases": 45,
+      "measures": [
+        {
+          "measure": "function.found",
+          "right": 531,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 90
+        },
+        {
+          "measure": "function.count",
+          "right": 526,
+          "wrong": 5,
+          "missing": 0,
+          "unjudged": 90
+        },
+        {
+          "measure": "parameter.kind",
+          "right": 1069,
+          "wrong": 18,
+          "missing": 4,
+          "unjudged": 151
+        },
+        {
+          "measure": "parameter.width",
+          "right": 1014,
+          "wrong": 72,
+          "missing": 0,
+          "unjudged": 155
+        },
+        {
+          "measure": "parameter.sign",
+          "right": 245,
+          "wrong": 69,
+          "missing": 0,
+          "unjudged": 58
+        },
+        {
+          "measure": "parameter.pointee",
+          "right": 667,
+          "wrong": 69,
+          "missing": 7,
+          "unjudged": 122
+        },
+        {
+          "measure": "result.void",
+          "right": 524,
+          "wrong": 7,
+          "missing": 0,
+          "unjudged": 90
+        },
+        {
+          "measure": "result.kind",
+          "right": 452,
+          "wrong": 2,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "result.width",
+          "right": 435,
+          "wrong": 19,
+          "missing": 0,
+          "unjudged": 1
+        },
+        {
+          "measure": "result.sign",
+          "right": 210,
+          "wrong": 111,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "result.pointee",
+          "right": 118,
+          "wrong": 4,
+          "missing": 5,
+          "unjudged": 4
+        },
+        {
+          "measure": "object.found",
+          "right": 21,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "object.extent",
+          "right": 20,
+          "wrong": 1,
+          "missing": 0,
+          "unjudged": 45
+        },
+        {
+          "measure": "object.element",
+          "right": 6,
+          "wrong": 7,
+          "missing": 0,
+          "unjudged": 53
+        },
+        {
+          "measure": "reference.object",
+          "right": 66,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "structure.found",
+          "right": 110,
+          "wrong": 0,
+          "missing": 5,
+          "unjudged": 40
+        },
+        {
+          "measure": "structure.whole",
+          "right": 73,
+          "wrong": 33,
+          "missing": 0,
+          "unjudged": 49
+        },
+        {
+          "measure": "structure.one",
+          "right": 236,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "member.place",
+          "right": 1098,
+          "wrong": 117,
+          "missing": 0,
+          "unjudged": 17
+        },
+        {
+          "measure": "member.kind",
+          "right": 1048,
+          "wrong": 50,
+          "missing": 0,
+          "unjudged": 134
+        },
+        {
+          "measure": "name.function",
+          "right": 45,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 576
+        },
+        {
+          "measure": "name.object",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 66
+        },
+        {
+          "measure": "name.import",
+          "right": 945,
+          "wrong": 0,
+          "missing": 2,
+          "unjudged": 5
+        },
+        {
+          "measure": "name.string",
+          "right": 359,
+          "wrong": 0,
+          "missing": 46,
+          "unjudged": 2
+        },
+        {
+          "measure": "name.parameter",
+          "right": 8,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 1218
+        },
+        {
+          "measure": "name.structure",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 112
+        }
+      ]
+    }
+  ],
   "per_function": {
     "rows": [
       {
         "label": "amd64_linux_musl-clang22_O2",
         "pass": {
-          "pass": 1240,
+          "pass": 1239,
           "judged": 1253
         },
         "structure": {
@@ -1052,52 +3422,52 @@
             "loop": 958
           },
           "recovered": {
-            "if": 5555,
-            "switch": 154,
-            "cast": 18080,
-            "token": 516363,
-            "goto": 410,
-            "loop": 1217
+            "if": 5360,
+            "switch": 188,
+            "cast": 16624,
+            "token": 494941,
+            "goto": 417,
+            "loop": 1218
           }
         },
         "similarity": {
-          "total": 466.07463102138706,
+          "total": 477.6589618659877,
           "count": 1261
         },
         "edits": {
-          "edits": 398743,
-          "tokens": 502330,
+          "edits": 379126,
+          "tokens": 482117,
           "measured": 1261,
           "absent": 0
         },
         "signature": {
           "measured": 1261,
-          "same_parameters": 1206,
-          "more_parameters": 53,
-          "fewer_parameters": 2,
+          "same_parameters": 1217,
+          "more_parameters": 43,
+          "fewer_parameters": 1,
           "same_return": 1237,
           "pointers": 725,
-          "pointers_kept": 696,
+          "pointers_kept": 697,
           "floats": 69,
-          "floats_kept": 58,
+          "floats_kept": 59,
           "narrow": 104,
           "narrow_kept": 31
         },
         "cost": {
-          "cpu_s": 41.04248300000002,
+          "cpu_s": 44.93595300000002,
           "samples": 224,
           "functions": 1262
         },
         "ged": {
           "scored": 1252,
           "measured": 1252,
-          "perfect": 365,
-          "distance": 40854.0
+          "perfect": 375,
+          "distance": 40238.0
         },
         "type_match": {
           "measured": 1188,
           "perfect": 161,
-          "share": 511.45040812730355,
+          "share": 516.6318655587608,
           "absent": 0,
           "unmeasured": 71
         }
@@ -1105,7 +3475,7 @@
       {
         "label": "amd64_linux_musl-gcc14_O1",
         "pass": {
-          "pass": 1543,
+          "pass": 1549,
           "judged": 1550
         },
         "structure": {
@@ -1119,52 +3489,52 @@
             "loop": 1122
           },
           "recovered": {
-            "if": 3336,
-            "switch": 112,
-            "cast": 6697,
-            "token": 256675,
-            "goto": 144,
+            "if": 3112,
+            "switch": 142,
+            "cast": 5996,
+            "token": 244754,
+            "goto": 129,
             "loop": 1237
           }
         },
         "similarity": {
-          "total": 855.6615285269706,
+          "total": 878.2299894287524,
           "count": 1562
         },
         "edits": {
-          "edits": 139845,
-          "tokens": 254893,
+          "edits": 130186,
+          "tokens": 244925,
           "measured": 1562,
           "absent": 0
         },
         "signature": {
           "measured": 1562,
-          "same_parameters": 1525,
-          "more_parameters": 32,
-          "fewer_parameters": 5,
+          "same_parameters": 1542,
+          "more_parameters": 19,
+          "fewer_parameters": 1,
           "same_return": 1531,
           "pointers": 926,
-          "pointers_kept": 900,
+          "pointers_kept": 901,
           "floats": 77,
           "floats_kept": 67,
           "narrow": 247,
           "narrow_kept": 171
         },
         "cost": {
-          "cpu_s": 26.397733999999996,
+          "cpu_s": 26.255902000000003,
           "samples": 224,
           "functions": 1564
         },
         "ged": {
           "scored": 1551,
           "measured": 1551,
-          "perfect": 826,
-          "distance": 15139.0
+          "perfect": 857,
+          "distance": 13961.0
         },
         "type_match": {
           "measured": 1537,
-          "perfect": 232,
-          "share": 695.3397294297575,
+          "perfect": 233,
+          "share": 704.0455555480839,
           "absent": 0,
           "unmeasured": 20
         }
@@ -1186,29 +3556,29 @@
             "loop": 971
           },
           "recovered": {
-            "if": 4162,
-            "switch": 97,
-            "cast": 7814,
-            "token": 295478,
-            "goto": 374,
-            "loop": 1462
+            "if": 3855,
+            "switch": 140,
+            "cast": 7212,
+            "token": 285884,
+            "goto": 368,
+            "loop": 1458
           }
         },
         "similarity": {
-          "total": 579.8019065836071,
+          "total": 594.2796984022449,
           "count": 1278
         },
         "edits": {
-          "edits": 190700,
-          "tokens": 289879,
+          "edits": 182464,
+          "tokens": 281359,
           "measured": 1278,
           "absent": 0
         },
         "signature": {
           "measured": 1278,
-          "same_parameters": 1247,
-          "more_parameters": 29,
-          "fewer_parameters": 2,
+          "same_parameters": 1258,
+          "more_parameters": 19,
+          "fewer_parameters": 1,
           "same_return": 1251,
           "pointers": 730,
           "pointers_kept": 708,
@@ -1218,20 +3588,20 @@
           "narrow_kept": 54
         },
         "cost": {
-          "cpu_s": 33.453615,
+          "cpu_s": 39.46957,
           "samples": 214,
           "functions": 1304
         },
         "ged": {
           "scored": 1269,
           "measured": 1269,
-          "perfect": 471,
-          "distance": 26941.0
+          "perfect": 489,
+          "distance": 25471.0
         },
         "type_match": {
           "measured": 1206,
           "perfect": 165,
-          "share": 536.8596642498394,
+          "share": 539.5052381204134,
           "absent": 0,
           "unmeasured": 70
         }
@@ -1239,7 +3609,7 @@
       {
         "label": "amd64_linux_musl-gcc14_O3",
         "pass": {
-          "pass": 1270,
+          "pass": 1271,
           "judged": 1272
         },
         "structure": {
@@ -1253,29 +3623,29 @@
             "loop": 959
           },
           "recovered": {
-            "if": 7770,
-            "switch": 143,
-            "cast": 14811,
-            "token": 507243,
-            "goto": 1206,
+            "if": 7323,
+            "switch": 212,
+            "cast": 13980,
+            "token": 494481,
+            "goto": 1230,
             "loop": 1221
           }
         },
         "similarity": {
-          "total": 479.9994902989422,
+          "total": 491.1473931490111,
           "count": 1253
         },
         "edits": {
-          "edits": 390174,
-          "tokens": 492155,
+          "edits": 378912,
+          "tokens": 480627,
           "measured": 1253,
           "absent": 0
         },
         "signature": {
           "measured": 1253,
-          "same_parameters": 1226,
-          "more_parameters": 25,
-          "fewer_parameters": 2,
+          "same_parameters": 1232,
+          "more_parameters": 20,
+          "fewer_parameters": 1,
           "same_return": 1228,
           "pointers": 722,
           "pointers_kept": 698,
@@ -1285,20 +3655,20 @@
           "narrow_kept": 39
         },
         "cost": {
-          "cpu_s": 47.93809199999998,
+          "cpu_s": 160.39073000000002,
           "samples": 224,
           "functions": 1289
         },
         "ged": {
           "scored": 1244,
           "measured": 1241,
-          "perfect": 379,
-          "distance": 52498.0
+          "perfect": 395,
+          "distance": 50633.0
         },
         "type_match": {
           "measured": 1176,
           "perfect": 164,
-          "share": 519.6640505345733,
+          "share": 521.4096244051472,
           "absent": 0,
           "unmeasured": 75
         }
@@ -1306,7 +3676,7 @@
       {
         "label": "arm64_linux_musl-gcc14_O2",
         "pass": {
-          "pass": 1279,
+          "pass": 1285,
           "judged": 1291
         },
         "structure": {
@@ -1320,28 +3690,28 @@
             "loop": 972
           },
           "recovered": {
-            "if": 4417,
-            "switch": 79,
-            "cast": 7400,
-            "token": 318478,
-            "goto": 398,
-            "loop": 1431
+            "if": 4057,
+            "switch": 136,
+            "cast": 6953,
+            "token": 309460,
+            "goto": 373,
+            "loop": 1426
           }
         },
         "similarity": {
-          "total": 556.7330173352636,
+          "total": 569.2047495923852,
           "count": 1278
         },
         "edits": {
-          "edits": 211961,
-          "tokens": 311645,
+          "edits": 203886,
+          "tokens": 303439,
           "measured": 1278,
           "absent": 0
         },
         "signature": {
           "measured": 1278,
-          "same_parameters": 1248,
-          "more_parameters": 29,
+          "same_parameters": 1263,
+          "more_parameters": 14,
           "fewer_parameters": 1,
           "same_return": 1253,
           "pointers": 730,
@@ -1352,20 +3722,20 @@
           "narrow_kept": 55
         },
         "cost": {
-          "cpu_s": 28.906409000000004,
+          "cpu_s": 29.945594999999983,
           "samples": 214,
           "functions": 1301
         },
         "ged": {
           "scored": 1269,
           "measured": 1269,
-          "perfect": 456,
-          "distance": 26095.0
+          "perfect": 466,
+          "distance": 25209.0
         },
         "type_match": {
           "measured": 1207,
           "perfect": 170,
-          "share": 532.5784805805677,
+          "share": 533.9534805805677,
           "absent": 0,
           "unmeasured": 69
         }
@@ -1374,9 +3744,9 @@
     "zoo": "d9b0ce218777",
     "engine": "37be4aaa52e8",
     "load": {
-      "most": 173.42,
-      "median": 173.42,
-      "samples": 1
+      "most": 91.64,
+      "median": 67.8,
+      "samples": 65
     }
   },
   "references": [
@@ -1729,23 +4099,28 @@
   "measured": [
     {
       "group": "decproof rows",
-      "build": "89f469ad",
-      "at": "2026-12-29T05:01:43Z"
+      "build": "5bc7d9a9",
+      "at": "2026-12-30T05:36:52Z"
     },
     {
       "group": "DecBench",
-      "build": "89f469ad",
-      "at": "2026-12-28T13:17:49Z"
+      "build": "5bc7d9a9",
+      "at": "2026-12-30T02:01:59Z"
     },
     {
       "group": "T1",
-      "build": "89f469ad",
-      "at": "2026-12-28T12:56:07Z"
+      "build": "5bc7d9a9",
+      "at": "2026-12-30T01:11:32Z"
     },
     {
       "group": "T3",
-      "build": "89f469ad",
-      "at": "2026-12-28T13:10:53Z"
+      "build": "5bc7d9a9",
+      "at": "2026-12-30T01:58:12Z"
+    },
+    {
+      "group": "robustness",
+      "build": "5bc7d9a9",
+      "at": "2026-12-30T04:54:25Z"
     },
     {
       "group": "fp-suite",
@@ -1757,31 +4132,31 @@
     {
       "name": "Kuna",
       "sha": "5e8f99d69ea1",
-      "checked_at": "2026-12-29T05:02:16Z"
+      "checked_at": "2026-12-30T05:46:17Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "FAILED",
-      "seconds": 1402,
+      "seconds": 3612,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 17
+          "seconds": 444
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 17
+          "seconds": 122
         },
         {
           "label": "crate tests",
-          "seconds": 10
+          "seconds": 4
         },
         {
           "label": "pass-code lint",
-          "seconds": 7
+          "seconds": 1
         },
         {
           "label": "no Python",
@@ -1789,29 +4164,29 @@
         },
         {
           "label": "real-program gate",
-          "seconds": 852
+          "seconds": 2744
         },
         {
           "label": "fp",
-          "seconds": 499
+          "seconds": 297
         }
       ],
       "outputs": {
         "samples": 359,
-        "cached": 359,
-        "ran": 0
+        "cached": 0,
+        "ran": 359
       }
     }
   ],
   "work": {
-    "open_issues": 49,
-    "open_prs": 3,
-    "branches": 5,
-    "issues_opened_7d": 11,
-    "issues_closed_7d": 22,
-    "prs_merged_7d": 72,
+    "open_issues": 46,
+    "open_prs": 1,
+    "branches": 3,
+    "issues_opened_7d": 12,
+    "issues_closed_7d": 23,
+    "prs_merged_7d": 69,
     "prs_approved": 0,
-    "prs_in_review": 3,
+    "prs_in_review": 1,
     "prs_needs_fix": 0
   }
 }
