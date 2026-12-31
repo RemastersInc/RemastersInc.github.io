@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T06:24:06Z",
-  "build": "5bc7d9a9",
-  "committed_at": "2026-12-30T00:40:13Z",
+  "generated_at": "2026-12-31T06:00:29Z",
+  "build": "138fce06",
+  "committed_at": "2026-12-30T21:35:40Z",
   "round_trip": {
     "units": 657,
     "pass": 657,
@@ -679,54 +679,54 @@
         "count": 6
       }
     ],
-    "edits": 54098,
+    "edits": 50200,
     "exact": 15,
-    "mean_similarity": 0.606031029185868,
-    "median_similarity": 0.6263,
+    "mean_similarity": 0.6145701996927803,
+    "median_similarity": 0.6364,
     "histogram": [
-      3,
-      13,
-      36,
-      76,
-      84,
-      80,
-      116,
-      114,
-      88,
+      2,
+      8,
+      37,
+      72,
+      83,
+      86,
+      104,
+      124,
+      94,
       41
     ],
     "targets": [
       {
         "label": "amd64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 15152,
-        "mean_similarity": 0.6633557603686632
+        "edits": 13464,
+        "mean_similarity": 0.674164976958525
       },
       {
         "label": "amd64_linux_musl-gcc14_O2",
         "measured": 217,
-        "edits": 26333,
-        "mean_similarity": 0.468878801843318
+        "edits": 24519,
+        "mean_similarity": 0.4762193548387096
       },
       {
         "label": "arm64_linux_musl-gcc14_O0",
         "measured": 217,
-        "edits": 12613,
-        "mean_similarity": 0.6858585253456219
+        "edits": 12217,
+        "mean_similarity": 0.6933262672811057
       }
     ]
   },
   "structure": {
     "exports": 657,
     "ged_measured": 651,
-    "ged_exact": 435,
-    "ged_mean": 7.772657450076805,
+    "ged_exact": 430,
+    "ged_mean": 7.866359447004608,
     "ged_median": 0.0,
-    "ged_p90": 23.0,
+    "ged_p90": 24.0,
     "ged_buckets": [
       {
         "label": "0",
-        "count": 435
+        "count": 430
       },
       {
         "label": "1-2",
@@ -738,15 +738,15 @@
       },
       {
         "label": "6-10",
-        "count": 50
+        "count": 51
       },
       {
         "label": "11-20",
-        "count": 64
+        "count": 65
       },
       {
         "label": "21+",
-        "count": 72
+        "count": 75
       }
     ],
     "ged_unmeasured": [
@@ -756,7 +756,7 @@
       }
     ],
     "type_measured": 651,
-    "type_mean": 0.5644149672811063,
+    "type_mean": 0.5649359388632875,
     "type_unmeasured": [
       {
         "label": "noGT",
@@ -769,241 +769,236 @@
   "fp_suite": {
     "artefacts": 169,
     "functions": 53618,
-    "pass": 49112,
-    "wrong_value": 552,
-    "signature_values_ok": 2777,
-    "signature_values_wrong": 977,
+    "pass": 50558,
+    "wrong_value": 102,
+    "signature_values_ok": 2557,
+    "signature_values_wrong": 354,
     "compile_fail": 0,
-    "refused": 200,
+    "refused": 47,
     "unsupported": 0,
-    "prototypes_exact": 27319,
-    "lines_recovered": 243804,
+    "prototypes_exact": 28260,
+    "lines_recovered": 217978,
     "lines_source": 101462,
-    "helpers": 15144,
-    "casts": 80278,
-    "gotos": 317,
+    "helpers": 13569,
+    "casts": 65943,
+    "gotos": 319,
     "targets": [
       {
         "label": "a64-elf",
         "functions": 4438,
-        "pass": 4227,
-        "wrong_value": 19
+        "pass": 4254,
+        "wrong_value": 5
       },
       {
         "label": "a64-macho",
         "functions": 3470,
-        "pass": 3325,
-        "wrong_value": 5
+        "pass": 3335,
+        "wrong_value": 0
       },
       {
         "label": "arm-soft",
         "functions": 1706,
-        "pass": 1488,
-        "wrong_value": 4
+        "pass": 1538,
+        "wrong_value": 0
       },
       {
         "label": "arm-softfp",
         "functions": 1706,
-        "pass": 1506,
-        "wrong_value": 5
+        "pass": 1556,
+        "wrong_value": 0
       },
       {
         "label": "armhf-vfp",
         "functions": 2027,
-        "pass": 1839,
-        "wrong_value": 20
+        "pass": 1917,
+        "wrong_value": 7
       },
       {
         "label": "i386-sse2-elf",
         "functions": 1160,
-        "pass": 1022,
-        "wrong_value": 4
+        "pass": 1060,
+        "wrong_value": 0
       },
       {
         "label": "i386-sse2-pe",
         "functions": 1192,
-        "pass": 1031,
-        "wrong_value": 29
+        "pass": 1068,
+        "wrong_value": 11
       },
       {
         "label": "i386-x87-elf",
         "functions": 1124,
-        "pass": 1040,
-        "wrong_value": 8
+        "pass": 1048,
+        "wrong_value": 2
       },
       {
         "label": "i386-x87-pe",
         "functions": 1991,
-        "pass": 1804,
-        "wrong_value": 60
+        "pass": 1851,
+        "wrong_value": 16
       },
       {
         "label": "loongarch64",
         "functions": 1354,
-        "pass": 1240,
-        "wrong_value": 18
+        "pass": 1304,
+        "wrong_value": 0
       },
       {
         "label": "mips32-hard",
         "functions": 1124,
-        "pass": 1019,
-        "wrong_value": 36
+        "pass": 1073,
+        "wrong_value": 0
       },
       {
         "label": "mips32-soft",
         "functions": 1124,
-        "pass": 927,
-        "wrong_value": 74
+        "pass": 998,
+        "wrong_value": 3
       },
       {
         "label": "mips64-n64",
         "functions": 1318,
-        "pass": 1272,
-        "wrong_value": 8
+        "pass": 1293,
+        "wrong_value": 0
       },
       {
         "label": "mipsel-hard",
         "functions": 1124,
-        "pass": 1044,
-        "wrong_value": 9
+        "pass": 1073,
+        "wrong_value": 0
       },
       {
         "label": "ppc32-hard",
         "functions": 1124,
-        "pass": 919,
-        "wrong_value": 71
+        "pass": 1006,
+        "wrong_value": 6
       },
       {
         "label": "ppc64le",
         "functions": 1318,
-        "pass": 1167,
-        "wrong_value": 10
+        "pass": 1184,
+        "wrong_value": 4
       },
       {
         "label": "rv32gc",
         "functions": 1160,
-        "pass": 994,
-        "wrong_value": 6
+        "pass": 1096,
+        "wrong_value": 4
       },
       {
         "label": "rv64gc",
         "functions": 1354,
-        "pass": 1275,
-        "wrong_value": 2
+        "pass": 1314,
+        "wrong_value": 0
       },
       {
         "label": "rv64imac-soft",
         "functions": 1354,
-        "pass": 1185,
-        "wrong_value": 2
+        "pass": 1225,
+        "wrong_value": 0
       },
       {
         "label": "s390x",
         "functions": 1354,
-        "pass": 1118,
-        "wrong_value": 16
+        "pass": 1232,
+        "wrong_value": 3
       },
       {
         "label": "sparc64",
         "functions": 1318,
-        "pass": 1166,
-        "wrong_value": 55
+        "pass": 1286,
+        "wrong_value": 10
       },
       {
         "label": "thumb-m4f",
         "functions": 1674,
-        "pass": 1516,
-        "wrong_value": 18
+        "pass": 1552,
+        "wrong_value": 9
       },
       {
         "label": "thumb-m7",
         "functions": 1674,
-        "pass": 1519,
-        "wrong_value": 13
+        "pass": 1552,
+        "wrong_value": 6
       },
       {
         "label": "x64-avx2-elf",
         "functions": 3072,
-        "pass": 2934,
-        "wrong_value": 5
+        "pass": 2950,
+        "wrong_value": 0
       },
       {
         "label": "x64-avx512-elf",
         "functions": 3072,
-        "pass": 2920,
-        "wrong_value": 5
+        "pass": 2937,
+        "wrong_value": 0
       },
       {
         "label": "x64-macho",
         "functions": 2429,
-        "pass": 2304,
-        "wrong_value": 9
+        "pass": 2326,
+        "wrong_value": 0
       },
       {
         "label": "x64-pe",
         "functions": 3419,
-        "pass": 3106,
-        "wrong_value": 22
+        "pass": 3289,
+        "wrong_value": 9
       },
       {
         "label": "x64-sse2-elf",
         "functions": 4438,
-        "pass": 4205,
-        "wrong_value": 19
+        "pass": 4241,
+        "wrong_value": 7
       }
     ],
     "compilers": [
       {
         "label": "appleclang",
         "functions": 2776,
-        "pass": 2645,
-        "wrong_value": 6
+        "pass": 2661,
+        "wrong_value": 0
       },
       {
         "label": "clang",
         "functions": 17398,
-        "pass": 15847,
-        "wrong_value": 167
+        "pass": 16393,
+        "wrong_value": 9
       },
       {
         "label": "gcc",
         "functions": 12491,
-        "pass": 11624,
-        "wrong_value": 108
+        "pass": 11872,
+        "wrong_value": 25
       },
       {
         "label": "zig",
         "functions": 20953,
-        "pass": 18996,
-        "wrong_value": 271
+        "pass": 19632,
+        "wrong_value": 68
       }
     ],
-    "source": "upkeep",
-    "older_tree": "5fa8abe9"
+    "source": "upkeep"
   },
   "round_trip_t3": {
     "units": 5136,
-    "pass": 5133,
+    "pass": 5136,
     "verdicts": [
       {
         "label": "pass",
-        "count": 5133
-      },
-      {
-        "label": "fail-crash-dec",
-        "count": 3
+        "count": 5136
       }
     ],
     "targets": [
       {
         "label": "amd64_linux_musl-gcc14_O0",
         "units": 998,
-        "pass": 997
+        "pass": 998
       },
       {
         "label": "amd64_linux_musl-gcc14_O0_ssp",
         "units": 998,
-        "pass": 997
+        "pass": 998
       },
       {
         "label": "amd64_linux_musl-gcc14_O2",
@@ -1018,7 +1013,7 @@
       {
         "label": "arm64_linux_musl-gcc14_O0",
         "units": 998,
-        "pass": 997
+        "pass": 998
       },
       {
         "label": "arm64_linux_musl-gcc14_O2",
@@ -1026,124 +1021,8 @@
         "pass": 998
       }
     ],
-    "similarity": 0.4569,
+    "similarity": 0.46,
     "unbuilt_programs": 15
-  },
-  "robustness": {
-    "inputs": 406,
-    "finished": 404,
-    "stopped": 2,
-    "killed": 0,
-    "timed_out": 0,
-    "failed": 0,
-    "seconds": 2533,
-    "limit_mib": 2048,
-    "watch_mb": 5120,
-    "timeout_seconds": 300,
-    "wall_limit_seconds": 1200,
-    "image_limit_mib": 4096,
-    "image_watch_mb": 13824,
-    "image_timeout_seconds": 1200,
-    "image_wall_limit_seconds": 4800,
-    "collections": [
-      {
-        "label": "decbench",
-        "inputs": 221,
-        "finished": 221,
-        "stopped": 0,
-        "killed": 0,
-        "timed_out": 0,
-        "failed": 0,
-        "seconds": 1546
-      },
-      {
-        "label": "fp",
-        "inputs": 169,
-        "finished": 169,
-        "stopped": 0,
-        "killed": 0,
-        "timed_out": 0,
-        "failed": 0,
-        "seconds": 402
-      },
-      {
-        "label": "real",
-        "inputs": 16,
-        "finished": 14,
-        "stopped": 2,
-        "killed": 0,
-        "timed_out": 0,
-        "failed": 0,
-        "seconds": 585
-      }
-    ],
-    "references": [
-      {
-        "label": "program A, -O0",
-        "outcome": "finished",
-        "heap_mib": 121,
-        "rss_mb": 299,
-        "seconds": 10.24
-      },
-      {
-        "label": "program B, -O0",
-        "outcome": "finished",
-        "heap_mib": 670,
-        "rss_mb": 1125,
-        "seconds": 55.36
-      },
-      {
-        "label": "largest image",
-        "outcome": "finished",
-        "heap_mib": 1114,
-        "rss_mb": 1916,
-        "seconds": 202.16
-      }
-    ],
-    "borderline": [],
-    "stops": {
-      "band_percent": 5,
-      "cpu_seconds": 315.0,
-      "wall_seconds": 1260,
-      "heap_mib": 2151,
-      "rss_mb": 5376
-    },
-    "changes": {
-      "inputs": [
-        {
-          "collection": "real",
-          "label": "real program 1acc9a",
-          "before": "timed-out",
-          "after": "stopped",
-          "figures": [
-            {
-              "limit": "cpu",
-              "before": 315.02,
-              "after": 146.25,
-              "cap": 300,
-              "stop": 315.0
-            },
-            {
-              "limit": "heap",
-              "after": 2162.0,
-              "cap": 2048,
-              "stop": 2151.0
-            }
-          ]
-        }
-      ]
-    },
-    "count": {
-      "instructions": 30007812143242,
-      "programs": 406,
-      "cpu_seconds": 2221.14,
-      "over": "c07d7c09c3ca"
-    },
-    "load": {
-      "most": 163.74,
-      "median": 8.83,
-      "samples": 301
-    }
   },
   "facts": [
     {
@@ -1187,8 +1066,8 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 971,
-          "wrong": 53,
+          "right": 969,
+          "wrong": 55,
           "missing": 10,
           "unjudged": 32
         },
@@ -1201,15 +1080,15 @@
         },
         {
           "measure": "result.kind",
-          "right": 1716,
-          "wrong": 15,
+          "right": 1719,
+          "wrong": 12,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "result.width",
-          "right": 1651,
-          "wrong": 61,
+          "right": 1655,
+          "wrong": 57,
           "missing": 0,
           "unjudged": 0
         },
@@ -1243,8 +1122,8 @@
         },
         {
           "measure": "object.element",
-          "right": 143,
-          "wrong": 36,
+          "right": 144,
+          "wrong": 35,
           "missing": 0,
           "unjudged": 8
         },
@@ -1264,31 +1143,31 @@
         },
         {
           "measure": "structure.whole",
-          "right": 49,
-          "wrong": 19,
+          "right": 52,
+          "wrong": 15,
           "missing": 0,
-          "unjudged": 20
+          "unjudged": 21
         },
         {
           "measure": "structure.one",
-          "right": 146,
+          "right": 126,
           "wrong": 0,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 407,
+          "right": 360,
           "wrong": 8,
           "missing": 0,
-          "unjudged": 45
+          "unjudged": 41
         },
         {
           "measure": "member.kind",
-          "right": 376,
-          "wrong": 31,
+          "right": 344,
+          "wrong": 16,
           "missing": 0,
-          "unjudged": 53
+          "unjudged": 49
         },
         {
           "measure": "name.function",
@@ -1306,9 +1185,9 @@
         },
         {
           "measure": "name.import",
-          "right": 463,
+          "right": 452,
           "wrong": 0,
-          "missing": 1,
+          "missing": 12,
           "unjudged": 0
         },
         {
@@ -1330,7 +1209,28 @@
           "right": 1,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 112
+          "unjudged": 92
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 44,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 70,
+          "wrong": 6,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "address.named",
+          "right": 962,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 247
         }
       ]
     },
@@ -1375,8 +1275,8 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 971,
-          "wrong": 53,
+          "right": 969,
+          "wrong": 55,
           "missing": 10,
           "unjudged": 32
         },
@@ -1389,15 +1289,15 @@
         },
         {
           "measure": "result.kind",
-          "right": 1716,
-          "wrong": 15,
+          "right": 1719,
+          "wrong": 12,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "result.width",
-          "right": 1651,
-          "wrong": 61,
+          "right": 1655,
+          "wrong": 57,
           "missing": 0,
           "unjudged": 0
         },
@@ -1431,8 +1331,8 @@
         },
         {
           "measure": "object.element",
-          "right": 140,
-          "wrong": 36,
+          "right": 141,
+          "wrong": 35,
           "missing": 0,
           "unjudged": 11
         },
@@ -1452,31 +1352,31 @@
         },
         {
           "measure": "structure.whole",
-          "right": 49,
-          "wrong": 19,
+          "right": 52,
+          "wrong": 15,
           "missing": 0,
-          "unjudged": 20
+          "unjudged": 21
         },
         {
           "measure": "structure.one",
-          "right": 146,
+          "right": 126,
           "wrong": 0,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 407,
+          "right": 360,
           "wrong": 8,
           "missing": 0,
-          "unjudged": 45
+          "unjudged": 41
         },
         {
           "measure": "member.kind",
-          "right": 376,
-          "wrong": 31,
+          "right": 344,
+          "wrong": 16,
           "missing": 0,
-          "unjudged": 53
+          "unjudged": 49
         },
         {
           "measure": "name.function",
@@ -1494,9 +1394,9 @@
         },
         {
           "measure": "name.import",
-          "right": 463,
+          "right": 452,
           "wrong": 0,
-          "missing": 1,
+          "missing": 12,
           "unjudged": 0
         },
         {
@@ -1518,7 +1418,28 @@
           "right": 1,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 112
+          "unjudged": 92
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 44,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 70,
+          "wrong": 6,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "address.named",
+          "right": 956,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 253
         }
       ]
     },
@@ -1549,8 +1470,8 @@
         },
         {
           "measure": "parameter.width",
-          "right": 2364,
-          "wrong": 87,
+          "right": 2409,
+          "wrong": 42,
           "missing": 0,
           "unjudged": 18
         },
@@ -1563,8 +1484,8 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 665,
-          "wrong": 57,
+          "right": 671,
+          "wrong": 51,
           "missing": 1,
           "unjudged": 31
         },
@@ -1619,8 +1540,8 @@
         },
         {
           "measure": "object.element",
-          "right": 140,
-          "wrong": 36,
+          "right": 141,
+          "wrong": 35,
           "missing": 0,
           "unjudged": 5
         },
@@ -1640,31 +1561,31 @@
         },
         {
           "measure": "structure.whole",
-          "right": 38,
-          "wrong": 16,
+          "right": 42,
+          "wrong": 12,
           "missing": 0,
           "unjudged": 35
         },
         {
           "measure": "structure.one",
-          "right": 121,
+          "right": 100,
           "wrong": 0,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 341,
+          "right": 301,
           "wrong": 5,
           "missing": 0,
-          "unjudged": 42
+          "unjudged": 44
         },
         {
           "measure": "member.kind",
-          "right": 326,
-          "wrong": 15,
+          "right": 292,
+          "wrong": 9,
           "missing": 0,
-          "unjudged": 47
+          "unjudged": 49
         },
         {
           "measure": "name.function",
@@ -1682,9 +1603,9 @@
         },
         {
           "measure": "name.import",
-          "right": 453,
+          "right": 442,
           "wrong": 0,
-          "missing": 1,
+          "missing": 12,
           "unjudged": 0
         },
         {
@@ -1706,7 +1627,28 @@
           "right": 0,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 99
+          "unjudged": 78
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 123,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 5
+        },
+        {
+          "measure": "address.named",
+          "right": 1038,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 407
         }
       ]
     },
@@ -1737,8 +1679,8 @@
         },
         {
           "measure": "parameter.width",
-          "right": 2364,
-          "wrong": 87,
+          "right": 2409,
+          "wrong": 42,
           "missing": 0,
           "unjudged": 18
         },
@@ -1751,8 +1693,8 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 665,
-          "wrong": 57,
+          "right": 671,
+          "wrong": 51,
           "missing": 1,
           "unjudged": 31
         },
@@ -1828,31 +1770,31 @@
         },
         {
           "measure": "structure.whole",
-          "right": 39,
-          "wrong": 16,
+          "right": 43,
+          "wrong": 12,
           "missing": 0,
           "unjudged": 34
         },
         {
           "measure": "structure.one",
-          "right": 122,
+          "right": 101,
           "wrong": 0,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 345,
+          "right": 305,
           "wrong": 5,
           "missing": 0,
-          "unjudged": 42
+          "unjudged": 44
         },
         {
           "measure": "member.kind",
-          "right": 330,
-          "wrong": 15,
+          "right": 296,
+          "wrong": 9,
           "missing": 0,
-          "unjudged": 47
+          "unjudged": 49
         },
         {
           "measure": "name.function",
@@ -1870,9 +1812,9 @@
         },
         {
           "measure": "name.import",
-          "right": 453,
+          "right": 442,
           "wrong": 0,
-          "missing": 1,
+          "missing": 12,
           "unjudged": 0
         },
         {
@@ -1894,7 +1836,28 @@
           "right": 0,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 99
+          "unjudged": 78
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 123,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 5
+        },
+        {
+          "measure": "address.named",
+          "right": 1036,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 409
         }
       ]
     },
@@ -1939,8 +1902,8 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 961,
-          "wrong": 46,
+          "right": 965,
+          "wrong": 42,
           "missing": 10,
           "unjudged": 44
         },
@@ -1960,8 +1923,8 @@
         },
         {
           "measure": "result.width",
-          "right": 1652,
-          "wrong": 59,
+          "right": 1654,
+          "wrong": 57,
           "missing": 0,
           "unjudged": 0
         },
@@ -1995,8 +1958,8 @@
         },
         {
           "measure": "object.element",
-          "right": 142,
-          "wrong": 37,
+          "right": 143,
+          "wrong": 36,
           "missing": 0,
           "unjudged": 8
         },
@@ -2016,29 +1979,29 @@
         },
         {
           "measure": "structure.whole",
-          "right": 51,
-          "wrong": 18,
+          "right": 54,
+          "wrong": 15,
           "missing": 0,
           "unjudged": 18
         },
         {
           "measure": "structure.one",
-          "right": 146,
+          "right": 129,
           "wrong": 0,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 409,
+          "right": 369,
           "wrong": 1,
           "missing": 0,
           "unjudged": 45
         },
         {
           "measure": "member.kind",
-          "right": 379,
-          "wrong": 30,
+          "right": 352,
+          "wrong": 17,
           "missing": 0,
           "unjudged": 46
         },
@@ -2058,9 +2021,9 @@
         },
         {
           "measure": "name.import",
-          "right": 463,
+          "right": 452,
           "wrong": 0,
-          "missing": 0,
+          "missing": 11,
           "unjudged": 0
         },
         {
@@ -2082,7 +2045,28 @@
           "right": 1,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 113
+          "unjudged": 96
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 44,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 70,
+          "wrong": 6,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "address.named",
+          "right": 911,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 51
         }
       ]
     },
@@ -2127,8 +2111,8 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 961,
-          "wrong": 46,
+          "right": 965,
+          "wrong": 42,
           "missing": 10,
           "unjudged": 44
         },
@@ -2148,8 +2132,8 @@
         },
         {
           "measure": "result.width",
-          "right": 1652,
-          "wrong": 59,
+          "right": 1654,
+          "wrong": 57,
           "missing": 0,
           "unjudged": 0
         },
@@ -2183,8 +2167,8 @@
         },
         {
           "measure": "object.element",
-          "right": 140,
-          "wrong": 36,
+          "right": 141,
+          "wrong": 35,
           "missing": 0,
           "unjudged": 11
         },
@@ -2204,29 +2188,29 @@
         },
         {
           "measure": "structure.whole",
-          "right": 51,
-          "wrong": 18,
+          "right": 54,
+          "wrong": 15,
           "missing": 0,
           "unjudged": 18
         },
         {
           "measure": "structure.one",
-          "right": 146,
+          "right": 129,
           "wrong": 0,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 409,
+          "right": 369,
           "wrong": 1,
           "missing": 0,
           "unjudged": 45
         },
         {
           "measure": "member.kind",
-          "right": 379,
-          "wrong": 30,
+          "right": 352,
+          "wrong": 17,
           "missing": 0,
           "unjudged": 46
         },
@@ -2246,9 +2230,9 @@
         },
         {
           "measure": "name.import",
-          "right": 463,
+          "right": 452,
           "wrong": 0,
-          "missing": 0,
+          "missing": 11,
           "unjudged": 0
         },
         {
@@ -2270,7 +2254,28 @@
           "right": 1,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 113
+          "unjudged": 96
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 44,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 70,
+          "wrong": 6,
+          "missing": 0,
+          "unjudged": 3
+        },
+        {
+          "measure": "address.named",
+          "right": 904,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 58
         }
       ]
     },
@@ -2301,8 +2306,8 @@
         },
         {
           "measure": "parameter.width",
-          "right": 2366,
-          "wrong": 84,
+          "right": 2407,
+          "wrong": 43,
           "missing": 0,
           "unjudged": 17
         },
@@ -2315,8 +2320,8 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 672,
-          "wrong": 49,
+          "right": 678,
+          "wrong": 43,
           "missing": 1,
           "unjudged": 30
         },
@@ -2371,8 +2376,8 @@
         },
         {
           "measure": "object.element",
-          "right": 137,
-          "wrong": 36,
+          "right": 138,
+          "wrong": 35,
           "missing": 0,
           "unjudged": 5
         },
@@ -2392,31 +2397,31 @@
         },
         {
           "measure": "structure.whole",
-          "right": 38,
-          "wrong": 16,
+          "right": 42,
+          "wrong": 12,
           "missing": 0,
           "unjudged": 34
         },
         {
           "measure": "structure.one",
-          "right": 124,
+          "right": 103,
           "wrong": 0,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 346,
+          "right": 305,
           "wrong": 3,
           "missing": 0,
-          "unjudged": 44
+          "unjudged": 46
         },
         {
           "measure": "member.kind",
-          "right": 330,
-          "wrong": 16,
+          "right": 298,
+          "wrong": 7,
           "missing": 0,
-          "unjudged": 47
+          "unjudged": 49
         },
         {
           "measure": "name.function",
@@ -2434,9 +2439,9 @@
         },
         {
           "measure": "name.import",
-          "right": 468,
+          "right": 457,
           "wrong": 0,
-          "missing": 0,
+          "missing": 11,
           "unjudged": 0
         },
         {
@@ -2458,7 +2463,28 @@
           "right": 0,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 102
+          "unjudged": 81
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 124,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 5
+        },
+        {
+          "measure": "address.named",
+          "right": 897,
+          "wrong": 29,
+          "missing": 0,
+          "unjudged": 198
         }
       ]
     },
@@ -2489,8 +2515,8 @@
         },
         {
           "measure": "parameter.width",
-          "right": 2366,
-          "wrong": 84,
+          "right": 2407,
+          "wrong": 43,
           "missing": 0,
           "unjudged": 17
         },
@@ -2503,8 +2529,8 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 672,
-          "wrong": 49,
+          "right": 678,
+          "wrong": 43,
           "missing": 1,
           "unjudged": 30
         },
@@ -2580,31 +2606,31 @@
         },
         {
           "measure": "structure.whole",
-          "right": 39,
-          "wrong": 16,
+          "right": 43,
+          "wrong": 12,
           "missing": 0,
           "unjudged": 33
         },
         {
           "measure": "structure.one",
-          "right": 125,
+          "right": 104,
           "wrong": 0,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 350,
+          "right": 309,
           "wrong": 3,
           "missing": 0,
-          "unjudged": 44
+          "unjudged": 46
         },
         {
           "measure": "member.kind",
-          "right": 334,
-          "wrong": 16,
+          "right": 302,
+          "wrong": 7,
           "missing": 0,
-          "unjudged": 47
+          "unjudged": 49
         },
         {
           "measure": "name.function",
@@ -2622,9 +2648,9 @@
         },
         {
           "measure": "name.import",
-          "right": 468,
+          "right": 457,
           "wrong": 0,
-          "missing": 0,
+          "missing": 11,
           "unjudged": 0
         },
         {
@@ -2646,7 +2672,28 @@
           "right": 0,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 102
+          "unjudged": 81
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 124,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 5
+        },
+        {
+          "measure": "address.named",
+          "right": 896,
+          "wrong": 29,
+          "missing": 0,
+          "unjudged": 199
         }
       ]
     },
@@ -2663,22 +2710,22 @@
         },
         {
           "measure": "function.count",
-          "right": 3422,
-          "wrong": 506,
+          "right": 3612,
+          "wrong": 316,
           "missing": 0,
           "unjudged": 15
         },
         {
           "measure": "parameter.kind",
-          "right": 6421,
-          "wrong": 475,
+          "right": 6450,
+          "wrong": 446,
           "missing": 133,
           "unjudged": 112
         },
         {
           "measure": "parameter.width",
-          "right": 5273,
-          "wrong": 1606,
+          "right": 5994,
+          "wrong": 885,
           "missing": 0,
           "unjudged": 237
         },
@@ -2691,10 +2738,10 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 3609,
+          "right": 3633,
           "wrong": 228,
-          "missing": 61,
-          "unjudged": 608
+          "missing": 62,
+          "unjudged": 583
         },
         {
           "measure": "result.void",
@@ -2705,31 +2752,31 @@
         },
         {
           "measure": "result.kind",
-          "right": 2244,
-          "wrong": 374,
+          "right": 2352,
+          "wrong": 266,
           "missing": 0,
           "unjudged": 29
         },
         {
           "measure": "result.width",
-          "right": 2053,
-          "wrong": 562,
+          "right": 2182,
+          "wrong": 433,
           "missing": 0,
           "unjudged": 29
         },
         {
           "measure": "result.sign",
-          "right": 414,
-          "wrong": 1027,
+          "right": 418,
+          "wrong": 1023,
           "missing": 0,
           "unjudged": 15
         },
         {
           "measure": "result.pointee",
-          "right": 621,
+          "right": 622,
           "wrong": 60,
-          "missing": 72,
-          "unjudged": 152
+          "missing": 74,
+          "unjudged": 149
         },
         {
           "measure": "object.found",
@@ -2740,17 +2787,17 @@
         },
         {
           "measure": "object.extent",
-          "right": 1738,
-          "wrong": 0,
+          "right": 1572,
+          "wrong": 6,
           "missing": 0,
-          "unjudged": 168
+          "unjudged": 328
         },
         {
           "measure": "object.element",
-          "right": 1124,
-          "wrong": 663,
+          "right": 1232,
+          "wrong": 400,
           "missing": 0,
-          "unjudged": 119
+          "unjudged": 274
         },
         {
           "measure": "reference.object",
@@ -2768,29 +2815,29 @@
         },
         {
           "measure": "structure.whole",
-          "right": 89,
-          "wrong": 85,
+          "right": 90,
+          "wrong": 84,
           "missing": 0,
           "unjudged": 129
         },
         {
           "measure": "structure.one",
-          "right": 646,
-          "wrong": 35,
+          "right": 637,
+          "wrong": 33,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 2204,
+          "right": 2179,
           "wrong": 102,
           "missing": 0,
           "unjudged": 24
         },
         {
           "measure": "member.kind",
-          "right": 1888,
-          "wrong": 316,
+          "right": 1900,
+          "wrong": 279,
           "missing": 0,
           "unjudged": 126
         },
@@ -2810,9 +2857,9 @@
         },
         {
           "measure": "name.import",
-          "right": 5565,
+          "right": 5185,
           "wrong": 0,
-          "missing": 12,
+          "missing": 392,
           "unjudged": 1
         },
         {
@@ -2834,7 +2881,28 @@
           "right": 8,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 612
+          "unjudged": 603
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 525,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "address.named",
+          "right": 18722,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 832
         }
       ]
     },
@@ -2851,22 +2919,22 @@
         },
         {
           "measure": "function.count",
-          "right": 3411,
-          "wrong": 517,
+          "right": 3601,
+          "wrong": 327,
           "missing": 0,
           "unjudged": 15
         },
         {
           "measure": "parameter.kind",
-          "right": 6421,
-          "wrong": 472,
+          "right": 6449,
+          "wrong": 444,
           "missing": 136,
           "unjudged": 112
         },
         {
           "measure": "parameter.width",
-          "right": 5270,
-          "wrong": 1606,
+          "right": 5991,
+          "wrong": 885,
           "missing": 0,
           "unjudged": 240
         },
@@ -2879,10 +2947,10 @@
         },
         {
           "measure": "parameter.pointee",
-          "right": 3609,
+          "right": 3632,
           "wrong": 228,
-          "missing": 61,
-          "unjudged": 608
+          "missing": 62,
+          "unjudged": 584
         },
         {
           "measure": "result.void",
@@ -2893,31 +2961,31 @@
         },
         {
           "measure": "result.kind",
-          "right": 2244,
-          "wrong": 374,
+          "right": 2352,
+          "wrong": 266,
           "missing": 0,
           "unjudged": 29
         },
         {
           "measure": "result.width",
-          "right": 2053,
-          "wrong": 562,
+          "right": 2182,
+          "wrong": 433,
           "missing": 0,
           "unjudged": 29
         },
         {
           "measure": "result.sign",
-          "right": 414,
-          "wrong": 1027,
+          "right": 418,
+          "wrong": 1023,
           "missing": 0,
           "unjudged": 15
         },
         {
           "measure": "result.pointee",
-          "right": 621,
+          "right": 622,
           "wrong": 60,
-          "missing": 72,
-          "unjudged": 152
+          "missing": 74,
+          "unjudged": 149
         },
         {
           "measure": "object.found",
@@ -2928,17 +2996,17 @@
         },
         {
           "measure": "object.extent",
-          "right": 1536,
-          "wrong": 162,
+          "right": 1378,
+          "wrong": 158,
           "missing": 0,
-          "unjudged": 208
+          "unjudged": 370
         },
         {
           "measure": "object.element",
-          "right": 1095,
-          "wrong": 649,
+          "right": 1191,
+          "wrong": 396,
           "missing": 0,
-          "unjudged": 162
+          "unjudged": 319
         },
         {
           "measure": "reference.object",
@@ -2956,29 +3024,29 @@
         },
         {
           "measure": "structure.whole",
-          "right": 92,
-          "wrong": 86,
+          "right": 93,
+          "wrong": 85,
           "missing": 0,
           "unjudged": 129
         },
         {
           "measure": "structure.one",
-          "right": 652,
-          "wrong": 38,
+          "right": 643,
+          "wrong": 36,
           "missing": 0,
           "unjudged": 0
         },
         {
           "measure": "member.place",
-          "right": 2193,
+          "right": 2168,
           "wrong": 99,
           "missing": 0,
           "unjudged": 24
         },
         {
           "measure": "member.kind",
-          "right": 1873,
-          "wrong": 320,
+          "right": 1884,
+          "wrong": 284,
           "missing": 0,
           "unjudged": 123
         },
@@ -2998,9 +3066,9 @@
         },
         {
           "measure": "name.import",
-          "right": 5565,
+          "right": 5187,
           "wrong": 0,
-          "missing": 12,
+          "missing": 390,
           "unjudged": 1
         },
         {
@@ -3022,7 +3090,28 @@
           "right": 8,
           "wrong": 0,
           "missing": 0,
-          "unjudged": 618
+          "unjudged": 609
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 530,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "address.named",
+          "right": 18696,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 868
         }
       ]
     },
@@ -3046,15 +3135,15 @@
         },
         {
           "measure": "parameter.kind",
-          "right": 1069,
-          "wrong": 18,
+          "right": 1070,
+          "wrong": 17,
           "missing": 4,
           "unjudged": 151
         },
         {
           "measure": "parameter.width",
-          "right": 1014,
-          "wrong": 72,
+          "right": 1050,
+          "wrong": 36,
           "missing": 0,
           "unjudged": 155
         },
@@ -3069,8 +3158,8 @@
           "measure": "parameter.pointee",
           "right": 667,
           "wrong": 69,
-          "missing": 7,
-          "unjudged": 122
+          "missing": 8,
+          "unjudged": 121
         },
         {
           "measure": "result.void",
@@ -3158,15 +3247,15 @@
         },
         {
           "measure": "member.place",
-          "right": 1098,
+          "right": 1039,
           "wrong": 117,
           "missing": 0,
           "unjudged": 17
         },
         {
           "measure": "member.kind",
-          "right": 1048,
-          "wrong": 50,
+          "right": 994,
+          "wrong": 45,
           "missing": 0,
           "unjudged": 134
         },
@@ -3186,9 +3275,9 @@
         },
         {
           "measure": "name.import",
-          "right": 945,
+          "right": 940,
           "wrong": 0,
-          "missing": 2,
+          "missing": 7,
           "unjudged": 5
         },
         {
@@ -3211,6 +3300,27 @@
           "wrong": 0,
           "missing": 0,
           "unjudged": 112
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 4,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "address.named",
+          "right": 563,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 106
         }
       ]
     },
@@ -3234,15 +3344,15 @@
         },
         {
           "measure": "parameter.kind",
-          "right": 1069,
-          "wrong": 18,
+          "right": 1070,
+          "wrong": 17,
           "missing": 4,
           "unjudged": 151
         },
         {
           "measure": "parameter.width",
-          "right": 1014,
-          "wrong": 72,
+          "right": 1050,
+          "wrong": 36,
           "missing": 0,
           "unjudged": 155
         },
@@ -3257,8 +3367,8 @@
           "measure": "parameter.pointee",
           "right": 667,
           "wrong": 69,
-          "missing": 7,
-          "unjudged": 122
+          "missing": 8,
+          "unjudged": 121
         },
         {
           "measure": "result.void",
@@ -3346,15 +3456,15 @@
         },
         {
           "measure": "member.place",
-          "right": 1098,
+          "right": 1039,
           "wrong": 117,
           "missing": 0,
           "unjudged": 17
         },
         {
           "measure": "member.kind",
-          "right": 1048,
-          "wrong": 50,
+          "right": 994,
+          "wrong": 45,
           "missing": 0,
           "unjudged": 134
         },
@@ -3374,9 +3484,9 @@
         },
         {
           "measure": "name.import",
-          "right": 945,
+          "right": 940,
           "wrong": 0,
-          "missing": 2,
+          "missing": 7,
           "unjudged": 5
         },
         {
@@ -3399,6 +3509,319 @@
           "wrong": 0,
           "missing": 0,
           "unjudged": 112
+        },
+        {
+          "measure": "constant.spelled",
+          "right": 0,
+          "wrong": 4,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "constant.platform",
+          "right": 0,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 0
+        },
+        {
+          "measure": "address.named",
+          "right": 563,
+          "wrong": 0,
+          "missing": 0,
+          "unjudged": 106
+        }
+      ]
+    }
+  ],
+  "replaced": [
+    {
+      "label": "amd64-O0",
+      "runner": "qemu-x86_64",
+      "samples": 215,
+      "functions": 1962,
+      "replaced": 1951,
+      "passed": 1942,
+      "others": [
+        {
+          "name": "hang",
+          "functions": 1
+        },
+        {
+          "name": "not-applicable:needs",
+          "functions": 1
+        },
+        {
+          "name": "not-reached",
+          "functions": 1
+        },
+        {
+          "name": "unbuilt",
+          "functions": 9
+        },
+        {
+          "name": "wrong-value",
+          "functions": 8
+        }
+      ],
+      "classes": [
+        {
+          "name": "body",
+          "functions": 3
+        },
+        {
+          "name": "signature",
+          "functions": 6
+        }
+      ],
+      "passing": [
+        {
+          "name": "global-binding",
+          "functions": 1
+        },
+        {
+          "name": "signature",
+          "functions": 43
+        },
+        {
+          "name": "unknown",
+          "functions": 17
+        }
+      ]
+    },
+    {
+      "label": "amd64-O2",
+      "runner": "qemu-x86_64",
+      "samples": 215,
+      "functions": 1312,
+      "replaced": 1294,
+      "passed": 1286,
+      "others": [
+        {
+          "name": "hang",
+          "functions": 3
+        },
+        {
+          "name": "not-applicable:compiler-made",
+          "functions": 4
+        },
+        {
+          "name": "not-applicable:needs",
+          "functions": 1
+        },
+        {
+          "name": "not-reached",
+          "functions": 3
+        },
+        {
+          "name": "not-run:kept-register",
+          "functions": 5
+        },
+        {
+          "name": "not-run:unfinished",
+          "functions": 1
+        },
+        {
+          "name": "unbuilt",
+          "functions": 9
+        }
+      ],
+      "classes": [
+        {
+          "name": "body",
+          "functions": 3
+        },
+        {
+          "name": "clobber",
+          "functions": 5
+        }
+      ],
+      "passing": [
+        {
+          "name": "global-binding",
+          "functions": 2
+        },
+        {
+          "name": "signature",
+          "functions": 63
+        },
+        {
+          "name": "unknown",
+          "functions": 6
+        }
+      ]
+    },
+    {
+      "label": "arm64-O0",
+      "runner": "container",
+      "samples": 215,
+      "functions": 1961,
+      "replaced": 1950,
+      "passed": 1944,
+      "others": [
+        {
+          "name": "crash",
+          "functions": 3
+        },
+        {
+          "name": "not-applicable:needs",
+          "functions": 1
+        },
+        {
+          "name": "not-reached",
+          "functions": 1
+        },
+        {
+          "name": "unbuilt",
+          "functions": 9
+        },
+        {
+          "name": "wrong-value",
+          "functions": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "body",
+          "functions": 2
+        },
+        {
+          "name": "signature",
+          "functions": 4
+        }
+      ],
+      "passing": [
+        {
+          "name": "global-binding",
+          "functions": 1
+        },
+        {
+          "name": "signature",
+          "functions": 34
+        },
+        {
+          "name": "unknown",
+          "functions": 17
+        }
+      ]
+    },
+    {
+      "label": "arm64-O2",
+      "runner": "container",
+      "samples": 215,
+      "functions": 1306,
+      "replaced": 1293,
+      "passed": 1277,
+      "others": [
+        {
+          "name": "not-applicable:needs",
+          "functions": 1
+        },
+        {
+          "name": "not-reached",
+          "functions": 3
+        },
+        {
+          "name": "not-run:kept-register",
+          "functions": 16
+        },
+        {
+          "name": "unbuilt",
+          "functions": 9
+        }
+      ],
+      "classes": [
+        {
+          "name": "clobber",
+          "functions": 16
+        }
+      ],
+      "passing": [
+        {
+          "name": "global-binding",
+          "functions": 1
+        },
+        {
+          "name": "signature",
+          "functions": 60
+        },
+        {
+          "name": "unknown",
+          "functions": 6
+        }
+      ]
+    },
+    {
+      "label": "programs-arm64",
+      "runner": "container",
+      "samples": 49,
+      "functions": 869,
+      "replaced": 210,
+      "passed": 205,
+      "others": [
+        {
+          "name": "not-applicable:needs",
+          "functions": 1
+        },
+        {
+          "name": "not-reached",
+          "functions": 180
+        },
+        {
+          "name": "not-run:kept-register",
+          "functions": 5
+        },
+        {
+          "name": "not-run:start",
+          "functions": 477
+        },
+        {
+          "name": "not-run:unfinished",
+          "functions": 1
+        }
+      ],
+      "classes": [
+        {
+          "name": "unknown",
+          "functions": 5
+        }
+      ],
+      "passing": [
+        {
+          "name": "unknown",
+          "functions": 205
+        }
+      ]
+    },
+    {
+      "label": "real",
+      "runner": "qemu-x86_64",
+      "samples": 45,
+      "functions": 531,
+      "replaced": 78,
+      "passed": 78,
+      "others": [
+        {
+          "name": "not-reached",
+          "functions": 304
+        },
+        {
+          "name": "not-run:baseline",
+          "functions": 117
+        },
+        {
+          "name": "not-run:starts-programs",
+          "functions": 25
+        },
+        {
+          "name": "not-run:unfinished",
+          "functions": 7
+        }
+      ],
+      "passing": [
+        {
+          "name": "signature",
+          "functions": 1
         }
       ]
     }
@@ -3408,7 +3831,7 @@
       {
         "label": "amd64_linux_musl-clang22_O2",
         "pass": {
-          "pass": 1239,
+          "pass": 1221,
           "judged": 1253
         },
         "structure": {
@@ -3422,52 +3845,52 @@
             "loop": 958
           },
           "recovered": {
-            "if": 5360,
+            "if": 5441,
             "switch": 188,
-            "cast": 16624,
-            "token": 494941,
-            "goto": 417,
-            "loop": 1218
+            "cast": 15564,
+            "token": 482436,
+            "goto": 415,
+            "loop": 1267
           }
         },
         "similarity": {
-          "total": 477.6589618659877,
+          "total": 482.4471393402066,
           "count": 1261
         },
         "edits": {
-          "edits": 379126,
-          "tokens": 482117,
+          "edits": 366690,
+          "tokens": 470011,
           "measured": 1261,
           "absent": 0
         },
         "signature": {
           "measured": 1261,
-          "same_parameters": 1217,
-          "more_parameters": 43,
+          "same_parameters": 1218,
+          "more_parameters": 42,
           "fewer_parameters": 1,
           "same_return": 1237,
           "pointers": 725,
-          "pointers_kept": 697,
+          "pointers_kept": 698,
           "floats": 69,
           "floats_kept": 59,
           "narrow": 104,
-          "narrow_kept": 31
+          "narrow_kept": 61
         },
         "cost": {
-          "cpu_s": 44.93595300000002,
+          "cpu_s": 42.76538199999999,
           "samples": 224,
           "functions": 1262
         },
         "ged": {
           "scored": 1252,
           "measured": 1252,
-          "perfect": 375,
-          "distance": 40238.0
+          "perfect": 372,
+          "distance": 40566.0
         },
         "type_match": {
           "measured": 1188,
-          "perfect": 161,
-          "share": 516.6318655587608,
+          "perfect": 163,
+          "share": 522.9883590652543,
           "absent": 0,
           "unmeasured": 71
         }
@@ -3489,21 +3912,21 @@
             "loop": 1122
           },
           "recovered": {
-            "if": 3112,
+            "if": 3072,
             "switch": 142,
-            "cast": 5996,
-            "token": 244754,
-            "goto": 129,
-            "loop": 1237
+            "cast": 5534,
+            "token": 240094,
+            "goto": 128,
+            "loop": 1235
           }
         },
         "similarity": {
-          "total": 878.2299894287524,
+          "total": 886.7597294264888,
           "count": 1562
         },
         "edits": {
-          "edits": 130186,
-          "tokens": 244925,
+          "edits": 125269,
+          "tokens": 240430,
           "measured": 1562,
           "absent": 0
         },
@@ -3514,14 +3937,14 @@
           "fewer_parameters": 1,
           "same_return": 1531,
           "pointers": 926,
-          "pointers_kept": 901,
+          "pointers_kept": 902,
           "floats": 77,
           "floats_kept": 67,
           "narrow": 247,
-          "narrow_kept": 171
+          "narrow_kept": 198
         },
         "cost": {
-          "cpu_s": 26.255902000000003,
+          "cpu_s": 28.510068000000015,
           "samples": 224,
           "functions": 1564
         },
@@ -3529,12 +3952,12 @@
           "scored": 1551,
           "measured": 1551,
           "perfect": 857,
-          "distance": 13961.0
+          "distance": 13701.0
         },
         "type_match": {
           "measured": 1537,
           "perfect": 233,
-          "share": 704.0455555480839,
+          "share": 707.8464213489499,
           "absent": 0,
           "unmeasured": 20
         }
@@ -3542,7 +3965,7 @@
       {
         "label": "amd64_linux_musl-gcc14_O2",
         "pass": {
-          "pass": 1288,
+          "pass": 1266,
           "judged": 1288
         },
         "structure": {
@@ -3556,21 +3979,21 @@
             "loop": 971
           },
           "recovered": {
-            "if": 3855,
+            "if": 3613,
             "switch": 140,
-            "cast": 7212,
-            "token": 285884,
-            "goto": 368,
-            "loop": 1458
+            "cast": 6138,
+            "token": 266813,
+            "goto": 362,
+            "loop": 1457
           }
         },
         "similarity": {
-          "total": 594.2796984022449,
+          "total": 607.6770051160717,
           "count": 1278
         },
         "edits": {
-          "edits": 182464,
-          "tokens": 281359,
+          "edits": 164548,
+          "tokens": 263175,
           "measured": 1278,
           "absent": 0
         },
@@ -3585,23 +4008,23 @@
           "floats": 69,
           "floats_kept": 59,
           "narrow": 133,
-          "narrow_kept": 54
+          "narrow_kept": 101
         },
         "cost": {
-          "cpu_s": 39.46957,
+          "cpu_s": 32.10455600000001,
           "samples": 214,
           "functions": 1304
         },
         "ged": {
           "scored": 1269,
           "measured": 1269,
-          "perfect": 489,
-          "distance": 25471.0
+          "perfect": 493,
+          "distance": 23370.0
         },
         "type_match": {
           "measured": 1206,
-          "perfect": 165,
-          "share": 539.5052381204134,
+          "perfect": 166,
+          "share": 545.1704906456658,
           "absent": 0,
           "unmeasured": 70
         }
@@ -3609,7 +4032,7 @@
       {
         "label": "amd64_linux_musl-gcc14_O3",
         "pass": {
-          "pass": 1271,
+          "pass": 1264,
           "judged": 1272
         },
         "structure": {
@@ -3623,21 +4046,21 @@
             "loop": 959
           },
           "recovered": {
-            "if": 7323,
+            "if": 7199,
             "switch": 212,
-            "cast": 13980,
-            "token": 494481,
-            "goto": 1230,
-            "loop": 1221
+            "cast": 11896,
+            "token": 467244,
+            "goto": 1226,
+            "loop": 1274
           }
         },
         "similarity": {
-          "total": 491.1473931490111,
+          "total": 501.0155080597083,
           "count": 1253
         },
         "edits": {
-          "edits": 378912,
-          "tokens": 480627,
+          "edits": 352828,
+          "tokens": 454289,
           "measured": 1253,
           "absent": 0
         },
@@ -3652,23 +4075,23 @@
           "floats": 69,
           "floats_kept": 59,
           "narrow": 83,
-          "narrow_kept": 39
+          "narrow_kept": 62
         },
         "cost": {
-          "cpu_s": 160.39073000000002,
+          "cpu_s": 46.164862000000014,
           "samples": 224,
           "functions": 1289
         },
         "ged": {
           "scored": 1244,
           "measured": 1241,
-          "perfect": 395,
-          "distance": 50633.0
+          "perfect": 399,
+          "distance": 48974.0
         },
         "type_match": {
           "measured": 1176,
           "perfect": 164,
-          "share": 521.4096244051472,
+          "share": 523.9235132940363,
           "absent": 0,
           "unmeasured": 75
         }
@@ -3690,21 +4113,21 @@
             "loop": 972
           },
           "recovered": {
-            "if": 4057,
+            "if": 3940,
             "switch": 136,
-            "cast": 6953,
-            "token": 309460,
-            "goto": 373,
-            "loop": 1426
+            "cast": 6276,
+            "token": 296869,
+            "goto": 374,
+            "loop": 1442
           }
         },
         "similarity": {
-          "total": 569.2047495923852,
+          "total": 578.2669730265727,
           "count": 1278
         },
         "edits": {
-          "edits": 203886,
-          "tokens": 303439,
+          "edits": 191845,
+          "tokens": 291351,
           "measured": 1278,
           "absent": 0
         },
@@ -3719,10 +4142,10 @@
           "floats": 69,
           "floats_kept": 59,
           "narrow": 133,
-          "narrow_kept": 55
+          "narrow_kept": 99
         },
         "cost": {
-          "cpu_s": 29.945594999999983,
+          "cpu_s": 28.660468,
           "samples": 214,
           "functions": 1301
         },
@@ -3730,12 +4153,12 @@
           "scored": 1269,
           "measured": 1269,
           "perfect": 466,
-          "distance": 25209.0
+          "distance": 24320.0
         },
         "type_match": {
           "measured": 1207,
           "perfect": 170,
-          "share": 533.9534805805677,
+          "share": 538.5398442169312,
           "absent": 0,
           "unmeasured": 69
         }
@@ -3744,9 +4167,9 @@
     "zoo": "d9b0ce218777",
     "engine": "37be4aaa52e8",
     "load": {
-      "most": 91.64,
-      "median": 67.8,
-      "samples": 65
+      "most": 173.03,
+      "median": 111.33,
+      "samples": 290
     }
   },
   "references": [
@@ -4099,64 +4522,59 @@
   "measured": [
     {
       "group": "decproof rows",
-      "build": "5bc7d9a9",
-      "at": "2026-12-30T05:36:52Z"
+      "build": "138fce06",
+      "at": "2026-12-31T04:34:34Z"
     },
     {
       "group": "DecBench",
-      "build": "5bc7d9a9",
-      "at": "2026-12-30T02:01:59Z"
+      "build": "138fce06",
+      "at": "2026-12-31T02:46:43Z"
     },
     {
       "group": "T1",
-      "build": "5bc7d9a9",
-      "at": "2026-12-30T01:11:32Z"
+      "build": "138fce06",
+      "at": "2026-12-31T01:32:15Z"
     },
     {
       "group": "T3",
-      "build": "5bc7d9a9",
-      "at": "2026-12-30T01:58:12Z"
-    },
-    {
-      "group": "robustness",
-      "build": "5bc7d9a9",
-      "at": "2026-12-30T04:54:25Z"
+      "build": "138fce06",
+      "at": "2026-12-31T02:39:27Z"
     },
     {
       "group": "fp-suite",
-      "build": "5fa8abe9",
-      "at": "2026-12-26T19:50:12Z"
+      "build": "138fce06",
+      "at": "2026-12-30T23:02:14Z"
     }
   ],
   "upstream": [
     {
       "name": "Kuna",
       "sha": "5e8f99d69ea1",
-      "checked_at": "2026-12-30T05:46:17Z"
+      "checked_at": "2026-12-31T05:01:02Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "FAILED",
-      "seconds": 3612,
+      "seconds": 2502,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 444
+          "seconds": 1315
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 122
+          "seconds": 535
         },
         {
           "label": "crate tests",
-          "seconds": 4
+          "seconds": 11
         },
         {
           "label": "pass-code lint",
-          "seconds": 1
+          "seconds": 4
         },
         {
           "label": "no Python",
@@ -4164,11 +4582,11 @@
         },
         {
           "label": "real-program gate",
-          "seconds": 2744
+          "seconds": 0
         },
         {
           "label": "fp",
-          "seconds": 297
+          "seconds": 637
         }
       ],
       "outputs": {
@@ -4179,14 +4597,14 @@
     }
   ],
   "work": {
-    "open_issues": 46,
-    "open_prs": 1,
-    "branches": 3,
-    "issues_opened_7d": 12,
-    "issues_closed_7d": 23,
-    "prs_merged_7d": 69,
+    "open_issues": 47,
+    "open_prs": 3,
+    "branches": 5,
+    "issues_opened_7d": 20,
+    "issues_closed_7d": 27,
+    "prs_merged_7d": 80,
     "prs_approved": 0,
-    "prs_in_review": 1,
-    "prs_needs_fix": 0
+    "prs_in_review": 2,
+    "prs_needs_fix": 2
   }
 }
