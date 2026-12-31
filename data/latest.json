@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T06:00:29Z",
+  "generated_at": "2026-12-31T10:17:12Z",
   "build": "138fce06",
   "committed_at": "2026-12-30T21:35:40Z",
   "round_trip": {
@@ -1023,6 +1023,100 @@
     ],
     "similarity": 0.46,
     "unbuilt_programs": 15
+  },
+  "robustness": {
+    "inputs": 406,
+    "finished": 404,
+    "stopped": 2,
+    "killed": 0,
+    "timed_out": 0,
+    "failed": 0,
+    "seconds": 13792,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "wall_limit_seconds": 1200,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "image_wall_limit_seconds": 4800,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 221,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 9070
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 1389
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 14,
+        "stopped": 2,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 3333
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 124,
+        "rss_mb": 141,
+        "seconds": 70.43
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "finished",
+        "heap_mib": 672,
+        "rss_mb": 640,
+        "seconds": 375.07
+      },
+      {
+        "label": "largest image",
+        "outcome": "finished",
+        "heap_mib": 1114,
+        "rss_mb": 1198,
+        "seconds": 1165.84
+      }
+    ],
+    "borderline": [],
+    "stops": {
+      "band_percent": 5,
+      "cpu_seconds": 315.0,
+      "wall_seconds": 1260,
+      "heap_mib": 2151,
+      "rss_mb": 5376
+    },
+    "changes": {
+      "inputs": []
+    },
+    "count": {
+      "instructions": 22047725627500,
+      "programs": 406,
+      "cpu_seconds": 2653.98,
+      "over": "c07d7c09c3ca"
+    },
+    "load": {
+      "most": 292.59,
+      "median": 99.38,
+      "samples": 1717
+    }
   },
   "facts": [
     {
@@ -4541,6 +4635,11 @@
       "at": "2026-12-31T02:39:27Z"
     },
     {
+      "group": "robustness",
+      "build": "138fce06",
+      "at": "2026-12-31T09:33:22Z"
+    },
+    {
       "group": "fp-suite",
       "build": "138fce06",
       "at": "2026-12-30T23:02:14Z"
@@ -4550,7 +4649,7 @@
     {
       "name": "Kuna",
       "sha": "5e8f99d69ea1",
-      "checked_at": "2026-12-31T05:01:02Z"
+      "checked_at": "2026-12-31T09:35:22Z"
     }
   ],
   "gates": [
@@ -4597,14 +4696,14 @@
     }
   ],
   "work": {
-    "open_issues": 47,
-    "open_prs": 3,
-    "branches": 5,
-    "issues_opened_7d": 20,
-    "issues_closed_7d": 27,
-    "prs_merged_7d": 80,
+    "open_issues": 45,
+    "open_prs": 6,
+    "branches": 8,
+    "issues_opened_7d": 21,
+    "issues_closed_7d": 30,
+    "prs_merged_7d": 83,
     "prs_approved": 0,
-    "prs_in_review": 2,
-    "prs_needs_fix": 2
+    "prs_in_review": 6,
+    "prs_needs_fix": 0
   }
 }
