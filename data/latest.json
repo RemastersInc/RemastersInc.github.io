@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T05:32:24Z",
-  "build": "76e05165",
-  "committed_at": "2026-12-31T20:05:33Z",
+  "generated_at": "2027-01-02T05:05:47Z",
+  "build": "b93492ad",
+  "committed_at": "2027-01-01T15:50:28Z",
   "round_trip": {
     "units": 657,
     "pass": 657,
@@ -978,7 +978,8 @@
         "wrong_value": 66
       }
     ],
-    "source": "upkeep"
+    "source": "upkeep",
+    "older_tree": "76e05165"
   },
   "round_trip_t3": {
     "units": 5136,
@@ -1024,2894 +1025,106 @@
     "similarity": 0.46,
     "unbuilt_programs": 15
   },
-  "facts": [
-    {
-      "label": "amd64-O0",
-      "cases": 213,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 1946,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 1938,
-          "wrong": 8,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 3534,
-          "wrong": 32,
-          "missing": 3,
-          "unjudged": 0
-        },
-        {
-          "measure": "parameter.width",
-          "right": 3539,
-          "wrong": 9,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 2095,
-          "wrong": 263,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 969,
-          "wrong": 55,
-          "missing": 10,
-          "unjudged": 32
-        },
-        {
-          "measure": "result.void",
-          "right": 1946,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.kind",
-          "right": 1719,
-          "wrong": 12,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.width",
-          "right": 1655,
-          "wrong": 57,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.sign",
-          "right": 1306,
-          "wrong": 313,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 22,
-          "wrong": 0,
-          "missing": 11,
-          "unjudged": 2
-        },
-        {
-          "measure": "object.found",
-          "right": 179,
-          "wrong": 0,
-          "missing": 1,
-          "unjudged": 7
-        },
-        {
-          "measure": "object.extent",
-          "right": 179,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 8
-        },
-        {
-          "measure": "object.element",
-          "right": 144,
-          "wrong": 35,
-          "missing": 0,
-          "unjudged": 8
-        },
-        {
-          "measure": "reference.object",
-          "right": 544,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "structure.found",
-          "right": 72,
-          "wrong": 0,
-          "missing": 6,
-          "unjudged": 10
-        },
-        {
-          "measure": "structure.whole",
-          "right": 52,
-          "wrong": 15,
-          "missing": 0,
-          "unjudged": 21
-        },
-        {
-          "measure": "structure.one",
-          "right": 126,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 360,
-          "wrong": 8,
-          "missing": 0,
-          "unjudged": 41
-        },
-        {
-          "measure": "member.kind",
-          "right": 344,
-          "wrong": 16,
-          "missing": 0,
-          "unjudged": 49
-        },
-        {
-          "measure": "name.function",
-          "right": 1945,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "name.object",
-          "right": 179,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 8
-        },
-        {
-          "measure": "name.import",
-          "right": 452,
-          "wrong": 0,
-          "missing": 12,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.string",
-          "right": 70,
-          "wrong": 0,
-          "missing": 16,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.parameter",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3559
-        },
-        {
-          "measure": "name.structure",
-          "right": 1,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 92
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 44,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 70,
-          "wrong": 6,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "address.named",
-          "right": 962,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 247
-        },
-        {
-          "measure": "call.format",
-          "right": 29,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        }
-      ]
+  "robustness": {
+    "inputs": 406,
+    "finished": 404,
+    "stopped": 2,
+    "killed": 0,
+    "timed_out": 0,
+    "failed": 0,
+    "seconds": 1795,
+    "limit_mib": 2048,
+    "watch_mb": 5120,
+    "timeout_seconds": 300,
+    "wall_limit_seconds": 1200,
+    "image_limit_mib": 4096,
+    "image_watch_mb": 13824,
+    "image_timeout_seconds": 1200,
+    "image_wall_limit_seconds": 4800,
+    "collections": [
+      {
+        "label": "decbench",
+        "inputs": 221,
+        "finished": 221,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 1274
+      },
+      {
+        "label": "fp",
+        "inputs": 169,
+        "finished": 169,
+        "stopped": 0,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 165
+      },
+      {
+        "label": "real",
+        "inputs": 16,
+        "finished": 14,
+        "stopped": 2,
+        "killed": 0,
+        "timed_out": 0,
+        "failed": 0,
+        "seconds": 356
+      }
+    ],
+    "references": [
+      {
+        "label": "program A, -O0",
+        "outcome": "finished",
+        "heap_mib": 121,
+        "rss_mb": 227,
+        "seconds": 6.16
+      },
+      {
+        "label": "program B, -O0",
+        "outcome": "finished",
+        "heap_mib": 672,
+        "rss_mb": 798,
+        "seconds": 42.85
+      },
+      {
+        "label": "largest image",
+        "outcome": "finished",
+        "heap_mib": 1060,
+        "rss_mb": 1447,
+        "seconds": 182.74
+      }
+    ],
+    "borderline": [],
+    "stops": {
+      "band_percent": 5,
+      "cpu_seconds": 315.0,
+      "wall_seconds": 1260,
+      "heap_mib": 2151,
+      "rss_mb": 5376
     },
-    {
-      "label": "amd64-O0.stripped",
-      "cases": 213,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 1942,
-          "wrong": 0,
-          "missing": 4,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 1934,
-          "wrong": 8,
-          "missing": 0,
-          "unjudged": 4
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 3534,
-          "wrong": 32,
-          "missing": 3,
-          "unjudged": 0
-        },
-        {
-          "measure": "parameter.width",
-          "right": 3539,
-          "wrong": 9,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 2095,
-          "wrong": 263,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 969,
-          "wrong": 55,
-          "missing": 10,
-          "unjudged": 32
-        },
-        {
-          "measure": "result.void",
-          "right": 1942,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 4
-        },
-        {
-          "measure": "result.kind",
-          "right": 1719,
-          "wrong": 12,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.width",
-          "right": 1655,
-          "wrong": 57,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.sign",
-          "right": 1306,
-          "wrong": 313,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 21,
-          "wrong": 0,
-          "missing": 12,
-          "unjudged": 2
-        },
-        {
-          "measure": "object.found",
-          "right": 176,
-          "wrong": 4,
-          "missing": 1,
-          "unjudged": 6
-        },
-        {
-          "measure": "object.extent",
-          "right": 155,
-          "wrong": 21,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "object.element",
-          "right": 141,
-          "wrong": 35,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "reference.object",
-          "right": 534,
-          "wrong": 2,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "structure.found",
-          "right": 72,
-          "wrong": 0,
-          "missing": 6,
-          "unjudged": 10
-        },
-        {
-          "measure": "structure.whole",
-          "right": 52,
-          "wrong": 15,
-          "missing": 0,
-          "unjudged": 21
-        },
-        {
-          "measure": "structure.one",
-          "right": 126,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 360,
-          "wrong": 8,
-          "missing": 0,
-          "unjudged": 41
-        },
-        {
-          "measure": "member.kind",
-          "right": 344,
-          "wrong": 16,
-          "missing": 0,
-          "unjudged": 49
-        },
-        {
-          "measure": "name.function",
-          "right": 974,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 972
-        },
-        {
-          "measure": "name.object",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 181
-        },
-        {
-          "measure": "name.import",
-          "right": 452,
-          "wrong": 0,
-          "missing": 12,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.string",
-          "right": 70,
-          "wrong": 0,
-          "missing": 16,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.parameter",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3559
-        },
-        {
-          "measure": "name.structure",
-          "right": 1,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 92
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 44,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 70,
-          "wrong": 6,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "address.named",
-          "right": 956,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 253
-        },
-        {
-          "measure": "call.format",
-          "right": 29,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        }
-      ]
+    "changes": {
+      "inputs": []
     },
-    {
-      "label": "amd64-O2",
-      "cases": 214,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 1298,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 1272,
-          "wrong": 20,
-          "missing": 0,
-          "unjudged": 6
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 2431,
-          "wrong": 20,
-          "missing": 1,
-          "unjudged": 17
-        },
-        {
-          "measure": "parameter.width",
-          "right": 2409,
-          "wrong": 42,
-          "missing": 0,
-          "unjudged": 18
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 1469,
-          "wrong": 166,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 671,
-          "wrong": 51,
-          "missing": 1,
-          "unjudged": 31
-        },
-        {
-          "measure": "result.void",
-          "right": 1271,
-          "wrong": 27,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.kind",
-          "right": 1206,
-          "wrong": 3,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.width",
-          "right": 1174,
-          "wrong": 32,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.sign",
-          "right": 957,
-          "wrong": 204,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 6,
-          "wrong": 0,
-          "missing": 5,
-          "unjudged": 1
-        },
-        {
-          "measure": "object.found",
-          "right": 178,
-          "wrong": 0,
-          "missing": 1,
-          "unjudged": 2
-        },
-        {
-          "measure": "object.extent",
-          "right": 178,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "object.element",
-          "right": 141,
-          "wrong": 35,
-          "missing": 0,
-          "unjudged": 5
-        },
-        {
-          "measure": "reference.object",
-          "right": 548,
-          "wrong": 0,
-          "missing": 1,
-          "unjudged": 3
-        },
-        {
-          "measure": "structure.found",
-          "right": 54,
-          "wrong": 0,
-          "missing": 7,
-          "unjudged": 28
-        },
-        {
-          "measure": "structure.whole",
-          "right": 42,
-          "wrong": 12,
-          "missing": 0,
-          "unjudged": 35
-        },
-        {
-          "measure": "structure.one",
-          "right": 100,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 301,
-          "wrong": 5,
-          "missing": 0,
-          "unjudged": 44
-        },
-        {
-          "measure": "member.kind",
-          "right": 292,
-          "wrong": 9,
-          "missing": 0,
-          "unjudged": 49
-        },
-        {
-          "measure": "name.function",
-          "right": 1297,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "name.object",
-          "right": 178,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "name.import",
-          "right": 442,
-          "wrong": 0,
-          "missing": 12,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.string",
-          "right": 70,
-          "wrong": 0,
-          "missing": 15,
-          "unjudged": 1
-        },
-        {
-          "measure": "name.parameter",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 2445
-        },
-        {
-          "measure": "name.structure",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 78
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 123,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 5
-        },
-        {
-          "measure": "address.named",
-          "right": 1038,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 407
-        },
-        {
-          "measure": "call.format",
-          "right": 26,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 2
-        }
-      ]
+    "count": {
+      "instructions": 24124651004272,
+      "programs": 406,
+      "cpu_seconds": 1703.01,
+      "over": "c07d7c09c3ca"
     },
-    {
-      "label": "amd64-O2.stripped",
-      "cases": 214,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 1298,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 1272,
-          "wrong": 20,
-          "missing": 0,
-          "unjudged": 6
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 2431,
-          "wrong": 20,
-          "missing": 1,
-          "unjudged": 17
-        },
-        {
-          "measure": "parameter.width",
-          "right": 2409,
-          "wrong": 42,
-          "missing": 0,
-          "unjudged": 18
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 1469,
-          "wrong": 166,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 671,
-          "wrong": 51,
-          "missing": 1,
-          "unjudged": 31
-        },
-        {
-          "measure": "result.void",
-          "right": 1271,
-          "wrong": 27,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.kind",
-          "right": 1206,
-          "wrong": 3,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.width",
-          "right": 1174,
-          "wrong": 32,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.sign",
-          "right": 957,
-          "wrong": 204,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 6,
-          "wrong": 0,
-          "missing": 5,
-          "unjudged": 1
-        },
-        {
-          "measure": "object.found",
-          "right": 177,
-          "wrong": 2,
-          "missing": 1,
-          "unjudged": 1
-        },
-        {
-          "measure": "object.extent",
-          "right": 162,
-          "wrong": 15,
-          "missing": 0,
-          "unjudged": 4
-        },
-        {
-          "measure": "object.element",
-          "right": 139,
-          "wrong": 36,
-          "missing": 0,
-          "unjudged": 6
-        },
-        {
-          "measure": "reference.object",
-          "right": 544,
-          "wrong": 3,
-          "missing": 1,
-          "unjudged": 4
-        },
-        {
-          "measure": "structure.found",
-          "right": 55,
-          "wrong": 0,
-          "missing": 6,
-          "unjudged": 28
-        },
-        {
-          "measure": "structure.whole",
-          "right": 43,
-          "wrong": 12,
-          "missing": 0,
-          "unjudged": 34
-        },
-        {
-          "measure": "structure.one",
-          "right": 101,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 305,
-          "wrong": 5,
-          "missing": 0,
-          "unjudged": 44
-        },
-        {
-          "measure": "member.kind",
-          "right": 296,
-          "wrong": 9,
-          "missing": 0,
-          "unjudged": 49
-        },
-        {
-          "measure": "name.function",
-          "right": 977,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 321
-        },
-        {
-          "measure": "name.object",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 175
-        },
-        {
-          "measure": "name.import",
-          "right": 442,
-          "wrong": 0,
-          "missing": 12,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.string",
-          "right": 70,
-          "wrong": 0,
-          "missing": 15,
-          "unjudged": 1
-        },
-        {
-          "measure": "name.parameter",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 2445
-        },
-        {
-          "measure": "name.structure",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 78
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 123,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 5
-        },
-        {
-          "measure": "address.named",
-          "right": 1036,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 409
-        },
-        {
-          "measure": "call.format",
-          "right": 26,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 2
-        }
-      ]
-    },
-    {
-      "label": "arm64-O0",
-      "cases": 213,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 1945,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 1937,
-          "wrong": 8,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 3519,
-          "wrong": 44,
-          "missing": 1,
-          "unjudged": 0
-        },
-        {
-          "measure": "parameter.width",
-          "right": 3537,
-          "wrong": 5,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 2106,
-          "wrong": 253,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 965,
-          "wrong": 42,
-          "missing": 10,
-          "unjudged": 44
-        },
-        {
-          "measure": "result.void",
-          "right": 1945,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.kind",
-          "right": 1719,
-          "wrong": 11,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.width",
-          "right": 1654,
-          "wrong": 57,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.sign",
-          "right": 1312,
-          "wrong": 306,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 22,
-          "wrong": 0,
-          "missing": 11,
-          "unjudged": 2
-        },
-        {
-          "measure": "object.found",
-          "right": 179,
-          "wrong": 0,
-          "missing": 1,
-          "unjudged": 7
-        },
-        {
-          "measure": "object.extent",
-          "right": 179,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 8
-        },
-        {
-          "measure": "object.element",
-          "right": 143,
-          "wrong": 36,
-          "missing": 0,
-          "unjudged": 8
-        },
-        {
-          "measure": "reference.object",
-          "right": 543,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "structure.found",
-          "right": 73,
-          "wrong": 0,
-          "missing": 5,
-          "unjudged": 9
-        },
-        {
-          "measure": "structure.whole",
-          "right": 54,
-          "wrong": 15,
-          "missing": 0,
-          "unjudged": 18
-        },
-        {
-          "measure": "structure.one",
-          "right": 129,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 369,
-          "wrong": 1,
-          "missing": 0,
-          "unjudged": 45
-        },
-        {
-          "measure": "member.kind",
-          "right": 352,
-          "wrong": 17,
-          "missing": 0,
-          "unjudged": 46
-        },
-        {
-          "measure": "name.function",
-          "right": 1944,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "name.object",
-          "right": 179,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 8
-        },
-        {
-          "measure": "name.import",
-          "right": 452,
-          "wrong": 0,
-          "missing": 11,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.string",
-          "right": 69,
-          "wrong": 0,
-          "missing": 12,
-          "unjudged": 2
-        },
-        {
-          "measure": "name.parameter",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3558
-        },
-        {
-          "measure": "name.structure",
-          "right": 1,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 96
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 44,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 70,
-          "wrong": 6,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "address.named",
-          "right": 911,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 51
-        },
-        {
-          "measure": "call.format",
-          "right": 29,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        }
-      ]
-    },
-    {
-      "label": "arm64-O0.stripped",
-      "cases": 213,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 1941,
-          "wrong": 0,
-          "missing": 4,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 1933,
-          "wrong": 8,
-          "missing": 0,
-          "unjudged": 4
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 3519,
-          "wrong": 44,
-          "missing": 1,
-          "unjudged": 0
-        },
-        {
-          "measure": "parameter.width",
-          "right": 3537,
-          "wrong": 5,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 2106,
-          "wrong": 253,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 965,
-          "wrong": 42,
-          "missing": 10,
-          "unjudged": 44
-        },
-        {
-          "measure": "result.void",
-          "right": 1941,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 4
-        },
-        {
-          "measure": "result.kind",
-          "right": 1719,
-          "wrong": 11,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.width",
-          "right": 1654,
-          "wrong": 57,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.sign",
-          "right": 1312,
-          "wrong": 306,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 21,
-          "wrong": 0,
-          "missing": 12,
-          "unjudged": 2
-        },
-        {
-          "measure": "object.found",
-          "right": 176,
-          "wrong": 4,
-          "missing": 1,
-          "unjudged": 6
-        },
-        {
-          "measure": "object.extent",
-          "right": 163,
-          "wrong": 13,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "object.element",
-          "right": 141,
-          "wrong": 35,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "reference.object",
-          "right": 533,
-          "wrong": 2,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "structure.found",
-          "right": 73,
-          "wrong": 0,
-          "missing": 5,
-          "unjudged": 9
-        },
-        {
-          "measure": "structure.whole",
-          "right": 54,
-          "wrong": 15,
-          "missing": 0,
-          "unjudged": 18
-        },
-        {
-          "measure": "structure.one",
-          "right": 129,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 369,
-          "wrong": 1,
-          "missing": 0,
-          "unjudged": 45
-        },
-        {
-          "measure": "member.kind",
-          "right": 352,
-          "wrong": 17,
-          "missing": 0,
-          "unjudged": 46
-        },
-        {
-          "measure": "name.function",
-          "right": 974,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 971
-        },
-        {
-          "measure": "name.object",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 181
-        },
-        {
-          "measure": "name.import",
-          "right": 452,
-          "wrong": 0,
-          "missing": 11,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.string",
-          "right": 69,
-          "wrong": 0,
-          "missing": 12,
-          "unjudged": 2
-        },
-        {
-          "measure": "name.parameter",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3558
-        },
-        {
-          "measure": "name.structure",
-          "right": 1,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 96
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 44,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 70,
-          "wrong": 6,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "address.named",
-          "right": 904,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 58
-        },
-        {
-          "measure": "call.format",
-          "right": 29,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        }
-      ]
-    },
-    {
-      "label": "arm64-O2",
-      "cases": 214,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 1297,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 1276,
-          "wrong": 16,
-          "missing": 0,
-          "unjudged": 5
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 2430,
-          "wrong": 20,
-          "missing": 1,
-          "unjudged": 16
-        },
-        {
-          "measure": "parameter.width",
-          "right": 2407,
-          "wrong": 43,
-          "missing": 0,
-          "unjudged": 17
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 1472,
-          "wrong": 163,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 678,
-          "wrong": 43,
-          "missing": 1,
-          "unjudged": 30
-        },
-        {
-          "measure": "result.void",
-          "right": 1272,
-          "wrong": 25,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.kind",
-          "right": 1206,
-          "wrong": 2,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.width",
-          "right": 1183,
-          "wrong": 22,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.sign",
-          "right": 952,
-          "wrong": 208,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 6,
-          "wrong": 0,
-          "missing": 5,
-          "unjudged": 1
-        },
-        {
-          "measure": "object.found",
-          "right": 175,
-          "wrong": 0,
-          "missing": 1,
-          "unjudged": 2
-        },
-        {
-          "measure": "object.extent",
-          "right": 175,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "object.element",
-          "right": 138,
-          "wrong": 35,
-          "missing": 0,
-          "unjudged": 5
-        },
-        {
-          "measure": "reference.object",
-          "right": 447,
-          "wrong": 0,
-          "missing": 1,
-          "unjudged": 6
-        },
-        {
-          "measure": "structure.found",
-          "right": 54,
-          "wrong": 0,
-          "missing": 7,
-          "unjudged": 27
-        },
-        {
-          "measure": "structure.whole",
-          "right": 42,
-          "wrong": 12,
-          "missing": 0,
-          "unjudged": 34
-        },
-        {
-          "measure": "structure.one",
-          "right": 103,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 305,
-          "wrong": 3,
-          "missing": 0,
-          "unjudged": 46
-        },
-        {
-          "measure": "member.kind",
-          "right": 298,
-          "wrong": 7,
-          "missing": 0,
-          "unjudged": 49
-        },
-        {
-          "measure": "name.function",
-          "right": 1296,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "name.object",
-          "right": 175,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3
-        },
-        {
-          "measure": "name.import",
-          "right": 457,
-          "wrong": 0,
-          "missing": 11,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.string",
-          "right": 66,
-          "wrong": 0,
-          "missing": 7,
-          "unjudged": 7
-        },
-        {
-          "measure": "name.parameter",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 2445
-        },
-        {
-          "measure": "name.structure",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 81
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 124,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 5
-        },
-        {
-          "measure": "address.named",
-          "right": 897,
-          "wrong": 29,
-          "missing": 0,
-          "unjudged": 198
-        },
-        {
-          "measure": "call.format",
-          "right": 25,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3
-        }
-      ]
-    },
-    {
-      "label": "arm64-O2.stripped",
-      "cases": 214,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 1297,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 1275,
-          "wrong": 17,
-          "missing": 0,
-          "unjudged": 5
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 2430,
-          "wrong": 20,
-          "missing": 1,
-          "unjudged": 16
-        },
-        {
-          "measure": "parameter.width",
-          "right": 2407,
-          "wrong": 43,
-          "missing": 0,
-          "unjudged": 17
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 1472,
-          "wrong": 163,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 678,
-          "wrong": 43,
-          "missing": 1,
-          "unjudged": 30
-        },
-        {
-          "measure": "result.void",
-          "right": 1272,
-          "wrong": 25,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.kind",
-          "right": 1206,
-          "wrong": 2,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.width",
-          "right": 1183,
-          "wrong": 22,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.sign",
-          "right": 952,
-          "wrong": 208,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 6,
-          "wrong": 0,
-          "missing": 5,
-          "unjudged": 1
-        },
-        {
-          "measure": "object.found",
-          "right": 169,
-          "wrong": 7,
-          "missing": 1,
-          "unjudged": 1
-        },
-        {
-          "measure": "object.extent",
-          "right": 158,
-          "wrong": 11,
-          "missing": 0,
-          "unjudged": 9
-        },
-        {
-          "measure": "object.element",
-          "right": 131,
-          "wrong": 36,
-          "missing": 0,
-          "unjudged": 11
-        },
-        {
-          "measure": "reference.object",
-          "right": 433,
-          "wrong": 3,
-          "missing": 1,
-          "unjudged": 17
-        },
-        {
-          "measure": "structure.found",
-          "right": 55,
-          "wrong": 0,
-          "missing": 6,
-          "unjudged": 27
-        },
-        {
-          "measure": "structure.whole",
-          "right": 43,
-          "wrong": 12,
-          "missing": 0,
-          "unjudged": 33
-        },
-        {
-          "measure": "structure.one",
-          "right": 104,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 309,
-          "wrong": 3,
-          "missing": 0,
-          "unjudged": 46
-        },
-        {
-          "measure": "member.kind",
-          "right": 302,
-          "wrong": 7,
-          "missing": 0,
-          "unjudged": 49
-        },
-        {
-          "measure": "name.function",
-          "right": 978,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 319
-        },
-        {
-          "measure": "name.object",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 172
-        },
-        {
-          "measure": "name.import",
-          "right": 457,
-          "wrong": 0,
-          "missing": 11,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.string",
-          "right": 66,
-          "wrong": 0,
-          "missing": 7,
-          "unjudged": 7
-        },
-        {
-          "measure": "name.parameter",
-          "right": 6,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 2445
-        },
-        {
-          "measure": "name.structure",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 81
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 124,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 5
-        },
-        {
-          "measure": "address.named",
-          "right": 896,
-          "wrong": 29,
-          "missing": 0,
-          "unjudged": 199
-        },
-        {
-          "measure": "call.format",
-          "right": 25,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 3
-        }
-      ]
-    },
-    {
-      "label": "big",
-      "cases": 4,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 3943,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 3612,
-          "wrong": 316,
-          "missing": 0,
-          "unjudged": 15
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 6454,
-          "wrong": 442,
-          "missing": 133,
-          "unjudged": 112
-        },
-        {
-          "measure": "parameter.width",
-          "right": 5994,
-          "wrong": 885,
-          "missing": 0,
-          "unjudged": 237
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 566,
-          "wrong": 1801,
-          "missing": 0,
-          "unjudged": 184
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 3637,
-          "wrong": 225,
-          "missing": 65,
-          "unjudged": 579
-        },
-        {
-          "measure": "result.void",
-          "right": 3654,
-          "wrong": 267,
-          "missing": 0,
-          "unjudged": 22
-        },
-        {
-          "measure": "result.kind",
-          "right": 2356,
-          "wrong": 262,
-          "missing": 0,
-          "unjudged": 29
-        },
-        {
-          "measure": "result.width",
-          "right": 2182,
-          "wrong": 433,
-          "missing": 0,
-          "unjudged": 29
-        },
-        {
-          "measure": "result.sign",
-          "right": 418,
-          "wrong": 1021,
-          "missing": 0,
-          "unjudged": 17
-        },
-        {
-          "measure": "result.pointee",
-          "right": 625,
-          "wrong": 60,
-          "missing": 74,
-          "unjudged": 146
-        },
-        {
-          "measure": "object.found",
-          "right": 1828,
-          "wrong": 0,
-          "missing": 1,
-          "unjudged": 77
-        },
-        {
-          "measure": "object.extent",
-          "right": 1571,
-          "wrong": 6,
-          "missing": 0,
-          "unjudged": 329
-        },
-        {
-          "measure": "object.element",
-          "right": 1231,
-          "wrong": 403,
-          "missing": 0,
-          "unjudged": 272
-        },
-        {
-          "measure": "reference.object",
-          "right": 8669,
-          "wrong": 0,
-          "missing": 9,
-          "unjudged": 59
-        },
-        {
-          "measure": "structure.found",
-          "right": 175,
-          "wrong": 10,
-          "missing": 26,
-          "unjudged": 92
-        },
-        {
-          "measure": "structure.whole",
-          "right": 90,
-          "wrong": 84,
-          "missing": 0,
-          "unjudged": 129
-        },
-        {
-          "measure": "structure.one",
-          "right": 633,
-          "wrong": 33,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 2169,
-          "wrong": 101,
-          "missing": 0,
-          "unjudged": 24
-        },
-        {
-          "measure": "member.kind",
-          "right": 1891,
-          "wrong": 278,
-          "missing": 0,
-          "unjudged": 125
-        },
-        {
-          "measure": "name.function",
-          "right": 3943,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "name.object",
-          "right": 1828,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 78
-        },
-        {
-          "measure": "name.import",
-          "right": 5183,
-          "wrong": 0,
-          "missing": 394,
-          "unjudged": 1
-        },
-        {
-          "measure": "name.string",
-          "right": 2175,
-          "wrong": 0,
-          "missing": 1641,
-          "unjudged": 7
-        },
-        {
-          "measure": "name.parameter",
-          "right": 8,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 7021
-        },
-        {
-          "measure": "name.structure",
-          "right": 8,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 599
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 525,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "address.named",
-          "right": 18714,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 840
-        },
-        {
-          "measure": "call.format",
-          "right": 859,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 285
-        }
-      ]
-    },
-    {
-      "label": "big.stripped",
-      "cases": 4,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 3943,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "function.count",
-          "right": 3601,
-          "wrong": 327,
-          "missing": 0,
-          "unjudged": 15
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 6453,
-          "wrong": 440,
-          "missing": 136,
-          "unjudged": 112
-        },
-        {
-          "measure": "parameter.width",
-          "right": 5991,
-          "wrong": 885,
-          "missing": 0,
-          "unjudged": 240
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 566,
-          "wrong": 1801,
-          "missing": 0,
-          "unjudged": 184
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 3636,
-          "wrong": 225,
-          "missing": 65,
-          "unjudged": 580
-        },
-        {
-          "measure": "result.void",
-          "right": 3654,
-          "wrong": 267,
-          "missing": 0,
-          "unjudged": 22
-        },
-        {
-          "measure": "result.kind",
-          "right": 2356,
-          "wrong": 262,
-          "missing": 0,
-          "unjudged": 29
-        },
-        {
-          "measure": "result.width",
-          "right": 2182,
-          "wrong": 433,
-          "missing": 0,
-          "unjudged": 29
-        },
-        {
-          "measure": "result.sign",
-          "right": 418,
-          "wrong": 1021,
-          "missing": 0,
-          "unjudged": 17
-        },
-        {
-          "measure": "result.pointee",
-          "right": 625,
-          "wrong": 60,
-          "missing": 74,
-          "unjudged": 146
-        },
-        {
-          "measure": "object.found",
-          "right": 1785,
-          "wrong": 93,
-          "missing": 0,
-          "unjudged": 28
-        },
-        {
-          "measure": "object.extent",
-          "right": 1377,
-          "wrong": 158,
-          "missing": 0,
-          "unjudged": 371
-        },
-        {
-          "measure": "object.element",
-          "right": 1190,
-          "wrong": 399,
-          "missing": 0,
-          "unjudged": 317
-        },
-        {
-          "measure": "reference.object",
-          "right": 8535,
-          "wrong": 47,
-          "missing": 9,
-          "unjudged": 146
-        },
-        {
-          "measure": "structure.found",
-          "right": 179,
-          "wrong": 12,
-          "missing": 22,
-          "unjudged": 94
-        },
-        {
-          "measure": "structure.whole",
-          "right": 93,
-          "wrong": 85,
-          "missing": 0,
-          "unjudged": 129
-        },
-        {
-          "measure": "structure.one",
-          "right": 638,
-          "wrong": 36,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 2155,
-          "wrong": 98,
-          "missing": 0,
-          "unjudged": 24
-        },
-        {
-          "measure": "member.kind",
-          "right": 1872,
-          "wrong": 283,
-          "missing": 0,
-          "unjudged": 122
-        },
-        {
-          "measure": "name.function",
-          "right": 1700,
-          "wrong": 0,
-          "missing": 1,
-          "unjudged": 2242
-        },
-        {
-          "measure": "name.object",
-          "right": 641,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 1265
-        },
-        {
-          "measure": "name.import",
-          "right": 5185,
-          "wrong": 0,
-          "missing": 392,
-          "unjudged": 1
-        },
-        {
-          "measure": "name.string",
-          "right": 2147,
-          "wrong": 0,
-          "missing": 1669,
-          "unjudged": 7
-        },
-        {
-          "measure": "name.parameter",
-          "right": 8,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 7021
-        },
-        {
-          "measure": "name.structure",
-          "right": 8,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 604
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 530,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "address.named",
-          "right": 18688,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 876
-        },
-        {
-          "measure": "call.format",
-          "right": 854,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 290
-        }
-      ]
-    },
-    {
-      "label": "real",
-      "cases": 45,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 531,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 90
-        },
-        {
-          "measure": "function.count",
-          "right": 526,
-          "wrong": 5,
-          "missing": 0,
-          "unjudged": 90
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 1070,
-          "wrong": 17,
-          "missing": 4,
-          "unjudged": 151
-        },
-        {
-          "measure": "parameter.width",
-          "right": 1050,
-          "wrong": 36,
-          "missing": 0,
-          "unjudged": 155
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 245,
-          "wrong": 69,
-          "missing": 0,
-          "unjudged": 58
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 667,
-          "wrong": 69,
-          "missing": 8,
-          "unjudged": 121
-        },
-        {
-          "measure": "result.void",
-          "right": 526,
-          "wrong": 5,
-          "missing": 0,
-          "unjudged": 90
-        },
-        {
-          "measure": "result.kind",
-          "right": 452,
-          "wrong": 2,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "result.width",
-          "right": 435,
-          "wrong": 19,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "result.sign",
-          "right": 210,
-          "wrong": 111,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 117,
-          "wrong": 5,
-          "missing": 5,
-          "unjudged": 4
-        },
-        {
-          "measure": "object.found",
-          "right": 21,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 45
-        },
-        {
-          "measure": "object.extent",
-          "right": 21,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 45
-        },
-        {
-          "measure": "object.element",
-          "right": 6,
-          "wrong": 7,
-          "missing": 0,
-          "unjudged": 53
-        },
-        {
-          "measure": "reference.object",
-          "right": 66,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "structure.found",
-          "right": 110,
-          "wrong": 0,
-          "missing": 5,
-          "unjudged": 40
-        },
-        {
-          "measure": "structure.whole",
-          "right": 73,
-          "wrong": 33,
-          "missing": 0,
-          "unjudged": 49
-        },
-        {
-          "measure": "structure.one",
-          "right": 236,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 1036,
-          "wrong": 117,
-          "missing": 0,
-          "unjudged": 17
-        },
-        {
-          "measure": "member.kind",
-          "right": 991,
-          "wrong": 45,
-          "missing": 0,
-          "unjudged": 134
-        },
-        {
-          "measure": "name.function",
-          "right": 531,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 90
-        },
-        {
-          "measure": "name.object",
-          "right": 21,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 45
-        },
-        {
-          "measure": "name.import",
-          "right": 940,
-          "wrong": 0,
-          "missing": 7,
-          "unjudged": 5
-        },
-        {
-          "measure": "name.string",
-          "right": 357,
-          "wrong": 0,
-          "missing": 48,
-          "unjudged": 2
-        },
-        {
-          "measure": "name.parameter",
-          "right": 8,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 1218
-        },
-        {
-          "measure": "name.structure",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 112
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 4,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "address.named",
-          "right": 563,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 106
-        },
-        {
-          "measure": "call.format",
-          "right": 327,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 44
-        }
-      ]
-    },
-    {
-      "label": "real.stripped",
-      "cases": 45,
-      "measures": [
-        {
-          "measure": "function.found",
-          "right": 531,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 90
-        },
-        {
-          "measure": "function.count",
-          "right": 526,
-          "wrong": 5,
-          "missing": 0,
-          "unjudged": 90
-        },
-        {
-          "measure": "parameter.kind",
-          "right": 1070,
-          "wrong": 17,
-          "missing": 4,
-          "unjudged": 151
-        },
-        {
-          "measure": "parameter.width",
-          "right": 1050,
-          "wrong": 36,
-          "missing": 0,
-          "unjudged": 155
-        },
-        {
-          "measure": "parameter.sign",
-          "right": 245,
-          "wrong": 69,
-          "missing": 0,
-          "unjudged": 58
-        },
-        {
-          "measure": "parameter.pointee",
-          "right": 667,
-          "wrong": 69,
-          "missing": 8,
-          "unjudged": 121
-        },
-        {
-          "measure": "result.void",
-          "right": 526,
-          "wrong": 5,
-          "missing": 0,
-          "unjudged": 90
-        },
-        {
-          "measure": "result.kind",
-          "right": 452,
-          "wrong": 2,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "result.width",
-          "right": 435,
-          "wrong": 19,
-          "missing": 0,
-          "unjudged": 1
-        },
-        {
-          "measure": "result.sign",
-          "right": 210,
-          "wrong": 111,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "result.pointee",
-          "right": 117,
-          "wrong": 5,
-          "missing": 5,
-          "unjudged": 4
-        },
-        {
-          "measure": "object.found",
-          "right": 21,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 45
-        },
-        {
-          "measure": "object.extent",
-          "right": 20,
-          "wrong": 1,
-          "missing": 0,
-          "unjudged": 45
-        },
-        {
-          "measure": "object.element",
-          "right": 6,
-          "wrong": 7,
-          "missing": 0,
-          "unjudged": 53
-        },
-        {
-          "measure": "reference.object",
-          "right": 66,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "structure.found",
-          "right": 110,
-          "wrong": 0,
-          "missing": 5,
-          "unjudged": 40
-        },
-        {
-          "measure": "structure.whole",
-          "right": 73,
-          "wrong": 33,
-          "missing": 0,
-          "unjudged": 49
-        },
-        {
-          "measure": "structure.one",
-          "right": 236,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "member.place",
-          "right": 1036,
-          "wrong": 117,
-          "missing": 0,
-          "unjudged": 17
-        },
-        {
-          "measure": "member.kind",
-          "right": 991,
-          "wrong": 45,
-          "missing": 0,
-          "unjudged": 134
-        },
-        {
-          "measure": "name.function",
-          "right": 45,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 576
-        },
-        {
-          "measure": "name.object",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 66
-        },
-        {
-          "measure": "name.import",
-          "right": 940,
-          "wrong": 0,
-          "missing": 7,
-          "unjudged": 5
-        },
-        {
-          "measure": "name.string",
-          "right": 357,
-          "wrong": 0,
-          "missing": 48,
-          "unjudged": 2
-        },
-        {
-          "measure": "name.parameter",
-          "right": 8,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 1218
-        },
-        {
-          "measure": "name.structure",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 112
-        },
-        {
-          "measure": "constant.spelled",
-          "right": 0,
-          "wrong": 4,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "constant.platform",
-          "right": 0,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 0
-        },
-        {
-          "measure": "address.named",
-          "right": 563,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 106
-        },
-        {
-          "measure": "call.format",
-          "right": 327,
-          "wrong": 0,
-          "missing": 0,
-          "unjudged": 44
-        }
-      ]
+    "load": {
+      "most": 6.76,
+      "median": 2.7,
+      "samples": 204
     }
-  ],
-  "replaced": [
-    {
-      "label": "amd64-O0",
-      "runner": "qemu-x86_64",
-      "samples": 215,
-      "functions": 1962,
-      "replaced": 1951,
-      "passed": 1944,
-      "others": [
-        {
-          "name": "hang",
-          "functions": 1
-        },
-        {
-          "name": "not-applicable:needs",
-          "functions": 1
-        },
-        {
-          "name": "not-reached",
-          "functions": 1
-        },
-        {
-          "name": "unbuilt",
-          "functions": 9
-        },
-        {
-          "name": "wrong-value",
-          "functions": 6
-        }
-      ],
-      "classes": [
-        {
-          "name": "body",
-          "functions": 1
-        },
-        {
-          "name": "signature",
-          "functions": 6
-        }
-      ],
-      "passing": [
-        {
-          "name": "global-binding",
-          "functions": 1
-        },
-        {
-          "name": "signature",
-          "functions": 43
-        },
-        {
-          "name": "unknown",
-          "functions": 17
-        }
-      ]
-    },
-    {
-      "label": "amd64-O2",
-      "runner": "qemu-x86_64",
-      "samples": 215,
-      "functions": 1312,
-      "replaced": 1294,
-      "passed": 1286,
-      "others": [
-        {
-          "name": "hang",
-          "functions": 3
-        },
-        {
-          "name": "not-applicable:compiler-made",
-          "functions": 4
-        },
-        {
-          "name": "not-applicable:needs",
-          "functions": 1
-        },
-        {
-          "name": "not-reached",
-          "functions": 3
-        },
-        {
-          "name": "not-run:kept-register",
-          "functions": 5
-        },
-        {
-          "name": "not-run:unfinished",
-          "functions": 1
-        },
-        {
-          "name": "unbuilt",
-          "functions": 9
-        }
-      ],
-      "classes": [
-        {
-          "name": "body",
-          "functions": 3
-        },
-        {
-          "name": "clobber",
-          "functions": 5
-        }
-      ],
-      "passing": [
-        {
-          "name": "global-binding",
-          "functions": 2
-        },
-        {
-          "name": "signature",
-          "functions": 63
-        },
-        {
-          "name": "unknown",
-          "functions": 6
-        }
-      ]
-    },
-    {
-      "label": "arm64-O0",
-      "runner": "container",
-      "samples": 215,
-      "functions": 1961,
-      "replaced": 1950,
-      "passed": 1946,
-      "others": [
-        {
-          "name": "crash",
-          "functions": 3
-        },
-        {
-          "name": "not-applicable:needs",
-          "functions": 1
-        },
-        {
-          "name": "not-reached",
-          "functions": 1
-        },
-        {
-          "name": "unbuilt",
-          "functions": 9
-        },
-        {
-          "name": "wrong-value",
-          "functions": 1
-        }
-      ],
-      "classes": [
-        {
-          "name": "signature",
-          "functions": 4
-        }
-      ],
-      "passing": [
-        {
-          "name": "global-binding",
-          "functions": 1
-        },
-        {
-          "name": "signature",
-          "functions": 34
-        },
-        {
-          "name": "unknown",
-          "functions": 17
-        }
-      ]
-    },
-    {
-      "label": "arm64-O2",
-      "runner": "container",
-      "samples": 215,
-      "functions": 1306,
-      "replaced": 1293,
-      "passed": 1277,
-      "others": [
-        {
-          "name": "not-applicable:needs",
-          "functions": 1
-        },
-        {
-          "name": "not-reached",
-          "functions": 3
-        },
-        {
-          "name": "not-run:kept-register",
-          "functions": 16
-        },
-        {
-          "name": "unbuilt",
-          "functions": 9
-        }
-      ],
-      "classes": [
-        {
-          "name": "clobber",
-          "functions": 16
-        }
-      ],
-      "passing": [
-        {
-          "name": "global-binding",
-          "functions": 1
-        },
-        {
-          "name": "signature",
-          "functions": 60
-        },
-        {
-          "name": "unknown",
-          "functions": 6
-        }
-      ]
-    },
-    {
-      "label": "programs-arm64",
-      "runner": "container",
-      "samples": 49,
-      "functions": 869,
-      "replaced": 210,
-      "passed": 205,
-      "others": [
-        {
-          "name": "not-applicable:needs",
-          "functions": 1
-        },
-        {
-          "name": "not-reached",
-          "functions": 180
-        },
-        {
-          "name": "not-run:kept-register",
-          "functions": 5
-        },
-        {
-          "name": "not-run:start",
-          "functions": 477
-        },
-        {
-          "name": "not-run:unfinished",
-          "functions": 1
-        }
-      ],
-      "classes": [
-        {
-          "name": "unknown",
-          "functions": 5
-        }
-      ],
-      "passing": [
-        {
-          "name": "unknown",
-          "functions": 205
-        }
-      ]
-    },
-    {
-      "label": "real",
-      "runner": "qemu-x86_64",
-      "samples": 45,
-      "functions": 531,
-      "replaced": 79,
-      "passed": 79,
-      "others": [
-        {
-          "name": "not-reached",
-          "functions": 305
-        },
-        {
-          "name": "not-run:baseline",
-          "functions": 115
-        },
-        {
-          "name": "not-run:starts-programs",
-          "functions": 25
-        },
-        {
-          "name": "not-run:unfinished",
-          "functions": 7
-        }
-      ],
-      "passing": [
-        {
-          "name": "signature",
-          "functions": 1
-        }
-      ]
-    }
-  ],
+  },
   "per_function": {
     "rows": [
       {
         "label": "amd64_linux_musl-clang22_O2",
         "pass": {
-          "pass": 1221,
+          "pass": 1223,
           "judged": 1253
         },
         "structure": {
@@ -3925,39 +1138,39 @@
             "loop": 958
           },
           "recovered": {
-            "if": 5441,
-            "switch": 188,
-            "cast": 15569,
-            "token": 482509,
-            "goto": 415,
-            "loop": 1267
+            "if": 5443,
+            "switch": 189,
+            "cast": 15608,
+            "token": 483357,
+            "goto": 416,
+            "loop": 1268
           }
         },
         "similarity": {
-          "total": 482.199360493806,
+          "total": 483.4956591079341,
           "count": 1261
         },
         "edits": {
-          "edits": 366739,
-          "tokens": 470071,
+          "edits": 366673,
+          "tokens": 470388,
           "measured": 1261,
           "absent": 0
         },
         "signature": {
           "measured": 1261,
-          "same_parameters": 1218,
-          "more_parameters": 42,
+          "same_parameters": 1221,
+          "more_parameters": 39,
           "fewer_parameters": 1,
           "same_return": 1237,
           "pointers": 725,
-          "pointers_kept": 698,
+          "pointers_kept": 700,
           "floats": 69,
           "floats_kept": 59,
           "narrow": 104,
           "narrow_kept": 61
         },
         "cost": {
-          "cpu_s": 46.60736400000001,
+          "cpu_s": 34.57784999999999,
           "samples": 224,
           "functions": 1262
         },
@@ -3965,12 +1178,12 @@
           "scored": 1252,
           "measured": 1252,
           "perfect": 372,
-          "distance": 40566.0
+          "distance": 40459.0
         },
         "type_match": {
           "measured": 1188,
-          "perfect": 163,
-          "share": 522.9883590652543,
+          "perfect": 164,
+          "share": 523.5792681561634,
           "absent": 0,
           "unmeasured": 71
         }
@@ -4024,7 +1237,7 @@
           "narrow_kept": 198
         },
         "cost": {
-          "cpu_s": 32.298261,
+          "cpu_s": 23.72859000000001,
           "samples": 224,
           "functions": 1564
         },
@@ -4061,19 +1274,19 @@
           "recovered": {
             "if": 3613,
             "switch": 140,
-            "cast": 6139,
-            "token": 266802,
+            "cast": 6142,
+            "token": 266814,
             "goto": 362,
             "loop": 1457
           }
         },
         "similarity": {
-          "total": 607.6922610551195,
+          "total": 607.6850248285252,
           "count": 1278
         },
         "edits": {
-          "edits": 164540,
-          "tokens": 263168,
+          "edits": 164551,
+          "tokens": 263180,
           "measured": 1278,
           "absent": 0
         },
@@ -4091,7 +1304,7 @@
           "narrow_kept": 101
         },
         "cost": {
-          "cpu_s": 36.23886200000001,
+          "cpu_s": 27.08346999999999,
           "samples": 214,
           "functions": 1304
         },
@@ -4128,19 +1341,19 @@
           "recovered": {
             "if": 7195,
             "switch": 212,
-            "cast": 11887,
-            "token": 467113,
+            "cast": 11890,
+            "token": 467125,
             "goto": 1225,
             "loop": 1273
           }
         },
         "similarity": {
-          "total": 501.0589028936512,
+          "total": 501.0549250330616,
           "count": 1253
         },
         "edits": {
-          "edits": 352713,
-          "tokens": 454162,
+          "edits": 352725,
+          "tokens": 454174,
           "measured": 1253,
           "absent": 0
         },
@@ -4158,7 +1371,7 @@
           "narrow_kept": 62
         },
         "cost": {
-          "cpu_s": 53.509522,
+          "cpu_s": 39.80175399999999,
           "samples": 224,
           "functions": 1289
         },
@@ -4225,7 +1438,7 @@
           "narrow_kept": 99
         },
         "cost": {
-          "cpu_s": 33.129174000000006,
+          "cpu_s": 23.911644999999993,
           "samples": 214,
           "functions": 1301
         },
@@ -4247,9 +1460,9 @@
     "zoo": "d9b0ce218777",
     "engine": "37be4aaa52e8",
     "load": {
-      "most": 154.66,
-      "median": 120.06,
-      "samples": 19
+      "most": 8.0,
+      "median": 5.72,
+      "samples": 5
     }
   },
   "references": [
@@ -4602,23 +1815,28 @@
   "measured": [
     {
       "group": "decproof rows",
-      "build": "76e05165",
-      "at": "2027-01-01T02:26:36Z"
+      "build": "b93492ad",
+      "at": "2027-01-02T01:22:43Z"
     },
     {
       "group": "DecBench",
-      "build": "76e05165",
-      "at": "2027-01-01T02:06:42Z"
+      "build": "b93492ad",
+      "at": "2027-01-02T01:14:57Z"
     },
     {
       "group": "T1",
-      "build": "76e05165",
-      "at": "2027-01-01T01:22:00Z"
+      "build": "b93492ad",
+      "at": "2027-01-02T01:03:05Z"
     },
     {
       "group": "T3",
-      "build": "76e05165",
-      "at": "2027-01-01T02:03:07Z"
+      "build": "b93492ad",
+      "at": "2027-01-02T01:13:23Z"
+    },
+    {
+      "group": "robustness",
+      "build": "b93492ad",
+      "at": "2027-01-02T01:57:09Z"
     },
     {
       "group": "fp-suite",
@@ -4629,32 +1847,32 @@
   "upstream": [
     {
       "name": "Kuna",
-      "sha": "62b3d9d3d6ac",
-      "checked_at": "2027-01-01T05:00:58Z"
+      "sha": "df117ad2bae6",
+      "checked_at": "2027-01-02T05:00:07Z"
     }
   ],
   "gates": [
     {
       "name": "T1",
       "verdict": "FAILED",
-      "seconds": 3966,
+      "seconds": 835,
       "budget_seconds": 600,
       "steps": [
         {
           "label": "build",
-          "seconds": 1146
+          "seconds": 98
         },
         {
           "label": "dev slice (657 units)",
-          "seconds": 30
+          "seconds": 27
         },
         {
           "label": "crate tests",
-          "seconds": 6
+          "seconds": 2
         },
         {
           "label": "pass-code lint",
-          "seconds": 3
+          "seconds": 1
         },
         {
           "label": "no Python",
@@ -4662,11 +1880,11 @@
         },
         {
           "label": "real-program gate",
-          "seconds": 2424
+          "seconds": 597
         },
         {
           "label": "fp",
-          "seconds": 357
+          "seconds": 110
         }
       ],
       "outputs": {
@@ -4677,14 +1895,14 @@
     }
   ],
   "work": {
-    "open_issues": 45,
-    "open_prs": 8,
-    "branches": 10,
-    "issues_opened_7d": 23,
-    "issues_closed_7d": 30,
-    "prs_merged_7d": 79,
+    "open_issues": 41,
+    "open_prs": 10,
+    "branches": 12,
+    "issues_opened_7d": 19,
+    "issues_closed_7d": 34,
+    "prs_merged_7d": 82,
     "prs_approved": 0,
-    "prs_in_review": 8,
+    "prs_in_review": 10,
     "prs_needs_fix": 0
   }
 }
